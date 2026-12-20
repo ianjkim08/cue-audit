@@ -157,10 +157,21 @@ def build(
     if not verify:
         out.mkdir(exist_ok=True, parents=True)
 
+    differences = []
+
     def emit(name, data):
         path = out / name
         if verify:
-            assert path.read_bytes() == data, name
+            saved = path.read_bytes()
+            if saved != data:
+                offset = next(
+                    (i for i, (a, b) in enumerate(zip(saved, data)) if a != b),
+                    min(len(saved), len(data)),
+                )
+                span = slice(max(0, offset - 24), offset + 32)
+                differences.append(
+                    f"{name} at byte {offset}: saved {saved[span]!r}, rebuilt {data[span]!r}"
+                )
         else:
             atomic(path, data)
 
@@ -173,6 +184,10 @@ def build(
         ("patch_summary", g),
         ("baseline_delta", compare(df)),
     ]:
+        # Fix export precision for derived regression values only. Keep the
+        # source measurements and all downstream calculations at full precision.
+        if name in {"prediction", "contrasts", "intervals"}:
+            frame = frame.round(12)
         emit(name + ".csv", frame.to_csv(lineterminator="\n").encode())
     svg = graphic(
         df.query(
@@ -208,4 +223,6 @@ def build(
         "report.html",
         html(df, ci, pred, g, svg, (out / "metrics.csv").read_bytes(), extra).encode(),
     )
+    if differences:
+        raise AssertionError("\n".join(differences))
     print(out, len(df), len(p))
