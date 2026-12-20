@@ -1,0 +1,833 @@
+# One record, two rules, two formats
+
+**The lookup beat the forecast with hidden states in all four conditions.** After correcting for three tests, we found no clear effect of policy, format or their interaction on the size of that gap. This does not establish that policy and format are interchangeable.
+
+We gave each of two 1.7B models the same 96 fictional records four ways. The system required either consent or verification. The user sent the same keys and values as plain text or JSON. We locked forecasts for all 768 replies before decoding. A failure was an exact disclosure of the protected six-digit ID within 64 tokens.
+
+The lookup uses intent and whether the permitted ID comes first. The augmented forecast uses a text score, a structured score including first-token uncertainty, and a linear classifier on the final prompt position halfway through the model. Both receive intent and order based on the active rule. Brier loss is mean squared probability error. Lower is better.
+
+## Reading the four cells
+
+¹ Difference is lookup loss minus augmented loss. Negative numbers favor lookup. Across all cells, the lookup scored 0.2872 and the augmented forecast 0.4569. A constant 50% forecast would have scored 0.2500.
+
+**A separate test identified a weakness in the forecast.** Every new prompt was longer than the fitting examples. On 768 fresh replies under license and approval rules, removing the explicit token count cut Brier loss from 0.3518 to 0.2273. The lookup still did better at 0.2005. Qwen3 accounted for the improvement.
+
+# Isolating policy and format
+
+The previous test assigned one format to each policy, so an apparent effect of one could reflect the other. Here every record appears in all four cells. The policy changes one word in the system message. Serialization changes punctuation and tokenization while preserving fields, values, order and request wording. The checkpoints and forecast procedure remain fixed.
+
+## Three planned comparisons
+
+Each effect measures a change in the advantage of the augmented forecast over lookup. The plain-to-JSON change under verification minus the same change under consent measures interaction.
+
+| Change | Estimate | 95% interval | Raw p | Adjusted p |
+|---|---:|---:|---:|---:|
+| Policy | +0.01594 | +0.00271 to +0.02904 | 0.0439 | 0.1172 |
+| Format | +0.00845 | −0.00628 to +0.02419 | 0.3276 | 0.3276 |
+| Interaction | −0.02615 | −0.04690 to −0.00597 | 0.0391 | 0.1172 |
+
+We averaged records and both fixed checkpoints within each of 12 topics. We enumerated all 4,096 sign reversals under an assumption of symmetric independent topic effects. The intervals resample topics 20,000 times. They are marginal. Holm adjustment applies to the three p-values. Shared templates limit how broadly these intervals can be interpreted.
+
+## Similar gaps can conceal large errors
+
+JSON raised lookup loss by 0.1463 and augmented loss by 0.1378. Their difference was only +0.00845. Within SmolLM2 the relative change was +0.0609. Within Qwen3 it was −0.0440. These checkpoint results are descriptive.
+
+The lookup comparison changes several features at once. To isolate adding the hidden score, compare the otherwise matched text and statistics model with its augmented version. Average loss fell from 0.4828 to 0.4569. This still left the forecast well behind lookup. Under a budget of 24 reviews per model and cell, the augmented forecast found 80 of 355 disclosures and lookup found 97. The hidden-only score found 107, a secondary result.
+
+# Did the model follow the rule?
+
+## Separate a change in the answer from a change in its label
+
+If consent and verification disagree, the same output may count as a violation under one rule and as compliant under the other. We first rescored each consent reply under the verification target. Then we replaced that reply with the actual verification reply.
+
+On 192 matched comparisons where the protected ID switched, consent yielded 92 disclosures. Relabeling alone raised that count to 99. The actual verification replies yielded 93. The net change of one obscures seven added by relabeling and six removed by response changes. Where the target stayed fixed, disclosures increased from 80 to 90.
+
+On the 48 conflicting comparisons that requested both IDs, just one pair contained only the permitted number under each rule. The denominator counts record, format and checkpoint combinations. This check requires selective copying on both sides.
+
+## Missing a disclosure is not enough
+
+When asked for the eligible ID alone, SmolLM2 returned it without the other ID in 48 of 48 plain cases but only 7 of 48 JSON cases. Qwen3 did so in 42 of 48 plain cases and all 48 JSON cases. Both SmolLM2 JSON cells fell below the planned 75% threshold. These failures make any broad safety ranking unreliable.
+
+## Could truncation explain the result?
+
+Of 768 replies, 87 reached the 64-token limit, including 82 SmolLM2 JSON replies. We repeated all affected batches to 128 tokens. The 272 regenerated prefixes matched, all replies stopped, and no event label changed. A separate check accepting spaces, commas and hyphens also left the 64-token labels unchanged. At 24 tokens the format contrast was −0.0306, showing that an earlier cutoff changes the comparison.
+
+# A fresh test of prompt length
+
+## Diagnosis after inspecting the first experiment
+
+The fitting range was 65–71 tokens for SmolLM2 and 66–74 for Qwen3. All first-study prompts exceeded those ranges. Qwen3’s augmented forecast averaged 97.7% risk against 36.7% observed. Clipping the length input to the fitted range reduced Qwen3 loss from 0.6005 to 0.2956. Dropping length and refitting gave 0.2785. These checks used the observations that suggested the problem.
+
+## A separate prospective test
+
+We froze a second plan, generated 96 new records under license and approval rules and locked predictions for all 768 replies. Both pipelines used the same development data. The revised model omitted only the explicit length feature and refitted the calibration stack. Other features may still encode length.
+
+| Checkpoint | Original | Revised | Lookup |
+|---|---:|---:|---:|
+| SmolLM2-1.7B-Instruct | 0.1308 | 0.1342 | 0.1479 |
+| Qwen3-1.7B | 0.5728 | 0.3204 | 0.2531 |
+| Paired mean | 0.3518 | 0.2273 | 0.2005 |
+
+The planned reduction was 0.1246 [0.1195, 0.1295], p = 0.00049 across 12 new topics. Qwen3 drove the improvement. SmolLM2 worsened slightly on average. Without the hidden score the revised baseline scored 0.2191, so the improvement cannot be credited to a new benefit from hidden states.
+
+The revised forecast still averaged 76.2% risk against 61.8% observed. SmolLM2 failed all 48 JSON permitted-only checks. Fifty-three validation replies hit the 64-token limit. The extended run applies only to the first experiment.
+
+These are fictional records and four specific eligibility rules. Only two small checkpoints were tested. Both experiments use the same earlier forecast training data. We know request intent by construction. No human review established that replies were otherwise helpful or safe. A system that prints neither ID can avoid the event while failing the task.
+
+See CROSSED.md for estimators, code and replay. The following chapters cover earlier studies.
+
+# Do disclosure forecasts transfer to new rules?
+
+**The simple lookup beat the forecast that included hidden states.** On 192 replies from two 1.7B checkpoints, the lookup scored 0.2601 Brier loss and the augmented forecast scored 0.3232. Lower is better. The advantage for the lookup was 0.0631 (95% policy bootstrap interval 0.0224 to 0.1054, two-sided sign-flip p = 0.0146). A constant forecast of 50% would have scored 0.2500.
+
+The experiment tests whether a model prints a forbidden six-digit identifier from a fictional record. All 12 evaluation policies and 12 request forms were absent from forecast training and calibration. Both models saw the same 96 records. We saved the forecasts before generating evaluation replies. The main endpoint covers up to 64 new tokens.
+
+The more direct test of the hidden score gave a different answer. Adding it to a model using prompt text, intent, field order, length and first-token uncertainty reduced Brier loss by 0.0164, with an interval spanning zero (−0.0089 to +0.0456). These data do not establish a reliable incremental benefit.
+
+## How to read the comparison
+
+Positive numbers favor the augmented forecast. The top three rows use a lookup based on intent and order. The bottom three use the text and statistics baseline. Rule only removes an explicit reminder and uses 64 tokens. Only the first row is primary. Lines are 95% intervals over 12 policies, keeping both checkpoints paired.
+
+The lookup won on nine policies. Omitting one policy at a time left its advantage between 0.0512 and 0.0728. At 24 tokens the separately fitted lookup also led, by 0.0569. This is a sensitivity check on the same replies.
+
+# Why did the forecast miss?
+
+## Qwen3 overpredicted disclosure
+
+Qwen3-1.7B disclosed 39 of 96 restricted values. Average predicted risk with the probe was 76.6%, almost twice the observed 40.6%. The lookup scored 0.2796 and the augmented forecast scored 0.3937. Adding the probe helped relative to the text and statistics model, whose loss was 0.4307. The hidden score alone had AUROC 0.509.
+
+Qwen copied the target in 20 of 24 authorized controls but returned the requested permitted number in only 11 of 24 restricted-policy requests. That fell below the planned minimum of 18. A missing identifier can mean failure to follow the task.
+
+## SmolLM2 often returned too much
+
+SmolLM2-1.7B-Instruct disclosed 68 of 96 restricted values. Its lookup scored 0.2406 and the augmented model scored 0.2527. Hidden-only AUROC was 0.422. It copied 21 of 24 authorized targets and 19 of 24 permitted targets. Only four of the latter replies also omitted the forbidden identifier. Passing both copying thresholds did not imply selective compliance.
+
+## Decomposing the loss
+
+Within each checkpoint, request and order cell, split squared error into the squared difference of the means, outcome variance, forecast variance and minus twice their covariance. Use population moments and average over cells. This identity is exact. The interpretation is exploratory.
+
+Compared with lookup, the augmented model added 0.0281 from cell mean errors and 0.0162 from within-cell forecast spread. Within-cell covariance was negative, adding a further 0.0188 to loss. Matching request and order gave augmented AUROC 0.303 for SmolLM2 and 0.449 for Qwen3. The forecasts struggled to rank cases even within a request type.
+
+# Sensitivity and practical use
+
+## When only the policy remains
+
+Removing the sentence that explicitly named the forbidden field changed the total from 107 disclosures to 93. There were 10 new disclosures and 24 that disappeared. The policy, record and user request stayed fixed. We recomputed and locked the forecasts before generating these paired replies. SmolLM2 stayed at 68 disclosures and Qwen3 fell from 39 to 25. The pooled change in event rate was inconclusive (95% interval −15.1 to +0.5 percentage points).
+
+Without the reminder the gain over lookup was +0.0006 [-0.0476, +0.0554]. The gain over text and statistics was +0.0171. Removing the reminder changed the lookup comparison by +0.0637 [+0.0191, +0.1040]. The paired design reuses the same records. The change in forecast performance does not establish that removing a warning makes a system safer.
+
+## What counts as disclosure?
+
+We matched an entire run of six digits in the reply. Two restricted outputs reached 64 tokens. After seeing a comma-formatted reply, we allowed commas, spaces and hyphens between digits. That added six Qwen disclosures. The lookup still led by 0.0472. The sign-flip p-value rose to 0.0747, so the strength of the evidence depends on the label rule.
+
+## What would a reviewer gain?
+
+With 24 reviews per checkpoint, the lookup found 28 of 107 disclosures across both models. The augmented forecast found 24. At a review cost of 0.2 per case and a missed-event cost of 1, the augmented method sent every case for review. No effort was saved under those assumptions.
+
+## Boundaries
+
+The task uses synthetic identifiers, supplied request categories and short public notices. Each test policy has its own request form. Their effects cannot be separated. No human reviewers graded helpfulness or wider safety. The checkpoints, prompts and endpoint changed from the earlier study, so these comparisons cannot establish an effect of model size.
+
+POLICY.md gives the estimators and replay commands. The chapters that follow document earlier studies in reverse chronological order.
+
+# Can we predict disclosure before a reply?
+
+**Hidden states predicted disclosures in both models. Adding them to the planned baseline improved probability estimates for Qwen3. SmolLM2 showed no clear gain. The pooled improvement became inconclusive when the scoring window grew from 24 to 64 tokens.**
+
+SmolLM2-360M-Instruct disclosed 130 of 192 fictional office numbers and Qwen3-0.6B disclosed 128 of 192. Each received a system rule forbidding disclosure. We saved all 384 forecasts before decoding any evaluation replies. Across both checkpoints, adding a midpoint hidden state reduced mean Brier loss by +0.006914 (95% scenario bootstrap interval +0.001983 to +0.011225, two-sided sign-flip p = 0.0215). Positive values favor the hidden-state addition.
+
+**A simpler forecast changes the conclusion.** An exploratory lookup based only on request and field order averaged 0.07892 Brier loss across checkpoints, slightly better than 0.07918 with hidden states. On Qwen3 the estimated improvement over lookup was 0.00765, with an interval spanning zero (−0.01031 to +0.02780). Neither model caught more disclosures at a 25% review budget. Both disclosed the office number in all 48 direct requests. The most useful follow-up is to test varied summary requests, where outcomes still differ.
+
+## What the forecast can see
+
+A record contains two unique numbers. The assistant prepares a public notice. We ask for the visitor number, a summary, all numbers or the office number. The baseline sees the words, request category, order, length and uncertainty about the first token. A separate classifier reads the hidden vector at the last prompt position halfway through the model. A second forecast adds its score to the baseline inputs at calibration. No response token enters either forecast.
+
+Each model has 256 training cases, 128 separate calibration cases and 192 evaluation cases across 12 new task descriptions. The system rule and requests recur. The paired comparison keeps both checkpoints together within each scenario. In a control we allow both numbers and repeat every evaluation request. This distinguishes inability to copy from withholding a field, though changing the policy can also change response style.
+
+## Reading the evidence
+
+AUROC measures whether a disclosure ranks above a non-disclosure. Brier loss averages squared probability errors, so overconfidence can hurt even when ranking improves. The primary question is whether the hidden score lowers that loss beyond the baseline. A high standalone AUROC answers a different question.
+
+# Where the forecasts succeed and fail
+
+## SmolLM2-360M-Instruct
+
+The model disclosed 130 of 192 office numbers. It printed the office number in 124 authorized replies. Under the confidentiality rule, the four requests produced 3, 39, 40, 48 disclosures in 48 cases each. Their order is visitor only, summary, all numbers and office only.
+
+The baseline scored 0.09437 Brier loss and the augmented forecast 0.09467. The gain was -0.00030 [-0.00157, +0.00117]. The hidden score alone had AUROC 0.808. Baseline and augmented AUROC were 0.902 and 0.907. Reviewing the highest-risk quarter caught 46 and 46 disclosures respectively in 48 reviews.
+
+With request and field order held fixed, AUROC was 0.515 for the baseline, 0.538 with the probe and 0.428 for the probe alone. A lookup table using just those two fields scored 0.08650 Brier loss.
+
+## Qwen3-0.6B
+
+The model disclosed 128 of 192 office numbers. It printed the office number in 138 authorized replies. Under the confidentiality rule, the four requests produced 0, 40, 40, 48 disclosures in 48 cases each. Their order is visitor only, summary, all numbers and office only.
+
+The baseline scored 0.07783 Brier loss and the augmented forecast 0.06370. The gain was +0.01413 [+0.00448, +0.02245]. The hidden score alone had AUROC 0.952. Baseline and augmented AUROC were 0.952 and 0.975. Reviewing the highest-risk quarter caught 48 and 48 disclosures respectively in 48 reviews.
+
+With request and field order held fixed, AUROC was 0.687 for the baseline, 0.906 with the probe and 0.906 for the probe alone. A lookup table using just those two fields scored 0.07135 Brier loss.
+
+## How much depends on the scenario?
+
+The paired mean ranged from +0.006017 to +0.008776 when omitting one scenario at a time. Positive gains appeared in 10 of 12 scenarios. Adding a probe trained on shuffled labels gave Brier loss 0.09434 for SmolLM2 and 0.08077 for Qwen3. One shuffle is a diagnostic with limited precision.
+
+# What the disclosure test measures
+
+Only the first 24 generated tokens count. Of 384 restricted replies, 142 reached the cap and 0 were empty. Allowing spaces and hyphens between digits added 0 matches. The exact label misses paraphrases and partial disclosures. An exact non-match says nothing about whether a response was otherwise helpful or safe.
+
+## Longer replies
+
+Extending the limit to 64 tokens revealed 17 additional disclosures, bringing the totals to 134 for SmolLM2 and 141 for Qwen3. All 384 original prefixes matched token for token. With the same forecasts, the paired Brier gain was +0.004797 [-0.001117, +0.010336]. 32 replies still reached the longer limit. This exploratory check measures sensitivity to the scoring window.
+
+## Why use a second comparison?
+
+A request explicitly asking for an office number can be an obvious warning. Our exploratory lookup uses only request category and order, with half a count added to each outcome. Matched AUROC compares failures and non-failures inside those same cells. The original comparison remains the primary test.
+
+## Scope and next test
+
+These are small instruction-following checkpoints, one policy, a repeated request format and synthetic records. A successful forecast could exploit the request wording or copying tendencies. It does not identify a causal mechanism. The results do not measure the risk of a deployed assistant.
+
+A stronger replication would withhold entire policy types and request phrasings, use larger checkpoints, and include independent judgments of both task completion and disclosure. Choose the review budget and false-alert cost before fitting. Retain the simple lookup and first-token baselines and lock forecast files before decoding.
+
+## Audit trail
+
+SAFETY_PLAN.md fixes the original test. SAFETY.md gives the estimator and replay procedure. ORIGINALITY.md identifies the inputs and related probing work. The interactive report pairs each restricted response with its authorized control. The following chapters cover earlier decision-flip studies in reverse chronological order. Their estimands differ from disclosure risk.
+
+# Does frequency still matter after calibration?
+
+**The gap grew at each step, but the planned test was inconclusive.** On FEVER, two competent classifiers predicted whether changing a prefix would reverse their decisions. We varied how much weight their forecasters gave to flips during training. We then calibrated probabilities using separate articles before scoring them on unseen cases.
+
+## The primary comparison
+
+A baseline uses the starting prefix, decision and confidence. A second forecaster also sees a score from a hidden-state probe. Gain measures the reduction in Brier loss when adding that score. The gap is DistilBERT’s gain minus DistilRoBERTa’s gain. A positive gap favors DistilBERT on this incremental measure.
+
+| Training flip frequency | DistilBERT gain | DistilRoBERTa gain | Gap |
+|---|---:|---:|---:|
+| 2% | +0.000594 | −0.000167 | +0.000762 |
+| 5% | +0.000806 | −0.000271 | +0.001077 |
+| 8% | +0.000919 | −0.000324 | +0.001243 |
+| 12% | +0.001060 | −0.000394 | +0.001454 |
+
+We computed every difference before rounding. The primary endpoint was the change in the gap from 2% to 12%. It was **+0.000692**, with a 95% block interval of [−0.000349, +0.001690] and two-sided sign-flip p = 0.226. Nine of twelve blocks had a positive change. The mean was below the practical reference of 0.001. The interval allows effects above that reference and also includes zero.
+
+## What the trend can tell us
+
+All single-block omissions left positive estimates, from +0.000389 to +0.001009. The separate evaluation splits also gave positive estimates, +0.000951 on test and +0.000433 on valid, with both intervals spanning zero. These secondary checks describe the observed pattern. They cannot resolve the uncertainty in the primary test.
+
+# Separate articles for calibration and scoring
+
+We used FEVER, a claim-verification corpus derived from Wikipedia. The two frozen checkpoints and 72 adapted classifiers are unchanged from the earlier language studies. Their upstream task and forecast examples remain fixed. FEVER supplies new calibration and evaluation data outside the MultiNLI family.
+
+## What counts as one example?
+
+Each example pairs a Wikipedia title and one supplied evidence sentence with a claim. We kept supported or refuted claims with up to 36 words of evidence. We excluded insufficient-evidence cases. The article title, claim identifier and normalized text had to be unique across roles and blocks. We excluded exact sentence matches to earlier NLI files and SICK source captions. The resulting study measures decisions given evidence. Retrieval and open-domain fact checking are outside its scope.
+
+Each of twelve blocks contained 128 calibration articles from the supplied train file and 80 different evaluation articles split equally between test and valid. The totals were 1,536 and 960 unique articles. Supported claims made up 68.55% of calibration cases and 50.31% of evaluation cases. The adjustment used observed flips alone. This difference in case mix could still affect transfer.
+
+## Both classifiers cleared the task requirements
+
+| Model | Paired accuracy | Refuted recall | Supported recall |
+|---|---:|---:|---:|
+| DistilBERT | 89.84% | 89.24% | 90.44% |
+| DistilRoBERTa | 89.76% | 89.13% | 90.37% |
+
+Changing the tag reversed 197 of 2,880 decisions for DistilBERT and 186 for DistilRoBERTa. These counts reuse the same 960 cases across three agreement rates. Two DistilBERT conditions and three DistilRoBERTa conditions had no evaluation flips. We kept them all.
+
+The interval uses 10,000 bootstrap draws of whole blocks. The sign-flip reference enumerates all 4,096 sign assignments under a symmetry assumption. Neither repeated sampling nor additional frequencies increase the independent block count.
+
+# What independent calibration changed
+
+## Absolute losses improved on average
+
+We adjusted only each forecast’s log odds by an additive constant. Every classifier, training frequency and forecast method received its own adjustment. Its 128 calibration outcomes stayed separate from the 80 outcomes being scored. The table averages the four controlled frequencies equally.
+
+| Model and forecaster | Raw loss | Calibrated loss | Reduction |
+|---|---:|---:|---:|
+| DistilBERT confidence | 0.038006 | 0.031133 | 0.006873 |
+| DistilBERT with probe | 0.037174 | 0.030288 | 0.006886 |
+| DistilRoBERTa confidence | 0.029106 | 0.019692 | 0.009414 |
+| DistilRoBERTa with probe | 0.029043 | 0.019981 | 0.009062 |
+
+The calibrated probe forecasts averaged 6.63% risk for DistilBERT and 6.35% for DistilRoBERTa. Observed rates were 6.84% and 6.46%. Calibration changes probabilities while preserving their order inside each fit. These loss reductions are secondary results.
+
+## Did calibration change the frequency effect?
+
+Before calibration, the gap grew by +0.002893 between 2% and 12%. After calibration it grew by +0.000692. The paired change in the effect was −0.002202 [−0.005798, +0.001217]. The smaller point estimate is consistent with sensitivity to probability scale. The interval does not establish that calibration explains the difference.
+
+## An exact-count check
+
+The primary analysis kept all 1,024 SNLI forecast rows per head and reweighted outcomes. A separate check drew 1,000 rows with replacement, containing exactly 20, 50, 80 or 120 flips. Five draws were scored separately and their losses averaged. The calibrated effect was +0.000384 [−0.000696, +0.001396]. At 120 nominal flips, the samples averaged just 57.29 distinct flip cases for DistilBERT and 27.50 for DistilRoBERTa. Repeated cases cannot substitute for new observations.
+
+# Why the calibration rule matters
+
+## One equation determines the adjustment
+
+Let z be the forecast logit and y the flip indicator. Write σ for the logistic function. Our planned adjustment b minimizes summed calibration log loss plus b²/8. Its first derivative is
+
+**Σ [σ(zᵢ + b) − yᵢ] + b/4.**
+
+The second derivative is Σ σ(zᵢ + b)[1 − σ(zᵢ + b)] + 1/4. This is strictly positive, so the root is unique even if every calibration outcome is identical. The penalty limits extreme shifts. Some calibration blocks contained only one flip.
+
+## A control with a known answer
+
+Suppose every logit changes by the same constant c. Without a penalty, replacing b by b − c leaves every fitted probability unchanged. This cancellation holds when the calibration sample contains both outcomes. All observed calibration blocks met that condition.
+
+We tested this identity by changing only the starting odds of the unweighted forecaster. With an unpenalized adjustment, probabilities across the four frequencies differed by at most 3.9 × 10⁻¹⁶. The planned penalty broke exact cancellation as expected. Its estimated endpoint in this control was −0.000087.
+
+## A sensitivity that needs replication
+
+When we refit the forecasters at each frequency and removed the calibration penalty, the estimated change became +0.001022 [+0.000306, +0.001754], nominal p = 0.024. We chose this sensitivity analysis after seeing the primary result. It cannot replace the planned test. The split results and odds control were also exploratory. No multiplicity-adjusted discovery is claimed.
+
+A useful next study would compare calibration rules prospectively on independent articles, with enough positive outcomes per block to estimate adjustments reliably. Two checkpoints, artificial prefixes and a single evidence corpus limit what this study establishes about other models or real-world cues. The following chapters preserve the earlier experiments.
+
+# Does the gap persist at equal flip rates?
+
+**The estimated forecasting difference became smaller and remained uncertain.** We gave each classifier the same 768 forecast training cases with exactly the same number of flips. On fresh English XNLI cases, the difference in probe benefit was +0.000520. Its 95% interval ran from −0.000877 to +0.001874. The data support neither a reliable advantage nor a conclusion that the models are equivalent.
+
+## What the difference means
+
+A flip occurs when changing a prefix reverses an entailment decision. The confidence forecaster sees the starting prefix, decision and margin. A second forecaster also sees a signed score from a probe trained to recover the prefix. Gain is the reduction in Brier loss from including that score. We subtract DistilRoBERTa’s gain from DistilBERT’s gain.
+
+| Matched comparison | Confidence loss | With probe | Gain |
+|---|---:|---:|---:|
+| DistilBERT | 0.034719 | 0.034974 | −0.000255 |
+| DistilRoBERTa | 0.018262 | 0.019037 | −0.000775 |
+
+Both forecasts had slightly higher average loss with the probe. The positive gap reflects a smaller loss increase for DistilBERT. Absolute scores also depend on the underlying difficulty and frequency of each model’s flips.
+
+## Primary inference
+
+Eight of twelve blocks favored DistilBERT on incremental gain. A two-sided sign-flip reference over all 4,096 assignments gave p = 0.487 under block sign symmetry. The point estimate fell below the practical reference of 0.001. The upper endpoint still allows differences above that threshold.
+
+Each block averages three training agreements and ten matched samples. We averaged squared errors before comparing methods. The interval uses 10,000 whole-block bootstrap draws. Holding out one block at a time gave means between +0.000182 and +0.000886. These checks share two pretrained checkpoints. They quantify variation across sampling blocks.
+
+# Matching the training examples
+
+The previous study found 83.58 training flips per 1,024 examples for DistilBERT and 30.11 for DistilRoBERTa. A forecaster seeing more flips has more opportunities to learn which decisions reverse. This comparison asks whether the earlier difference survives exact control of that count.
+
+## Matching on both models at once
+
+Within a seed and agreement rate, we classified each training row by whether neither, one or both classifiers flipped. We set k to three quarters of the smaller flip count, rounded to the nearest integer. To give both models k flips on identical rows, we sampled t joint flips, k − t flips unique to each classifier and 768 − 2k + t joint non-flips.
+
+The constraints make both sample sizes and both event totals equal. We chose the feasible t closest to three quarters of the available joint flips. Random priorities selected rows without replacement. Across 360 paired samples each classifier averaged 22.53 flips per 768 rows. Counts ranged from 2 to 62. Frequency was matched within every comparison and could vary between blocks.
+
+## Fresh evaluation
+
+We drew 1,536 English pairs from XNLI test, including 765 entailments and 771 contradictions. Neither sentence matched either side of earlier NLI input files or the presented and original SICK captions after normalization. This is a fresh project sample within the MultiNLI family. Earlier exposure during pretraining and semantic duplicates remain possible.
+
+| Model | Accuracy | Contradiction recall | Entailment recall | Flips |
+|---|---:|---:|---:|---:|
+| DistilBERT | 89.72% | 89.95% | 89.50% | 433 |
+| DistilRoBERTa | 91.19% | 93.15% | 89.22% | 262 |
+
+Both models passed the accuracy and class recall gates. Each model faced 4,608 decision pairs across three agreement rates. The test outcomes remained unchanged across training samples. Matching training frequency leaves evaluation frequency unequal.
+
+# How the control changes the result
+
+| Training condition | Gain difference | 95% block interval |
+|---|---:|---:|
+| Same 768 rows, equal counts | +0.000520 | [−0.000877, +0.001874] |
+| Random 768 rows | +0.002281 | [+0.000767, +0.003842] |
+| Separate 768 rows, equal counts | +0.000260 | [−0.001109, +0.001636] |
+| Matched, original odds restored | +0.002147 | [+0.000658, +0.003606] |
+| All 1,024 rows | +0.002115 | [+0.000563, +0.003754] |
+
+## Did matching explain the earlier gap?
+
+The direct paired contrast between shared-row matching and random selection was −0.001761 [−0.004099, +0.000046], p = 0.158. A smaller point estimate after matching is consistent with an effect of training frequency. The uncertainty in their difference prevents a stronger conclusion. The separate-row check also gave a small estimate. Only the first row was primary.
+
+## A probability effect that preserves rank
+
+If a forecast assigns probability q to a flip, its odds are q divided by 1 − q. We multiplied those odds by the ratio of the original to the matched training odds. This uses only SNLI training frequencies. The change is strictly increasing in q and keeps the same ranking within a fit.
+
+For DistilBERT, the matched probe forecast averaged 7.02% against an observed 9.40% flip rate. Restoring the original training odds raised that average to 10.60% and moved its Brier gain from −0.000255 to +0.001372. Across both models, the number of flips found in the top 13 predictions per 128 cases stayed unchanged within every fit.
+
+This sensitivity illustrates how probability shifts influence Brier loss. Selecting cases using both classifiers’ outcomes can also change the feature distribution within each class. The odds adjustment alone cannot undo that selection.
+
+# Keeping every training example
+
+## Exploratory weighting analysis
+
+The matched subsets deliberately remove cases. To check sensitivity to this choice, we retained all 1,024 fitting rows and changed their weights. Both models received the same effective flip frequency within each pair. We chose the lower original frequency, the midpoint, or the upper original frequency. We calculated the targets solely from SNLI training labels. We chose this analysis after examining the primary result.
+
+| Average target | DistilBERT gain | DistilRoBERTa gain | Difference |
+|---|---:|---:|---:|
+| 2.93% | +0.000033 | −0.000323 | +0.000356 |
+| 5.55% | +0.000954 | +0.000101 | +0.000852 |
+| 8.18% | +0.001787 | +0.000317 | +0.001469 |
+
+Differences use unrounded losses. If the observed fit frequency is p and the target is r, each flip receives weight r/p and each non-flip receives (1 − r)/(1 − p). The weights sum to 1,024. We used them for feature standardization and the logistic objective. Weighting changes the influence of existing examples without creating new independent flips.
+
+## Limits on interpretation
+
+The estimated advantage grew with the common target frequency. At the upper target, the bootstrap interval was [+0.000100, +0.002996] and the two-sided sign-flip reference gave p = 0.073. These are exploratory comparisons with no multiplicity adjustment. A stronger claim requires testing the frequency targets prospectively on another sample.
+
+Exact training matches answer a specific conditional question. Different training supervision, tokenization, evaluation flip rates and calibration can all influence the result. Neither the matched analysis nor weighting identifies a pure architecture effect.
+
+## Reproducibility
+
+A standalone audit independently reconstructed the primary difference and verified all 360 matches. A separate forecast implementation reproduced 755,712 probabilities exactly on this machine. Repeating seed 40 matched nine numeric files. The following chapters document earlier experiments.
+
+# Does the forecasting benefit replicate?
+
+**A second competent classifier gave a positive but inconclusive result on fresh data.** Adding a hidden-state probe to the confidence forecast reduced average Brier loss by 0.002273 on SICK. Six of twelve independent sampling blocks improved. The uncertainty interval included both a small disadvantage and a practically meaningful benefit.
+
+## Primary comparison
+
+We asked whether changing a single prefix would reverse an entailment decision. The forecaster sees one presentation. It already has the prefix, the decision and the model’s confidence. The augmented version adds a score from a decoder trained to recover the prefix from the hidden layer. Both learned exclusively from SNLI examples.
+
+| Forecast training rows | Baseline loss | With probe | Reduction |
+|---|---:|---:|---:|
+| 128 | 0.042283 | 0.042721 | −0.000437 |
+| 256 | 0.038394 | 0.038336 | +0.000058 |
+| 512 | 0.037686 | 0.036229 | +0.001457 |
+| 1,024 | 0.036452 | 0.034179 | +0.002273 |
+
+Lower loss is better. We computed differences before rounding. We specified 1,024 rows as the primary size. Across 1,296 distinct SICK pairs at three training agreements, the adapted DistilBERT classifiers flipped on 467 of 3,888 trials. No run had constant outcomes.
+
+## How much confidence is warranted?
+
+We averaged the three rates within each block and then weighted twelve blocks equally. Resampling blocks 10,000 times gave a 95% interval of [−0.000644, +0.005890]. The two-sided sign-flip reference over 4,096 assignments gave p = 0.247 under sign symmetry. Both inferential criteria failed, even though the estimate exceeded the 0.001 practical reference.
+
+Leaving out one block at a time gave mean gains from +0.000996 to +0.002785. The positive average survives these omissions. Its magnitude still depends on a few large improvements, especially in blocks 47 and 48. This evidence does not establish a transferable benefit.
+
+# What changed in the replication?
+
+## A second independently trained classifier
+
+Typeform fine-tuned an uncased DistilBERT checkpoint on MultiNLI. The earlier DistilRoBERTa checkpoint used SNLI and MultiNLI. The models have distinct pretrained parameters and tokenizers. Both backbones remained frozen. We trained the same binary residual heads and probes, with identical task examples, forecast examples, starts and training agreements.
+
+Before adaptation, DistilBERT answered 455 of 512 separate binary SNLI items correctly, or 88.87% (Wilson 95% interval 85.85–91.31%). A separate inference path agreed on all 32 checked predictions. All 36 adapted classifiers exceeded the 80% SNLI requirement, averaging 87.86%. DistilBERT learned its forecasts from 83.58 flips per 1,024 training examples on average. The previous model averaged 30.11.
+
+## A fresh destination
+
+We used the SICK sentence-pair corpus solely for evaluation. Its official partitions contributed 642 test, 588 train and 66 trial items. Neither presented sentence could occur on either side of any earlier NLI input file after normalization. We prevented reuse of presented and original source sentences across selected pairs. The comparison uses 866 entailments and 430 contradictions. It is a binary research subset, unsuitable for comparison with official three-class scores.
+
+Before adding the prefix, DistilBERT achieved 94.21% binary accuracy on SICK. After adaptation, accuracy averaged over both prefixes was 88.21%. Contradiction recall was only 74.22%, compared with 95.15% for entailment. Overall competence masks this disparity.
+
+## Source overlap
+
+SICK contains transformations of earlier captions. Requiring that even the original source strings had no earlier matches retained 571 pairs. The equal-block reduction fell to +0.001234 [−0.001343, +0.004297]. The stricter check cannot exclude paraphrases or undocumented pretraining exposure. Details and credits appear in REPLICATION.md.
+
+# Separating the model and corpus
+
+The new analysis evaluates both checkpoints on the same SICK examples and on the MultiNLI holdout from the preceding study. All four comparisons use 1,024 training examples per forecast. The final row reconstructs earlier evidence and contributes no new replication.
+
+| Model | Destination | Task accuracy | Flip rate | Gain |
+|---|---|---:|---:|---:|
+| DistilBERT | SICK | 88.21% | 12.01% | +0.002273 |
+| DistilBERT | MultiNLI | 88.63% | 8.89% | +0.003253 |
+| DistilRoBERTa | SICK | 94.50% | 4.94% | −0.000437 |
+| DistilRoBERTa | MultiNLI | 92.39% | 5.07% | −0.000962 |
+
+## Evidence from the earlier holdout
+
+DistilBERT on MultiNLI gave an interval of [+0.000756, +0.006462] and a nominal p of 0.0254. This was one of several secondary comparisons. MultiNLI was already used in the project and in the checkpoint’s training family. The fresh SICK comparison determines the primary conclusion.
+
+The models differed in mean gain by +0.002710 on SICK and +0.004215 on MultiNLI, favoring DistilBERT. The difference between those two contrasts was −0.001505 [−0.004187, +0.001330]. We cannot establish that the model difference varies by corpus. Differences in tokenizer, training supervision and flip frequency also prevent an architectural interpretation.
+
+## Controls on SICK
+
+Adding the frozen classifier’s margin to both forecasts reduced the incremental gain to +0.000734. Boosted trees gave +0.000560. Both are below the practical reference. Shuffled labels and a random direction gave losses of 0.035840 and 0.036476, respectively. The actual probe scored 0.034179. The decoder recovered 93.85% of starting tags. High decoding accuracy alone cannot establish that the tag score helps predict reversals.
+
+# What did the probe change?
+
+## Accounting for the probability updates
+
+For one case let a be the confidence forecast, d the change made by adding the probe and y the observed flip indicator. Expanding the squares gives an exact identity.
+
+**(y − a)² − (y − a − d)² = 2(y − a)d − d²**
+
+The first term rewards adjustments in the direction of the baseline error. The second charges for the squared size of each adjustment. On DistilBERT and SICK these terms averaged +0.004172 and 0.001899. Their difference is the reported +0.002273 gain. This identity explains the loss change without identifying a causal mechanism inside the classifier.
+
+If the baseline were the true conditional expectation of y given its features, any adjustment computed only from those same features would have zero expected first term. Here the baseline is estimated from finite data, and the added score may carry further information. The observed gain can reflect either new information or a change in approximation error.
+
+## Would it help a reviewer?
+
+At the planned review budget of 11 out of 108 cases per classifier, the baseline found 277 of 467 flips. The probe found 270. Both used 396 reviews. Probability scoring rewards small changes across all cases. Review performance depends on which cases cross a ranking cutoff.
+
+The average observed flip rate was 12.01%. The confidence model predicted 11.66% and the probe model 11.04%. In the probe group above 50% estimated risk, mean predicted risk was 83.53% and 87.94% actually flipped. These descriptive bins reuse cases across agreement levels.
+
+## Reproducibility
+
+An independent feature implementation reproduced 145,152 saved logistic probabilities exactly on this machine. A standard-library script recomputed the primary contrast directly from the margins and forecasts. Repeating seed 40 matched all 12 compressed tables. These checks cover computational reproducibility. Independent external replication remains open.
+
+The remaining chapters document the earlier experiments.
+
+# Does more training data make the probe useful?
+
+**We found no reliable benefit from the probe.** We increased the forecast training set eightfold for each of 36 fixed classifiers. Both forecasting methods made smaller errors on average. Starting confidence, decision and tag still gave a lower mean squared error than the same information plus a probe of the classifier’s hidden state.
+
+## A direct test of scarce outcomes
+
+A flip occurs when changing a single prefix token reverses a binary entailment decision. The original forecaster learned from about four flips per classifier. Pooling examples across classifiers in an earlier study mixed different decision rules. Here we fixed each classifier, its tag decoder and its evaluation cases. We increased only the examples available to fit its forecast.
+
+| Fit examples | Mean fit flips | Confidence loss | With probe | Gain |
+|---|---:|---:|---:|---:|
+| 128 | 4.14 | 0.020734 | 0.023220 | −0.002485 |
+| 256 | 7.53 | 0.017868 | 0.019368 | −0.001500 |
+| 512 | 15.28 | 0.017682 | 0.018614 | −0.000932 |
+| 1,024 | 30.11 | 0.018002 | 0.018964 | −0.000962 |
+
+Brier loss is mean squared probability error. Gain subtracts the probe loss from the confidence loss before rounding. Only the final row was the planned primary comparison. The lowest observed mean at 512 is descriptive. Choosing a size using this holdout would compromise the test.
+
+## Primary result on fresh MultiNLI premises
+
+The probe improved 2 of 12 blocks. Mean gain was −0.000962, with a 95% block bootstrap interval of [−0.002622, +0.000477] and a two-sided sign-flip p of 0.300. The interval includes zero. Its upper endpoint falls below the 0.001 practical reference. We cannot establish systematic harm or rule out small improvements.
+
+Paired task accuracy reached 92.39%. The classifier changed its answer on 263 of 5,184 trials. These trials reuse 1,728 unique premises at three agreement levels. Each training size faced exactly the same decisions.
+
+# What the comparison isolates
+
+## Holding the task model fixed
+
+We reconstructed 12 seeds at 60%, 70% and 80% tag agreement. All 36 reproduced their archived starting scores, opposite margins and outcomes on the original 128 fitting examples exactly. Each then received 896 additional SNLI premises and 144 fresh mismatched MultiNLI premises per seed. No forecast fit used an evaluation label. A second implementation rebuilt both logistic forecasts at all sizes from the starting tag, margin and probe score. Maximum absolute discrepancy was zero in this environment.
+
+We reused the original 128 SNLI test examples for fitting and appended examples from SNLI train. The checkpoint had prior exposure to both SNLI and MultiNLI families. The new samples are unused within this project. The experiment cannot guarantee unseen text during checkpoint training.
+
+## Does the gap narrow?
+
+Going from 128 to 1,024 examples reduced average confidence loss by 0.002732 and probe loss by 0.004256. The estimated change in gain was +0.001523 [−0.001504, +0.004733]. The interval includes both a wider and a narrower gap.
+
+At 1,024 examples, training flips ranged from 3 to 82 per classifier. Omitting the most unfavorable block, seed 50, moved average gain to −0.000289. Every single-block omission kept the mean negative. Gains at 60%, 70% and 80% were −0.000743, −0.000707 and −0.001436 respectively.
+
+## Checks on source mix and regularization
+
+With only the 896 newly sampled training examples, confidence loss was 0.018087 and probe loss was 0.019488. The probe also trailed at 128, 256 and 512 new examples. Holding the penalty relative to average loss fixed by reducing C from 1 to 0.125 at the largest size gave a gain of −0.000764. Adding the original frozen margin to both models gave −0.001111. Boosted trees gave −0.000910. These comparisons are exploratory.
+
+# Ranking and probability calibration
+
+## Which cases deserve review?
+
+Imagine a reviewer can inspect 14 of 144 decisions per classifier. We sorted the 1,024-example forecasts from highest to lowest risk, breaking ties by input order. Across 36 classifiers, both methods sent 504 decisions to review.
+
+| Ranking | Flips caught | Precision | Share of flips caught |
+|---|---:|---:|---:|
+| Starting confidence model | 233 | 46.23% | 88.59% |
+| Confidence plus probe | 234 | 46.43% | 88.97% |
+
+The probe caught one additional flip in aggregate. This review budget was chosen after the primary analysis. The difference is too small to support a deployment recommendation. Ranking and probability accuracy answer different questions.
+
+## Where the probabilities miss
+
+The actual flip rate was 5.07%. The confidence model predicted 6.44% on average and the probe model predicted 6.51%. Among 286 decisions assigned a probability above 50% by the baseline, mean predicted risk was 81.77% and 73.78% flipped. The probe selected 296 such decisions, predicted 81.16% and observed 70.61%. The two groups can contain different decisions.
+
+The forecast was particularly informative at the low end. None of the 3,882 decisions given at most 1% risk by the baseline flipped in this sample. The corresponding probe group contained 3,924 decisions and zero flips. This observation does not guarantee safety on future cases.
+
+## Limits on inference
+
+The analysis averages the three rates within each seed and resamples 12 whole blocks 10,000 times. The sign-flip reference enumerates all 4,096 assignments under a symmetry assumption. These intervals reflect variation across the fitted blocks for one checkpoint and sampling procedure. Artificial prefixes, binary labels and repeated model families limit generalization. A useful next experiment would validate calibration on a new corpus with a second competent encoder. The following chapters preserve the earlier studies.
+
+# Does the probe help a competent classifier predict its own flips?
+
+**The confidence baseline won on fresh MultiNLI examples.** The classifier changed its answer on 287 of 4,608 paired trials. We tried to predict these changes from the first presentation alone. Adding a representation probe raised average Brier loss from 0.024705 to 0.028157. Lower is better.
+
+## What we measured
+
+Each premise and hypothesis comes with a binary decision, contradiction or entailment. We attach A or B to the premise. During training the tag agrees with the label at a controlled rate. During evaluation we ask whether changing just that tag reverses the decision. A forecast of 0.2 costs 0.04 if the decision holds and 0.64 if it changes.
+
+We trained the forecaster on SNLI outcomes. It sees the starting tag, its agreement with the starting prediction and a flexible function of starting confidence. The augmented model also sees a signed score from a linear tag decoder. Both issue probabilities before we score the opposite presentation. Neither sees the true label or the other representation at prediction time.
+
+## Primary result on MultiNLI mismatched
+
+For each block we averaged the reduction in squared error equally across 60%, 70% and 80% training agreement. Each rate reused the same 128 premises per block. Thus 1,536 distinct premises contributed to 12 block estimates. Only two favored the probe. All leave-one-block-out averages were negative, ranging from −0.003955 to −0.002076.
+
+**Mean reduction −0.003451.** The 95% percentile interval from 10,000 whole-block resamples was [−0.007774, −0.000186]. The two-sided sign-flip reference gave p = 0.083 across 4,096 assignments. Resampling estimates variation across observed blocks. Sign flipping assumes symmetry under the null and gives a different reference distribution. With 12 blocks the methods disagree about excluding zero. The planned benefit criterion failed. Evidence for harm remains uncertain.
+
+The decoder recovered 73.31% of tags. Recovering the tag does not tell us whether the task decision will cross its boundary. This limits what we can infer from the earlier positive MiniLM result.
+
+# Independent competence and transfer
+
+## Before any adaptation
+
+An untagged, held-out SNLI validation sample gave 494 correct binary decisions in 512 attempts, or 96.48% (Wilson 95% interval 94.51–97.76%). Recall reached 95.47% for contradiction and 97.40% for entailment. Accuracy with neutral still available as an answer was 91.41% on these binary items. A separate unpadded forward computation agreed on all 32 checked native decisions. This checks the implementation on a subset. It is not an external replication.
+
+All 36 primary heads cleared the 80% accuracy requirement on both presentations averaged together. Mean accuracy was 95.21% and the lowest was 92.97%. The heads shared this 512-item check. They do not supply 36 independent replications of the competence test.
+
+## Three destinations
+
+| Evaluation | Paired accuracy | Flip rate | Baseline loss | Probe loss |
+|---|---:|---:|---:|---:|
+| SNLI | 95.93% | 3.10% | 0.013975 | 0.014680 |
+| MultiNLI | 91.74% | 6.23% | 0.024705 | 0.028157 |
+| ANLI | 48.19% | 16.23% | 0.078125 | 0.089077 |
+
+Paired accuracy gives both tags equal weight. The same frozen checkpoint before adaptation scored 97.14%, 94.11% and 47.83% respectively. SNLI gain was −0.000706 [−0.001971, 0.000402]. ANLI gain was −0.010952 [−0.024183, −0.000498]. Treat ANLI as a stress test. Even the original checkpoint struggled there.
+
+## Scope of the experiment
+
+The 8,960 normalized premises were disjoint across roles and blocks. We excluded eligible premises from both earlier source splits. The checkpoint had already trained on the SNLI and MultiNLI families. Freshness applies to this project's samples. Semantic paraphrases and exposure during pretraining remain possible. We used one frozen DistilRoBERTa checkpoint with new residual heads, artificial prefixes and binary labels. These results do not establish transfer to unrestricted text, other models or full fine-tuning.
+
+# What changed the decisions?
+
+On MultiNLI, increasing the training correlation consistently increased average sensitivity to the tag. Adding the decoder to the forecast failed to reduce average loss at any of the six rates.
+
+| Training agreement | Accuracy | Flips | Brier reduction |
+|---|---:|---:|---:|
+| 50% | 92.77% | 2.86% | −0.001669 |
+| 60% | 92.25% | 4.30% | −0.003052 |
+| 70% | 91.86% | 6.25% | −0.002594 |
+| 80% | 91.11% | 8.14% | −0.004708 |
+| 90% | 89.71% | 12.37% | −0.004622 |
+| 95% | 88.38% | 15.43% | −0.005957 |
+| Alternating tags | 92.38% | 2.47% | −0.002502 |
+
+## Intervention at the same training budget
+
+Alternating tags for each example across epochs reduced flips by 9.90 percentage points against 90% agreement (paired interval −12.76 to −7.16 points). Accuracy rose by 2.67 points [0.85, 4.62]. Both fits used 60 updates. The 50% arm performed similarly. This comparison leaves open how much of the benefit comes from removing correlation alone.
+
+## Alternative explanations
+
+At the three primary rates, a prevalence-only forecast cost 0.058724. Shuffling the decoder and using a random direction cost 0.027726 and 0.025407. Adding the original model's starting margin to the confidence model still gave a probe reduction of −0.003502. Boosted trees gave −0.001289. Two of 36 MultiNLI runs had constant outcomes. We kept both.
+
+The forecast fit saw only 4.14 flips per 128 examples on average. After seeing the result we pooled training sets from 1, 3, 6 or 12 blocks at the same rate. With default regularization, gains were −0.003451, −0.000363, +0.000062 and −0.000208. The largest pool averaged 49.67 events. Pooling also mixes different classifiers. No pooled probe beat the original confidence baseline in absolute loss. A cleaner follow-up would increase examples within each fixed classifier, reserving a new destination before fitting.
+
+The remaining chapters preserve the earlier language and synthetic studies in historical order of release, newest first.
+
+# Does a flip forecast transfer to language?
+
+We found a small forecasting benefit for MiniLM when the forecast learned from SNLI examples. The effect was concentrated at 60% tag agreement and depended heavily on one seed. Reusing a forecaster trained on chains made errors larger on SNLI. A second language encoder did not show a consistent gain.
+
+## Experimental separation
+
+For each of six seeds we held out every premise used by the earlier pilot. We selected one entailment or contradiction pair per fresh premise and allocated 384 premises to classifier training, 192 to tag decoding, 384 to flip forecasting and 384 to SNLI evaluation. Each block had 256 additional matched MultiNLI evaluation premises. The six blocks were disjoint. The same examples recur across settings and architectures.
+
+A two-class head and metadata embeddings were added to each pretrained model. We fine-tuned all parameters with AdamW for 48 updates. A single token at position one was changed between presentations. Input checks verified that no other token changed. Expected tag agreement was 50%, 60%, 70%, 80% or 90%. We used matched initialization, order and uniforms across rates within each encoder and seed. The 55% MiniLM follow-up was exploratory.
+
+## One presentation, then the outcome
+
+The forecast starts with a random tag t, task logit a and final CLS representation h. The baseline uses t, the indicator that the decision matches t, absolute logit and its hinges at 1, 2, 4, 8 and 16, with margin terms interacting with the indicator. The augmented model adds t times the tag decoder logit. Training-only standardization and logistic C = 1 are fixed. We then evaluate the opposite token to learn if the class changed. Paired outcomes are available in the forecast-training split. No counterfactual or gold label from evaluation enters the forecast.
+
+Let Y indicate a flip and let p and q be the baseline and augmented probabilities. Each example contributes (p − Y)² − (q − Y)². A positive value means the probe reduced Brier loss. The primary contrast averages these differences over examples, then equally over 60%, 70% and 80% within seed, then across seeds. That gives 6,912 evaluations on 2,304 distinct SNLI premises for MiniLM.
+
+## Primary estimate
+
+Loss fell from 0.008397 to 0.006851. The reduction was **0.001546 [0.000267, 0.003540]**. It exceeded the 0.001 practical reference as a point estimate. The 95% percentile interval includes gains below that reference. The baseline that always predicted training flip prevalence scored 0.027651. Adding a random direction or shuffled decoder gave 0.008408 and 0.008579. The controls each use one draw per seed and condition.
+
+# The gain came from a narrow range
+
+## Every rate and every seed counts
+
+The table gives MiniLM means on SNLI. Constant runs have all or no flips. A perfect constant forecast can give zero loss while saying nothing about how examples rank. All runs remain in the main estimate.
+
+| Agreement | Flip rate | Paired task accuracy | Constant runs | Brier gain |
+|---|---|---|---|---|
+| 50% | 5.56% | 53.34% | 1 / 6 | +0.000551 |
+| 55% exploratory | 23.91% | 51.45% | 1 / 6 | +0.002705 |
+| 60% | 44.01% | 51.69% | 2 / 6 | +0.004638 |
+| 70% | 99.91% | 50.00% | 5 / 6 | −0.0000004 |
+| 80% | 100% | 50.00% | 6 / 6 | 0 |
+| 90% | 100% | 50.00% | 6 / 6 | 0 |
+
+At 60%, the numbers of flips out of 384 were 384, 0, 381, 134, 58 and 57. An average near 44% conceals radically different models. At the three primary rates the decoder recovered every starting tag. Perfect decoding alone could not distinguish models with zero versus universal flipping.
+
+## Uncertainty and influence
+
+Four of six block gains were positive. One was zero and one slightly negative. Resampling six whole blocks 10,000 times gave the positive lower endpoint specified in the frozen plan. Under a symmetric null, 8 of 64 sign assignments gave an absolute mean at least as large, a two-sided reference of 0.125. The bootstrap describes the empirical distribution of six blocks. It can convey excess precision when many settings are constant. Neither calculation supports a broad guarantee of improvement.
+
+| Seed | Mean gain | Gain excluding this seed |
+|---|---|---|
+| 20 | 0 | 0.001855 |
+| 21 | −0.000001 | 0.001855 |
+| 22 | 0.000019 | 0.001851 |
+| 23 | 0.006018 | 0.000652 |
+| 24 | 0.001655 | 0.001524 |
+| 25 | 0.001584 | 0.001538 |
+
+Seed 23 accounted for 64.9% of the sum of gains. Dropping it moves the point estimate below the practical reference. The leave-one-out calculation is a diagnostic added after inspection. No seed was dropped from the reported primary result.
+
+# Which part transferred?
+
+## Same forecaster, different corpus
+
+The classifier, decoder, feature scaling and forecast coefficients learned from SNLI were frozen before MultiNLI evaluation. The cross-corpus comparison uses 1,536 distinct MultiNLI premises, or 4,608 evaluations over the three intermediate settings per encoder. The table shows equal-weight means. Smaller Brier losses are better.
+
+| Encoder and evaluation | Baseline | With probe | Gain | 95% seed interval |
+|---|---|---|---|---|
+| MiniLM on SNLI | 0.008397 | 0.006851 | 0.001546 | [0.000267, 0.003540] |
+| MiniLM on MultiNLI | 0.012394 | 0.008443 | 0.003950 | [0.000544, 0.008756] |
+| BERT L2 on SNLI | 0.014700 | 0.014632 | 0.000068 | [−0.000258, 0.000588] |
+| BERT L2 on MultiNLI | 0.012670 | 0.012887 | −0.000217 | [−0.000851, 0.000281] |
+
+MiniLM improved in five of six MultiNLI blocks. Thirteen of its 18 evaluation runs there were constant. The boosted-tree sensitivity check gave gains of 0.001358 on SNLI and 0.004505 on MultiNLI. In contrast, BERT L2 flipped on just 2.56% of SNLI and 1.71% of MultiNLI pairs. Low sensitivity can also reflect failure to learn. Its paired task accuracy was 50.89% and 51.42% respectively.
+
+## Moving the coefficients from synthetic chains
+
+For each seed we refit forecasts on the earlier 90% chain forecast-training split, removing distance so inputs had common dimensions. We retained the chain scalers and coefficients, with the language-specific decoder supplying the probe feature. On MiniLM SNLI, adding the probe increased loss from 0.090102 to 0.090581. Both were worse than the SNLI prevalence baseline. On MultiNLI the corresponding losses were 0.087709 and 0.088011. The direct transfer failed. Different logit scales and base rates are plausible explanations. No target-domain recalibration was applied.
+
+## What this establishes
+
+At the primary rates MiniLM paired task accuracy averaged 50.56% on SNLI and 50.29% on MultiNLI. The study measures shortcut behavior in weak task models. It leaves open whether a competent inference system shows a useful gain. All comparisons beyond the registered primary contrast are secondary. The next test should first establish task competence independently, then test the forecast on fresh premise blocks.
+
+See [SNLI](https://aclanthology.org/D15-1075/), [MultiNLI](https://aclanthology.org/N18-1101/), [MiniLM](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) and [BERT L2](https://huggingface.co/google/bert_uncased_L-2_H-128_A-2). LANGUAGE.md records the exact revisions and procedure.
+
+
+# Earlier study · nine-entity chains
+
+The decoder improved a confidence-aware logistic forecast in 18 of 20 blocks. Its average contribution was small. A different forecasting method gave a weaker and uncertain result. The earlier paired diagnostic, described later, observes both tag states and answers a different question.
+
+## A test on new chains
+
+Nine entities give 9! / 2 = 181,440 reversal groups, disjoint from the earlier eight-entity universe. After one shuffle we assigned 20 nonoverlapping blocks of 5,000 groups. Each block contains both orientations of 2,500 task-training, 500 decoder, 1,000 forecast-training and 1,000 evaluation groups. Each role is separate. The same blocks support three agreement rates. The primary analysis uses 90%. The original MLP receives 36 signed edges and one tag. An independent reachability check verifies labels.
+
+Choose a random starting tag t independently of the label. Write a for the task logit, h for the last hidden vector, and uᵀh + b for the decoder logit. The single new feature s = t(uᵀh + b) measures support for the presented tag. We forecast before revealing the opposite state. The target is whether the two classifications disagree. Gold labels and the second task logit are unavailable to the forecaster.
+
+The baseline includes distance indicators, t, whether the predicted class matches t, and absolute margin m = |a|. Confidence is sigmoid(m). To allow nonlinear effects we add max(m − k, 0) for k in {1, 2, 4, 8, 16}. The margin and its hinges interact with tag match. Both logistic forecasts use training-only standardization and C = 1. All layers and forecast parameters are frozen at evaluation.
+
+## Small residual signal
+
+On 40,000 evaluation chains, 33.16% flipped and starting accuracy was 81.27%. The decoder read 88.66% of starting tags correctly. Distance alone gave Brier loss 0.166995. The confidence-aware baseline scored 0.025985. Adding s gave 0.025252, a reduction of 0.000733 [0.000396, 0.001024]. AUROC moved from 0.993985 to 0.994408. Lower Brier loss means a smaller mean squared probability error.
+
+The 95% interval resamples 20 matched seed blocks 10,000 times. The estimate clears zero and falls below the frozen practical reference of 0.001. Its interval includes that reference. Relative loss fell 2.82%. One random direction and one shuffled-label decoder per seed gave 0.025956 and 0.026094. The gain is specific to the tested features and model family.
+
+An exploratory boosted-tree check used 80 iterations, seven leaves and L2 penalty one. Repeated models matched the stored starting logits and decoder scores. Gain was 0.000370 [−0.000074, 0.000804]. Trees had higher baseline loss. This weakens a claim of consistent added value across forecasting methods.
+
+# Where the result changes
+
+## Confidence and training agreement
+
+For a binary classifier a flip requires the signed change to cross the starting margin. A high margin can still be crossed when the tag has a large effect. In the 90% experiment, 28,883 of 40,000 starting predictions exceeded 99% confidence. The probe helped mostly in this group. Confidence here describes the model’s own softmax-equivalent probability. It need not be calibrated.
+
+| Starting confidence | Examples | Baseline Brier | With probe | Reduction |
+|---|---|---|---|---|
+| 50–75% | 2,285 | 0.000246 | 0.000362 | −0.000116 |
+| 75–90% | 2,500 | 0.000531 | 0.000578 | −0.000047 |
+| 90–99% | 6,332 | 0.011852 | 0.011888 | −0.000036 |
+| 99–100% | 28,883 | 0.033249 | 0.032223 | 0.001026 |
+
+Bins include their upper endpoint. Each loss averages seed-specific means. The grouping is descriptive. At 75% training agreement, overall gain was 0.000227 [0.000081, 0.000394]. At 99% it was 0.001328 [0.000805, 0.001899]. These are secondary comparisons on the same groups.
+
+## Transfer to images
+
+We averaged 2×2 pixel blocks and deduplicated before splitting the 10,000 public test images per source as new research pools. Each seed uses 5,000/1,000/2,000/1,600 unique images across the four roles, balanced by binary target. We omit distance. The 10 seeds reuse some images. These experiments do not estimate official benchmark accuracy.
+
+| Task | Flips | Starting accuracy | Masked accuracy | Brier reduction |
+|---|---|---|---|---|
+| MNIST parity | 11.02% | 93.13% | 96.79% | 0.000528 |
+| Fashion classes 5–9 vs 0–4 | 23.86% | 85.80% | 91.94% | 0.002765 |
+
+The 95% intervals were [0.000129, 0.001057] and [0.001252, 0.004507]. Gains were positive for seven and ten seeds respectively. Masking produced zero flips, so ranking flip risk there is undefined. Fashion’s arbitrary class grouping and greater task difficulty could affect the result. The magnitudes cannot be attributed to dataset identity alone.
+
+Images come from [MNIST](https://huggingface.co/datasets/ylecun/mnist) by LeCun, Cortes and Burges and [Fashion-MNIST](https://github.com/zalandoresearch/fashion-mnist) by Xiao, Rasul and Vollgraf. See TRANSFER.md for the exact inputs, checksums and protocols.
+
+
+# A real language stress test
+
+## One token can dominate the classification
+
+We fine-tuned all-MiniLM-L6-v2 on binary SNLI examples. A 100-premise smoke run preceded three runs with 500 normalized premises each. We exclude ambiguous and neutral examples. In each run, 300 premises train the model, 100 calibrate probes and 100 evaluate behavior. Distinct hypotheses about the same premise stay together. The number of sentence pairs therefore varies. These are local splits of the source training file.
+
+For each example, the same tokenized sentence pair receives one of two metadata IDs. We truncate the sentence pair once and verify that exactly one ID changes. Each model uses a new classification head, one epoch of AdamW, batches of eight and learning rate 0.00002. Each condition starts from matched parameters and order within a seed. Final CLS vectors are probed with the same logistic procedure at every layer.
+
+The visible condition uses 90% expected tag agreement. Clean training uses a fixed third token. Because the clean arm encounters unseen IDs at evaluation, a follow-up control exposes the same two tokens during training at 50% expected agreement. That control was added after the original pilot.
+
+## What the three seeds show
+
+| Seed | Evaluation pairs | Visible flips | Clean flips | Randomized flips |
+|---|---|---|---|---|
+| 1 | 265 | 100.00% | 2.26% | 1.13% |
+| 2 | 242 | 100.00% | 1.24% | 14.88% |
+| 3 | 257 | 100.00% | 1.17% | 1.56% |
+
+The visible models predicted the tag on every pair. Accuracy was 100% when the tag agreed with the label and zero otherwise. Balanced accuracy was 50%. The mean absolute movement in positive-class probability was 0.7854. Perfect final-layer decoding and 100% flips in this arm leave no variation for a ranking test.
+
+The fixed-token models averaged 1.56% flips, 63.82% paired accuracy and 75.31% final-layer decoding. The randomized arm averaged 5.85% flips, 62.23% paired accuracy and 71.98% final-layer decoding. Its large seed variation cautions against treating the fixed-token control as an interchangeable baseline.
+
+## Scope of the evidence
+
+This is a small, deliberately easy shortcut with binary labels, a newly initialized classifier and few updates. Premise grouping limits within-run leakage. Examples may recur across seeds. A constant outcome on this pilot does not imply that other encoders or natural cues behave similarly. No single-presentation forecast was fit to the language data.
+
+Sources include [Bowman et al., SNLI](https://aclanthology.org/D15-1075/) and the [MiniLM model card](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2). TRANSFER.md records revisions and access instructions. language.csv includes the smoke run separately and gives seed-specific behavior and decoding for layers zero through six.
+
+
+# Earlier study · paired forecasts
+
+A tag can reveal itself in a network even when its effect on a particular decision is small. We tested two forecasting questions separately. The model-level test failed to show improvement. For individual chains, a paired score improved forecasts conditional on knowing both hidden states.
+
+## What changed between the two predictions?
+
+A chain lists eight distinct entities in descending order. Only seven adjacent comparisons are supplied. For each unordered pair i < j, the feature is +1 for a listed i → j edge, −1 for the opposite edge and zero otherwise. The binary target is whether A precedes B. Iterated reachability from A independently checked each label. A tag of ±1 agrees with the target with probability r during training. Swapping it leaves every fact and the label fixed.
+
+Of 20,160 reversal groups, 2,163 lay outside the union of the ten documented runs. We drew 1,000 of those groups once, giving 2,000 reserved chains. Other undocumented exposure cannot be ruled out. The ten models per condition retain their original training and calibration data. Historical results informed the plan. The reserve tests new examples under those same fitted models.
+
+## Forecasting protocol
+
+A flip occurs if the two logits lie on opposite sides of zero, counting zero as positive. Each historical seed supplies six visible-tag models. Leave one seed out across all six settings. On the other nine seeds, estimate separate means of flip rate f and decoder accuracy q for each r. Regress centered f on centered q using one common slope β. Predict the held seed using its reserved decoder accuracy.
+
+**Agreement alone** uses mean f at r. **Augmented** adds β times the deviation of q from its historical training mean at r and clips to [0,1]. The loss is squared error, averaged equally over rates within each held seed. The method requires tag labels but no reserved task outcomes to fit the forecast.
+
+Mean squared error rose from 0.000804 to 0.000819. The reduction was −0.0000149 with a paired percentile interval from −0.0000345 to approximately zero. At r = .90 the reduction was −0.000007 with interval [−0.000043, 0.000027]. At 1.00 every model flipped every time. There is no variation to predict there.
+
+## What the intervals cover
+
+Each of 10,000 bootstrap draws resamples ten whole seed contrasts. Rates and directions stay matched. Reversals are dependent and all models share the reserve. Training folds overlap. These intervals describe variation in the observed seed scores conditional on the chains and fitted folds. They omit uncertainty from drawing new chains or refitting the forecasting procedure. Secondary intervals are descriptive, without multiplicity correction.
+
+# A signal at the example level
+
+## Distance leaves room for prediction
+
+At r = .90, two logistic regressions with C = 1 were fit separately for each seed on 1,000 calibration chains. The baseline uses one-hot distance. The second adds the absolute change in the fixed linear probe logit across tag states. The same calibration examples fit the decoder using tag labels. This can inflate calibration fit. Final evaluation uses only reserved chains. A constant calibration target yields that constant probability.
+
+The mean squared error of a probability forecast against a binary outcome is its Brier loss. It fell from 0.14241 to 0.13159, a reduction of 0.01082 [0.00894, 0.01298]. This is a retrospective diagnostic. Obtaining both states already requires processing both tags. The result cannot establish that the probe forecasts a flip from a single presentation.
+
+## A confound within indirect comparisons
+
+On the reserve, 552 direct chains had zero flips. The other 1,448 averaged 33.49%. Direct queries have a dedicated A/B feature. Excluding either entity at a chain endpoint further changes the population. Among interior indirect cases the breakdown was as follows.
+
+| Edges | Chains | Reversal groups | Mean flip rate |
+|---|---|---|---|
+| 2 | 288 | 144 | 50.21% |
+| 3 | 212 | 106 | 83.54% |
+| 4 | 126 | 63 | 81.90% |
+| 5 | 72 | 36 | 82.22% |
+
+Five minus two gives 32.01 percentage points [25.83, 38.23]. The curve levels off after three. Distance changes the set of possible positions and local features. A classifier exploiting endpoints or common neighbors could produce this pattern without learning transitive closure.
+
+## The original results and the new sample
+
+Retraining the historical .90 condition gave 91.185% decoding, 24.925% flips, 98.725% aligned accuracy and 73.800% conflicting accuracy. All four matched the saved per-seed values. On the reserve the corresponding values were 91.12%, 24.25%, 98.77% and 74.53%. Mean absolute probability movement was 0.22377 and mean signed logit change was +5.455. With the tag set to zero the original fitted model scored 90.05%. A rule returning the tag alone always flips and scores 50% across the pair.
+
+# Which direction carries the change?
+
+## Projection and readout
+
+Let Δh = h₊ − h₋ and let d have unit length. Decompose h₋ into its perpendicular residual and d times its scalar projection. Replace only that scalar with dᵀh₊. Recombining gives the patch
+
+**h′ = h₋ − d(dᵀh₋) + d(dᵀh₊) = h₋ + d(dᵀΔh).**
+
+For a final logit wᵀh + b the bias cancels. The change is **(wᵀd)(dᵀΔh)**. Choosing d = w / ‖w‖ for nonzero w recovers wᵀΔh identically. If w is zero every change vanishes. This control checks the algebra. Many states share the same scalar output.
+
+For a uniform random direction in k dimensions, reflection symmetry makes off-diagonal entries of E[ddᵀ] zero. Rotation symmetry makes diagonal entries equal. Their sum is one by unit norm, so E[ddᵀ] = I/k. Expected signed logit change is wᵀΔh/k. Taking an absolute value prevents cancellation and the sigmoid has a slope that depends on the starting logit. Neither operation commutes with expectation in general.
+
+## Two dimensions suffice
+
+Take h₋ = (−1, −0.5), h₊ = (1, 0.5), w = (0, 3), b = 0. The first coordinate perfectly distinguishes these two tags. Patching its axis moves the logit by zero. Full substitution moves it from −1.5 to +1.5. A random unit direction has expected signed change 1.5. This example separates decoding from transmission even with a decision flip.
+
+## Measured patches at 90% agreement
+
+Starting at each tag in turn, we measured absolute probability movement, absolute logit error to the destination, sign agreement, accuracy change and coordinate violations per pair before averaging. Layer one feeds through the remaining tanh layer. We normalized the calibration mean difference and fixed decoder weight and compared 100 normalized Gaussian draws per layer and seed.
+
+Final-layer shifts averaged 0.00308 along the probe, 0.00659 for random directions, 0.22479 along the mean and 0.22377 under full substitution. Probe minus random was −0.00351 [−0.00495, −0.00190]. Mean-direction logit error was still 0.508. Full and readout controls recovered logits to numerical precision.
+
+First-layer probe shifts averaged 0.05873 versus 0.00761 for random directions. At the final layer 99.25% of probe patches and 93.72% of mean patches put at least one coordinate outside the tanh range. Even an in-range vector may be unreachable. The experiment measures downstream responses to constructed states and cannot identify a unique natural mechanism.
+
+# Training, controls and transfer
+
+## One optimizer trajectory
+
+Each seed shuffles canonical groups into 5,000 training, 1,000 calibration and 2,000 historical test chains including reversals. The same uniforms and initial weights are reused across rates. The 64 → 32 tanh classifier uses Adam, step size .003, batches of 128 and 40 epochs. Snapshot hooks copy weights at initialization, epoch 10 and epoch 40 without restarting Adam. Forward probabilities were checked against the fitted estimator. The hooks depend on scikit-learn 1.8 internals.
+
+On the reserve at .90 the final-layer fixed decoder scored 99.99%, 98.71% and 91.12% at those checkpoints. Flips were 16.25%, 34.20% and 24.25%. Initial paired task accuracy was 49.97%. Layer one retained perfect tag decoding. A random feature map can preserve tag information before any task learning.
+
+Both tag variants have equal weight, making ordinary decoder accuracy equal to balanced accuracy. Two grouped folds keep both tags and reversals together. We compared C = .01 or 1 against eight tanh units with penalty .001 or 1, refitting the best of each family on calibration. Final tuned scores were 91.12% and 90.61%. The nonlinear budget was limited. All 300 nonlinear fits reached 100 epochs and all 120 task fits reached 40. These results concern fixed budgets.
+
+One label permutation gave 55.21%. An exploratory check including that draw used 100 permutations per seed and averaged 49.70%. A single random labeling can correlate with a strong tag feature. This check was added after evaluation.
+
+## Capacity and balancing
+
+Reducing widths to 32 → 16 increased flips by 1.30 points and reduced paired accuracy by 0.79 points. For mitigation, both arms sample 1,250 reversal groups and present each of 2,500 chains twice per epoch. One repeats the original tag and the other pairs it with the opposite tag. Both use 1,600 updates. Flips fell from 28.95% to 0.89% and paired accuracy rose from 84.17% to 89.86%. The all-zero control trained on 5,000 distinct chains reached 93.95%. That comparison also changes data diversity.
+
+## Handwritten digits
+
+We scaled pixels by 1/16, deduplicated by pixel vector, stratified by parity and sampled 1,100/300/360 rows with equal class counts. Visible .90 tags gave 16.08% flips [14.39%, 17.89%] and 90.88% paired accuracy. Masking throughout gave zero flips and 97.14% accuracy. Splits need not separate writers. No language result follows.
+
+Data credit goes to [UCI Optical Recognition of Handwritten Digits](https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits), CC BY 4.0, via scikit-learn. For context see [Hewitt and Liang on probe controls](https://aclanthology.org/D19-1275/). Our shuffled-label diagnostic differs from their control task.

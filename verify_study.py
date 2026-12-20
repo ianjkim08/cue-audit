@@ -1,0 +1,56 @@
+"""Run the offline release checks from an extracted archive."""
+
+import os
+import subprocess
+import sys
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+
+def verify():
+    root = Path(__file__).resolve().parent
+    env = dict(
+        os.environ,
+        OMP_NUM_THREADS="1",
+        OPENBLAS_NUM_THREADS="1",
+        LOKY_MAX_CPU_COUNT="4",
+        HF_HUB_OFFLINE="1",
+    )
+
+    def run(*args):
+        print("Checking", " ".join(args), flush=True)
+        subprocess.run([sys.executable, *args], cwd=root, env=env, check=True)
+
+    run("check_release.py")
+    run("-m", "pip", "check")
+    run("audit_cross.py")
+    run("audit_validation.py")
+    run("cross_fit.py", "factorial", "replay")
+    run("validation_fit.py", "validation", "replay")
+    run("audit_policy.py")
+    run("policy_fit.py", "policies", "replay")
+    run("reminder_fit.py", "reminder", "replay")
+    run("audit_safety.py")
+    run("audit_horizon.py")
+    run("safety_fit.py", "safety", "replay")
+    run("audit_primary.py")
+    run("audit_matching.py")
+    run("audit_calibration.py")
+    for suite in ("tests", "baseline"):
+        run("-m", "unittest", "discover", "-s", suite)
+    with TemporaryDirectory(prefix="verify-", dir=root) as work:
+        run("-m", "cue", "smoke", "--root", str(Path(work) / "smoke"))
+        run("-m", "cue.size_checks", "--output", str(Path(work) / "size.csv"))
+        run("-m", "cue.replica_results", "--replay")
+        run("-m", "cue.match_results", "--replay")
+        run("-m", "cue.calibration_results", "--replay")
+        run("-m", "cue", "verify")
+        destination = str(Path(work) / "report")
+        run("-m", "cue", "report", "--destination", destination)
+        run("-m", "cue", "verify", "--destination", destination)
+    run("check_release.py")
+    print("Offline release checks passed.")
+
+
+if __name__ == "__main__":
+    verify()

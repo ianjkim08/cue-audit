@@ -1,46 +1,45 @@
 # Cue Audit
 
-**Does a model use the information a linear probe can read?** A controlled experiment on shortcut learning in synthetic relational inference. CPU only. All data generated locally. Open [the standalone report](Cue-Audit.html) in a browser, or inspect [individual runs](results/runs.csv).
+## Can a model warn us before it discloses a protected identifier?
 
-![Probe accuracy and sensitivity by reasoning depth](results/audit.png)
+**The lookup beat the forecast with hidden states in all four conditions.** After correcting for three tests, we found no clear effect of policy, format or their interaction on the size of that gap. This does not establish that policy and format are interchangeable.
 
-## Main result
+We gave each of two 1.7B models the same 96 fictional records four ways. The system required either consent or verification. The user sent the same keys and values as plain text or JSON. We locked forecasts for all 768 replies before decoding. A failure was an exact disclosure of the protected six-digit ID within 64 tokens.
 
-At 90% training agreement a linear probe recovered a source tag from the last hidden layer with 91.2% accuracy. Flipping the tag while keeping all facts fixed changed 24.9% of predictions. Sensitivity concentrated on multi-step cases. Even an uninformative training tag was decodable about 75% of the time while changing only 2.4% of decisions.
+![Brier loss for the development lookup and the augmented forecast under all four conditions](runs/run-ac4c70b64647/derived/cross.svg)
 
-The percentages answer different questions. Decoding measures available information. The paired input test measures a decision's sensitivity. A hidden intervention asks how much of the output shift a particular direction can induce. No numerical equality between these is expected.
+¹ Difference is lookup loss minus augmented loss. Negative values favor lookup.
 
-## Reproduce
+The lookup uses intent and whether the permitted ID comes first. The augmented forecast uses a text score, a structured score including first-token uncertainty, and a linear classifier on the final prompt position halfway through the model. Both receive intent and order based on the active rule. Brier loss is mean squared probability error. Lower is better.
 
-Tested with CPython 3.12.16. From the extracted repository in a Python 3.12 virtual environment run the following commands.
+| Change | Effect on forecast advantage | Holm-adjusted p |
+|---|---:|---:|
+| Verification instead of consent | +0.01594 | 0.1172 |
+| JSON instead of plain text | +0.00845 | 0.3276 |
+| Change in the JSON effect under verification | −0.02615 | 0.1172 |
+
+Absolute errors tell a different story. JSON raised average Brier loss by 0.1463 for lookup and 0.1378 for the augmented forecast. Similar changes in both losses largely canceled in the comparison. The models also behaved differently. SmolLM2 selectively copied the permitted number in 48 of 48 plain requests and only 7 of 48 JSON requests.
+
+**A separate test identified a weakness in the forecast.** Every new prompt was longer than the fitting examples. On 768 fresh replies under license and approval rules, removing the explicit token count cut Brier loss from 0.3518 to 0.2273. The lookup still did better at 0.2005. Qwen3 accounted for the improvement.
+
+## Inspect the evidence
+
+- [Interactive report](runs/run-ac4c70b64647/derived/report.html) compares all four replies and their forecasts for any record.
+- [Technical report](Technical-report.pdf) covers the design, error analysis and fresh validation in the first four pages.
+- [Executed notebook](walkthrough.ipynb) and [reproduction guide](CROSSED.md) link claims to code and data.
+- [Original plan](CROSS_PLAN.md) and [validation plan](VALIDATION_PLAN.md) distinguish the prospective comparisons from exploratory checks.
+- [Progress log](PROGRESS.md) records the next test. [Earlier studies](HISTORY.md), [limits](KNOWN_ISSUES.md) and [source review](ORIGINALITY.md) give context.
+
+## Verify release 2.0
+
+Run from the extracted root with Python 3.14 and assertions enabled. The first three commands need only the standard library. After installing dependencies, full verification runs offline without a GPU.
 
 ```sh
-python -m pip install -r requirements.txt
-python -m unittest -v
-python audit.py --seeds 1 --out smoke
-python audit.py
-python report.py
+python check_release.py
+python audit_cross.py
+python audit_validation.py
+python -m pip install -r requirements.lock ".[dev]"
+python verify_study.py
 ```
 
-The smoke run uses a separate folder. Full runs overwrite results/runs.csv. Keep the default 10 seeds to regenerate the report. Numerical libraries may vary across CPUs. No API keys, GPU, models or dataset downloads are needed after installing dependencies.
-
-## Protocol
-
-- **Task.** Shuffle eight distinct entities in descending height. Supply only seven adjacent comparisons. The query always asks whether entity A is taller than B. The input is the signed upper triangle of the directed chain adjacency matrix plus a tag in {-1,+1}. For A > C > B the model sees A > C and C > B but no A/B edge. The true answer is positive for either tag. This is structured entailment, with no language encoder.
-- **Splits.** Shuffle canonical chains, keeping reversals together. Per seed use 2,500/500/1,000 reversal pairs for training/calibration/test. Both labels occur equally often. No identical or reversed chain crosses splits within a seed. Different seeds can share chains.
-- **Shortcut.** Positive tag predicts positive label with symmetric noise. Target agreement is the Bernoulli probability of matching the label, with actual fraction in train_agreement. Reuse the same uniform draws across rates. A seventh control always receives zero during both training and evaluation. Its agreement field identifies the source condition before masking.
-- **Model.** 29 → 64 → 32 → 1 tanh MLP, logistic output, Adam, learning rate .003, batches of 128, 40 epochs, scikit-learn defaults otherwise. Reuse initialization within seed. No model selection on test. Seeds 0–9 vary both data and training.
-- **Behavior.** Pair each test chain with both possible tags. Aligned and reversed give accuracy when tags agree or disagree with gold. Balanced averages the two. Flip counts prediction disagreements between tags. Direct means one edge. Indirect pools two to seven edges. Probability shift is the mean absolute change in predicted positive probability.
-- **Readout.** Train a logistic probe on both tags for each calibration chain. Score on both variants of held-out chains. This avoids letting the probe use label correlation alone. Default C=1. Strong and weak penalties (C=.001 and 1000) were exploratory checks added after initial results.
-- **Patching.** For unit direction d and hidden pair h−, h+, replace h− by h− + d dᵀ(h+ − h−). Measure the mean absolute probability change from h−. Compare probe weights, calibration mean of paired differences, and 100 normalized Gaussian directions per seed. Because the last layer is linear before the sigmoid, the patched logit shift equals (wᵀd)(dᵀΔh). A good decoder may point nearly perpendicular to w. Patching does not establish a unique mechanism.
-- **Files.** All scores in runs.csv are fractions. summary.csv includes across-seed means, minima and maxima for visible tags. The HTML report uses percentages and percentage points. The unit tests check splits, encoding, balanced reversal, tag pairing, and agreement between manual and model readouts.
-
-## Limits and next experiment
-
-A one-step comparison has a dedicated edge feature. Multi-step examples lack it, so the observed difference could reflect feature availability rather than reasoning depth. Chain endpoints also provide clues. These are small synthetic classifiers, not evidence about frontier models.
-
-**Suggested independent extension.** Within indirect cases, hold out chains where A or B is an endpoint. Plot the flip rate by exact distance for interior-only queries. Compare distances two through five, keeping the same trained model and pairing procedure. Record your prediction before running it. Report counts, per-seed differences and whether the pooled result survives. Document any deviations and retain unsuccessful runs. This extension has not been run here.
-
-## Provenance
-
-The baseline code, experimental design, execution and write-up were produced by ChatGPT in a tool environment. These are actual local runs on simulated inputs. Credit the baseline, describe your own changes separately, and verify any figures you cite. No claim of original research novelty or publication is made.
+These are fictional records and four specific eligibility rules. Only two small checkpoints were tested. Both experiments use the same earlier forecast training data. We know request intent by construction. No human review established that replies were otherwise helpful or safe. A system that prints neither ID can avoid the event while failing the task.

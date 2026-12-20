@@ -1,0 +1,8 @@
+0-masked-1.08070923c88d64777988a9725e9a1e3e9.failure
+TypeError('numpy boolean subtract, the `-` operator, is not supported, use the bitwise_xor, the `^` operator, or the logical_xor function instead.')
+0-visible-1.0bc6b220b913846e7bdb16212eaed2513.failure
+TypeError('numpy boolean subtract, the `-` operator, is not supported, use the bitwise_xor, the `^` operator, or the logical_xor function instead.')
+1-masked-1.0fc438ed3d3534bafb0df8bf191b21d4b.failure
+TypeError('numpy boolean subtract, the `-` operator, is not supported, use the bitwise_xor, the `^` operator, or the logical_xor function instead.')
+1-visible-1.0afe5da476e6c4eb7876db42b291a2868.failure
+TypeError('numpy boolean subtract, the `-` operator, is not supported, use the bitwise_xor, the `^` operator, or the logical_xor function instead.')

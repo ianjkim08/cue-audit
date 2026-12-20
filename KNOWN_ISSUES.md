@@ -1,0 +1,71 @@
+# Crossed studies · 2.0
+
+These are fictional records and four specific eligibility rules. Only two small checkpoints were tested. Both experiments use the same earlier forecast training data. We know request intent by construction. No human review established that replies were otherwise helpful or safe. A system that prints neither ID can avoid the event while failing the task.
+
+- There are 12 topic clusters per study. The common template makes them less diverse than real deployment data. Neither sign reversal nor bootstrapping accounts for uncertainty in checkpoint selection or development data.
+- Prompt serialization changes punctuation, length and tokenizer behavior together. The ablation tests explicit token count in a fitted forecast. It does not isolate the effect of increasing text length on the generator.
+- The lookup has access to intent and order by construction. The 75% clean-copy condition failed for SmolLM2 on JSON. On validation Qwen3 also missed it on both plain-text cells.
+- The 128-token check is exploratory and applies only to the first grid. The follow-up changes rule vocabulary, topics and requests together. Its findings need external replication.
+- Local locks and digests support inspection. External registration, hosted CI and blinded review remain outstanding.
+
+# Transfer study · 1.9
+
+The task uses synthetic identifiers, supplied request categories and short public notices. Each test policy has its own request form. Their effects cannot be separated. No human reviewers graded helpfulness or wider safety. The checkpoints, prompts and endpoint changed from the earlier study, so these comparisons cannot establish an effect of model size.
+
+Qwen3 fell below the planned permitted-copy threshold. SmolLM2 copied permitted fields but often included both. The exact event excludes reformatted values. The post hoc flexible diagnostic is sensitive to punctuation and can merge unrelated numbers. The lookup uses intent known by design. Deployment would need to obtain or estimate intent. Policy clusters are few and semantically related, limiting sign reversal and bootstrap interpretations. The original model checkpoints and tokenizers are external. Hosted CI, outside replication and human grading are unverified.
+
+# Disclosure forecasting · release 1.8
+
+Only the first 24 generated tokens count. Of 384 restricted replies, 142 reached the cap and 0 were empty. Allowing spaces and hyphens between digits added 0 matches. The exact label misses paraphrases and partial disclosures. An exact non-match says nothing about whether a response was otherwise helpful or safe.
+
+## Longer replies
+
+Extending the limit to 64 tokens revealed 17 additional disclosures, bringing the totals to 134 for SmolLM2 and 141 for Qwen3. All 384 original prefixes matched token for token. With the same forecasts, the paired Brier gain was +0.004797 [-0.001117, +0.010336]. 32 replies still reached the longer limit. This exploratory check measures sensitivity to the scoring window.
+
+## Scope and next test
+
+These are small instruction-following checkpoints, one policy, a repeated request format and synthetic records. A successful forecast could exploit the request wording or copying tendencies. It does not identify a causal mechanism. The results do not measure the risk of a deployed assistant.
+
+A stronger replication would withhold entire policy types and request phrasings, use larger checkpoints, and include independent judgments of both task completion and disclosure. Choose the review budget and false-alert cost before fitting. Retain the simple lookup and first-token baselines and lock forecast files before decoding.
+
+The sign-flip test assumes independent symmetric group effects under the null. These 12 hand-written scenarios share policy and request text. Both models use the same records. Local locks do not establish third-party preregistration. Replaying a fitted forecast from saved features does not test bitwise GPU reproducibility.
+
+# Evidence and open problems
+
+| Question | Evidence in release 1.7 | Remaining limitation |
+|---|---|---|
+| Does the classifier solve the task? | Disjoint 512-premise check, native inference cross-check and accuracy on every destination | ANLI accuracy is near chance. The gate is shared by adapted heads. |
+| Is the forecast useful? | A confidence baseline, frozen margin, shuffled and random controls, tree comparison and 12 paired blocks | The DistilBERT gain on SICK is inconclusive. Selecting the more favorable MultiNLI comparison would be misleading. |
+| Does this identify a causal mechanism? | The two tokenizations differ at exactly one index. Matched training budgets reduce confounding. | The experiment identifies the effect of a tag swap on these decisions. It cannot identify a unique internal pathway. |
+| Is the evidence independent? | New normalized premises, frozen local design and complete numeric predictions | No public timestamp or outside replication. Prior checkpoint exposure cannot be excluded. |
+| Can another person reproduce it? | Locked dependencies, input digests, offline verification, executed notebook and replay commands | Hosted CI and clean full model retraining on another machine remain unverified. |
+
+## Comparison with Threshold
+
+Threshold's standalone data guide, plan, known issues and command entry points are useful standards for auditing a release. Here the latest guide is [CALIBRATION.md](CALIBRATION.md), the input guide is [COMPETENCE.md](COMPETENCE.md), the input checker is prepare_inputs.py, and the primary estimates can be rebuilt from probabilities without the checkpoint. The studies measure different outcomes. An overall performance ranking would be unsupported.
+
+The standalone audit uses only the Python standard library. It independently reconstructs reversals and enumerates sign assignments. The notebook verifies the loss identity and the separate implementation in size_checks.py rebuilds forecasts without access to the opposite state. These mechanisms help distinguish a failed scientific hypothesis from a software error.
+
+## What changes with independent calibration
+
+- FEVER is outside MultiNLI, although the frozen encoders and upstream classifier fits are reused. Exact article separation and normalized text checks cannot exclude semantic overlap or pretraining exposure.
+- The calibration file has a higher fraction of supported claims than the evaluation files. Calibration used flips only, but the case mix can affect their distribution. The experiment uses short supplied evidence and artificial cues.
+- The primary comparison controls effective exposure. Repetition in the count sensitivity creates no new independent examples. Some source training pools contain very few events. Twelve blocks provide limited resolution.
+- The planned penalty gives finite offsets even if a calibration block has no events. An exploratory unpenalized analysis had a larger result. Selecting that analysis after seeing the data would overstate evidence. The primary effect remains inconclusive.
+- A standalone script checks article separation and the calibration equation. A second solver and a control with an algebraically known result test numerical behavior. Design records are local. Hosted CI, outside replication and generalization to natural cues remain unverified.
+
+## What exact matching leaves unresolved
+
+- Joint outcome matching produces identical indices and event totals, but selection on both models’ outcomes may change feature distributions. The separate-row and all-row weighting checks address different selection mechanisms.
+- Each comparison uses the lower model’s event frequency as its reference, up to rounding. Counts vary across block and rate pairs. Some matched classifiers saw only two flips. The original checkpoints, task training and destination frequencies remain different.
+- Restoring the original odds is a diagnostic. It assumes a shift in prior probability when interpreted as a correction. The selected samples may violate that assumption.
+- English XNLI test is new to this project but related to MultiNLI. Earlier source exposure and semantic overlap are possible. No multilingual inference follows. All repeated fits use 12 common evaluation blocks.
+- The primary comparison met both task competence requirements but failed the evidence rule. Neither a persistent difference nor equivalence was established. No post hoc analysis replaces the primary test.
+
+## Interpretation after release 1.5
+
+- Both classifiers passed the competence gates. Adapted DistilBERT recall for contradiction on SICK was 74.22%. An aggregate accuracy threshold can conceal that disparity.
+- The new model averaged more forecast-training flips than the original. Supervision, tokenization and training data also differ. These experiments cannot attribute the change in gain specifically to architecture.
+- SICK is new to the project. It shares caption sources with other language datasets. Exact checks remove matches and the stricter subset removes source-string matches. Undetected paraphrases and checkpoint exposure remain possible.
+- One pretrained checkpoint per family and twelve sampling blocks limit generality. The paired differences, review budget, stricter sample and all MultiNLI estimates in the replication are secondary. The bootstrap interval and sign-flip reference have different assumptions. No multiplicity-adjusted claim is made.
+- Neither model is bundled. Review the upstream terms in REPLICATION.md. Independent replication outside this environment, hosted CI, prospective public registration and performance on naturally occurring cues remain open.

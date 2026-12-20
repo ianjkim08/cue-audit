@@ -1,0 +1,5 @@
+# Exploratory follow-up · rare forecast-training events
+
+The registered run had about four observed flips per 128 SNLI forecast-training examples. The estimated gain was negative for MultiNLI. To test sensitivity to that limited information budget, fit at each of the same three intermediate rates using the target block's training examples plus neighboring training blocks in cyclic seed order. Use 1, 3, 6 or 12 blocks. Restrict additional examples to the original forecast-training role. Include the target seed first and never add an evaluation label. Compare C = 1 and stronger regularization C = .01 on both baseline and augmented designs. Retain every setting. Use the fitted scaler of the pooled training source, leaving target features on their original scales. Decoders remain specific to each source head.
+
+This changes model heterogeneity as well as the number of events. Pooled forecasters share training rows and are dependent. Treat results as descriptive. Check the one-block C = 1 prediction against the registered runs. No change to the primary hypothesis, decision rule or seed set.

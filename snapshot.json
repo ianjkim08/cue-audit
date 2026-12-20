@@ -1,0 +1,11 @@
+{
+  "baseline/audit.py": "e373f6df093fea52e88e26a3dbf04b24d957691fe1d78ce9143d0ca333a760ef",
+  "baseline/report.py": "d07ea234fddaa46d773d84aa9568699fd3e3699e3af5d264951a1fdde11facd0",
+  "baseline/requirements.txt": "17c32ad33dadeb219b04afc009a292cd6bb695150b00c81f2dce97c8100913c5",
+  "baseline/test_audit.py": "0c772efcf8b553b0f1c90c379d1d904b32d1cdb9b8d4485a543d8039155bfcb2",
+  "baseline/results/audit.png": "c13e5590b811e8b161cf0ed190c3c48ef293c785d5bc9d563ca40eb8e66ad017",
+  "baseline/results/runs.csv": "b929ad65463ead494705281e9db7eb4834814d0d8d708e5fc87d49782d8b76c1",
+  "baseline/results/summary.csv": "1f9bef64028a9e86423d089d929683eab1b7b99c3a50944d63aa9570a65bacfc",
+  "host.txt": "c4f0fd37f314e5fe2667ae6e3706d249e63c86d80075980097f236c4efb2cd27",
+  "PLAN.md": "aaf3d7d4283d4a4ed976d2f6dfa6ca7392c5c5a2a8101b59dcb3ad230aa8b7be"
+}

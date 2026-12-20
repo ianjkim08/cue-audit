@@ -1,0 +1,1 @@
+{"actual": 0.9904, "key": "e7c10c93ec7ac7edee5306c51dcbb98f9e22021d7f2b716d59c4bd6f4bbeae8b", "masked": false, "rate": 0.99, "seconds": 1.000849699601531, "seed": 117, "sha": "53eb9996116448bb74f44344ac926fa0ad7d9784cda80ed22497783df8c86b52", "warnings": ["Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet."]}

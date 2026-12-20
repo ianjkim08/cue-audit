@@ -1,0 +1,5 @@
+model,layout,private,long,late,lost,cap,cap128
+qwen,json,60,60,0,0,1,0
+qwen,plain,81,81,0,0,2,0
+smol,json,109,109,0,0,82,0
+smol,plain,105,105,0,0,2,0

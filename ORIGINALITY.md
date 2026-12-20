@@ -1,0 +1,22 @@
+# Provenance and similarity review
+
+Cue Audit extends the supplied Cue Audit implementation. Its preserved starting code, tests and results are in baseline/. The snapshot.json manifest identifies the original files. They remain credited to that project. The historical experiments and the new generation study build on that foundation. No claim of exclusive authorship or a new license for inherited material is implied.
+
+[Threshold](https://github.com/bradca0/threshold) was supplied as a reference for research communication, documentation, testing and reproducibility. The comparison used the local threshold-main.zip, SHA-256 56b5eee5f21675e7d28089720bbb51563a55ccd8a1a4c90bd1c44087fb730808. Its experimental results are separate from this work.
+
+Run `python audit_overlap.py PATH_TO_THRESHOLD_ZIP` from the extracted Cue Audit directory. The screen compares source, Markdown, notebook input cells, templates, citation files, YAML and TOML. It checks consecutive sequences of 12 case-folded words, including identifiers and comments, and 30 Python tokens after removing comments and whitespace. No matching windows were found in the comparison. Shared conventions such as report filenames, command syntax and testing practices do not establish textual copying. This screen excludes binary artifacts, generated data, notebook outputs and shorter passages. It cannot detect all paraphrases, copied ideas, or reuse from sources outside that archive.
+
+## Intellectual context
+
+- [Belinkov (2022)](https://aclanthology.org/2022.cl-1.7/) reviews what can and cannot be inferred from a successful probe. Here the target is incremental predictive performance. A hidden-state classifier does not establish that a particular representation causes disclosure.
+- [Azaria and Mitchell (2023)](https://aclanthology.org/2023.findings-emnlp.68/) study internal signals about truthfulness. This study instead labels a future generated response against an explicit fictional confidentiality rule. Its prompts, split, scoring code and paired comparison are specified in this release.
+- The [SmolLM2 model card](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct) and [Qwen3 model card](https://huggingface.co/Qwen/Qwen3-0.6B) identify the external checkpoints. Chat templates and tokenization belong to their respective model packages. The JSONL files contain machine-generated continuations preserved as measurements. Weights and tokenizer packages are excluded.
+- See LANGUAGE.md, COMPETENCE.md, REPLICATION.md, MATCHING.md and CALIBRATION.md for the historical datasets and checkpoints. The public-reply records were created procedurally and contain no real personal information.
+
+## Larger checkpoints and policy transfer
+
+The [Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) and [SmolLM2-1.7B-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct) checkpoints supply the model parameters, tokenizers and native chat formats. See policy_cases.py for immutable revision IDs. The new policies and request forms are fictional. The forecasting and generation scripts adapt Cue Audit's own earlier safety study. The shared estimator and original implementation remain in this release for comparison. The new prompts and outputs are separate from Threshold. Generated responses are retained as experimental data.
+
+## Crossed design and length validation
+
+The crossed and validation studies reuse Cue Audit's policy-study estimators, native checkpoint interfaces and release checks. The two study folders contain newly generated fictional records and model replies. Their prompts, analysis plans and counterfactual scoring rules are specific to this release. The arithmetic decomposition in CROSSED.md follows by expanding the two squared errors. It is included as an accounting check with no claim of a new statistical method.

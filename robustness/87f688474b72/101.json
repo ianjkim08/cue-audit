@@ -1,0 +1,1 @@
+{"key": "87f688474b72176185c06d92b103ed1b74f83d83f2bf30a1bac03dcf3d23c5ea", "result": {"augmented": 0.028861264742447056, "baseline": 0.03114083740700756, "gain": 0.0022795726645605044, "seed": 101}, "seconds": 1.0033539002761245, "warnings": ["Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet."]}

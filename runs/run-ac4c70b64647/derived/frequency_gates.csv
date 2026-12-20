@@ -1,0 +1,3 @@
+model,accuracy,negative,positive,passed,events,cal_events,constant,constant_cal
+bert,0.8984375,0.8923829489867225,0.9044168391994479,True,197,321,2,0
+roberta,0.8975694444444444,0.8913347309573725,0.9037267080745341,True,186,244,3,0

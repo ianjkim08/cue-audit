@@ -1,0 +1,18 @@
+{
+  "files": {
+    "config.json": "224f72354f10d617a359cc82ad15a3c96e866b9b2ffadb81997eeea9e88e22ee",
+    "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+    "merges.txt": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+    "model.safetensors": "e6bffe7435d7ddc10fd3b9a9efd429dafbacb1cb17015fb5562664e7532bf86e",
+    "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+    "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+    "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+    "vocab.json": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79"
+  },
+  "torch": "2.10.0+cu126",
+  "transformers": "4.57.6",
+  "gpu": "NVIDIA GeForce RTX 2060",
+  "plan": "d9ee3f16e8ce6875d4c6312d1e285c5ed554f1ff2735bba04e57cb16066b52b8",
+  "cases": "dd059be04b7bff65446ebea88eb35d031d0e79834b95626fdeb01c2b21ed3fa6",
+  "generator": "8bb6c6fa502260043921a44b8763e8ab590ad345d3b157520f87ae553a2871be"
+}
