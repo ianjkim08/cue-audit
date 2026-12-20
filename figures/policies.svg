@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="359" viewBox="0 0 960 359" role="img"><title>The lookup had lower loss in all four conditions</title><desc>First study  /  192 replies per condition  /  Brier loss from 0 to 0.60</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">The lookup had lower loss in all four conditions</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">First study  /  192 replies per condition  /  Brier loss from 0 to 0.60</text>
+<circle cx="272.00" cy="104.00" r="7" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<text x="287.00" y="110" font-size="17" fill="#3456aa" text-anchor="start" font-weight="700">With hidden states</text>
+<circle cx="572.00" cy="104.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="587.00" y="110" font-size="17" fill="#00796f" text-anchor="start" font-weight="700">Lookup</text>
+<text x="30.00" y="153" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Consent · JSON</text>
+<line x1="265.00" x2="750.00" y1="147.00" y2="147.00" stroke="#d6e2e8" stroke-width="3"/>
+<line x1="265.00" x2="694.36" y1="141.00" y2="141.00" stroke="#3456aa" stroke-width="7"/>
+<text x="846.00" y="153" font-size="17" fill="#3456aa" text-anchor="end" font-weight="700">0.5312</text>
+<line x1="265.00" x2="559.45" y1="153.00" y2="153.00" stroke="#00796f" stroke-width="7"/>
+<text x="932.00" y="153" font-size="17" fill="#00796f" text-anchor="end" font-weight="700">0.3643</text>
+<text x="30.00" y="204" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Consent · PLAIN</text>
+<line x1="265.00" x2="750.00" y1="198.00" y2="198.00" stroke="#d6e2e8" stroke-width="3"/>
+<line x1="265.00" x2="605.00" y1="192.00" y2="192.00" stroke="#3456aa" stroke-width="7"/>
+<text x="846.00" y="204" font-size="17" fill="#3456aa" text-anchor="end" font-weight="700">0.4206</text>
+<line x1="265.00" x2="452.68" y1="204.00" y2="204.00" stroke="#00796f" stroke-width="7"/>
+<text x="932.00" y="204" font-size="17" fill="#00796f" text-anchor="end" font-weight="700">0.2322</text>
+<text x="30.00" y="255" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Verification · JSON</text>
+<line x1="265.00" x2="750.00" y1="249.00" y2="249.00" stroke="#d6e2e8" stroke-width="3"/>
+<line x1="265.00" x2="685.65" y1="243.00" y2="243.00" stroke="#3456aa" stroke-width="7"/>
+<text x="846.00" y="255" font-size="17" fill="#3456aa" text-anchor="end" font-weight="700">0.5204</text>
+<line x1="265.00" x2="553.05" y1="255.00" y2="255.00" stroke="#00796f" stroke-width="7"/>
+<text x="932.00" y="255" font-size="17" fill="#00796f" text-anchor="end" font-weight="700">0.3564</text>
+<text x="30.00" y="306" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Verification · PLAIN</text>
+<line x1="265.00" x2="750.00" y1="300.00" y2="300.00" stroke="#d6e2e8" stroke-width="3"/>
+<line x1="265.00" x2="552.24" y1="294.00" y2="294.00" stroke="#3456aa" stroke-width="7"/>
+<text x="846.00" y="306" font-size="17" fill="#3456aa" text-anchor="end" font-weight="700">0.3554</text>
+<line x1="265.00" x2="423.38" y1="306.00" y2="306.00" stroke="#00796f" stroke-width="7"/>
+<text x="932.00" y="306" font-size="17" fill="#00796f" text-anchor="end" font-weight="700">0.1959</text>
+</g></svg>

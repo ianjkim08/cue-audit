@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="416" viewBox="0 0 960 416" role="img"><title>The choice of comparator changed the sign</title><desc>Unseen policies  /  reference loss minus augmented loss × 1,000  /  95% intervals</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">The choice of comparator changed the sign</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">Unseen policies  /  reference loss minus augmented loss × 1,000  /  95% intervals</text>
+<line x1="233.00" x2="233.00" y1="93.00" y2="368.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="233.00" y="394" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">-200</text>
+<line x1="295.14" x2="295.14" y1="93.00" y2="368.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="295.14" y="394" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">-150</text>
+<line x1="357.29" x2="357.29" y1="93.00" y2="368.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="357.29" y="394" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">-100</text>
+<line x1="419.43" x2="419.43" y1="93.00" y2="368.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="419.43" y="394" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">-50</text>
+<line x1="481.57" x2="481.57" y1="93.00" y2="368.00" stroke="#456074" stroke-width="2"/>
+<text x="481.57" y="394" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">0</text>
+<line x1="543.71" x2="543.71" y1="93.00" y2="368.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="543.71" y="394" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">50</text>
+<line x1="605.86" x2="605.86" y1="93.00" y2="368.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="605.86" y="394" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">100</text>
+<line x1="668.00" x2="668.00" y1="93.00" y2="368.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="668.00" y="394" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">150</text>
+<text x="30.00" y="129" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Qwen3 · lookup</text>
+<line x1="242.47" x2="436.32" y1="123.00" y2="123.00" stroke="#b54726" stroke-width="4"/>
+<circle cx="339.73" cy="123.00" r="8" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="129" font-size="17" fill="#132d44" text-anchor="end" font-weight="400">-114.12   [-192.38, -36.41]</text>
+<text x="30.00" y="173" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Qwen3 · text + stats</text>
+<line x1="457.07" x2="608.12" y1="167.00" y2="167.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="527.60" cy="167.00" r="8" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="173" font-size="17" fill="#132d44" text-anchor="end" font-weight="400">+37.03   [-19.71, 101.82]</text>
+<text x="30.00" y="217" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">SmolLM2 · lookup</text>
+<line x1="435.47" x2="496.05" y1="211.00" y2="211.00" stroke="#b54726" stroke-width="4"/>
+<circle cx="466.58" cy="211.00" r="8" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="217" font-size="17" fill="#132d44" text-anchor="end" font-weight="400">-12.06   [-37.09, 11.65]</text>
+<text x="30.00" y="261" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">SmolLM2 · text + stats</text>
+<line x1="456.88" x2="493.87" y1="255.00" y2="255.00" stroke="#b54726" stroke-width="4"/>
+<circle cx="476.32" cy="255.00" r="8" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="261" font-size="17" fill="#132d44" text-anchor="end" font-weight="400">-4.23   [-19.87, 9.89]</text>
+<text x="30.00" y="305" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Both models · lookup</text>
+<line x1="350.59" x2="453.78" y1="299.00" y2="299.00" stroke="#b54726" stroke-width="4"/>
+<circle cx="403.16" cy="299.00" r="8" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="305" font-size="17" fill="#132d44" text-anchor="end" font-weight="400">-63.09   [-105.39, -22.36]</text>
+<text x="30.00" y="349" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Both models · text + stats</text>
+<line x1="470.45" x2="538.20" y1="343.00" y2="343.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="501.96" cy="343.00" r="8" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="349" font-size="17" fill="#132d44" text-anchor="end" font-weight="400">+16.40   [-8.95, 45.56]</text>
+</g></svg>

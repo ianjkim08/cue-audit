@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="284" viewBox="0 0 960 284" role="img"><title>The chain result depended on cue agreement</title><desc>Baseline loss minus probe-augmented loss × 1,000  /  95% intervals</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">The chain result depended on cue agreement</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">Baseline loss minus probe-augmented loss × 1,000  /  95% intervals</text>
+<line x1="233.00" x2="233.00" y1="93.00" y2="236.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="233.00" y="262" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">-0.5</text>
+<line x1="320.00" x2="320.00" y1="93.00" y2="236.00" stroke="#456074" stroke-width="2"/>
+<text x="320.00" y="262" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">0</text>
+<line x1="407.00" x2="407.00" y1="93.00" y2="236.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="407.00" y="262" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">0.5</text>
+<line x1="494.00" x2="494.00" y1="93.00" y2="236.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="494.00" y="262" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">1</text>
+<line x1="581.00" x2="581.00" y1="93.00" y2="236.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="581.00" y="262" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">1.5</text>
+<line x1="668.00" x2="668.00" y1="93.00" y2="236.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="668.00" y="262" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">2</text>
+<text x="30.00" y="129" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">75% agreement</text>
+<line x1="334.05" x2="388.63" y1="123.00" y2="123.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="359.56" cy="123.00" r="8" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="129" font-size="17" fill="#132d44" text-anchor="end" font-weight="400">+0.23   [0.08, 0.39]</text>
+<text x="30.00" y="173" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">90% agreement</text>
+<line x1="388.88" x2="498.22" y1="167.00" y2="167.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="447.53" cy="167.00" r="8" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="173" font-size="17" fill="#132d44" text-anchor="end" font-weight="400">+0.73   [0.40, 1.02]</text>
+<text x="30.00" y="217" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">99% agreement</text>
+<line x1="460.05" x2="650.40" y1="211.00" y2="211.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="551.06" cy="211.00" r="8" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="217" font-size="17" fill="#132d44" text-anchor="end" font-weight="400">+1.33   [0.80, 1.90]</text>
+</g></svg>

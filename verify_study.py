@@ -22,6 +22,7 @@ def verify():
         subprocess.run([sys.executable, *args], cwd=root, env=env, check=True)
 
     run("check_release.py")
+    run("readme_figures.py", "--check")
     run("-m", "pip", "check")
     run("audit_cross.py")
     run("audit_validation.py")

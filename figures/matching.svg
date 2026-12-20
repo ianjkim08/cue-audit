@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="328" viewBox="0 0 960 328" role="img"><title>Matching flip counts narrowed the estimated gap</title><desc>XNLI  /  DistilBERT gain minus DistilRoBERTa gain × 1,000  /  95% intervals</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">Matching flip counts narrowed the estimated gap</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">XNLI  /  DistilBERT gain minus DistilRoBERTa gain × 1,000  /  95% intervals</text>
+<line x1="233.00" x2="233.00" y1="93.00" y2="280.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="233.00" y="306" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">-2</text>
+<line x1="305.50" x2="305.50" y1="93.00" y2="280.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="305.50" y="306" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">-1</text>
+<line x1="378.00" x2="378.00" y1="93.00" y2="280.00" stroke="#456074" stroke-width="2"/>
+<text x="378.00" y="306" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">0</text>
+<line x1="450.50" x2="450.50" y1="93.00" y2="280.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="450.50" y="306" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">1</text>
+<line x1="523.00" x2="523.00" y1="93.00" y2="280.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="523.00" y="306" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">2</text>
+<line x1="595.50" x2="595.50" y1="93.00" y2="280.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="595.50" y="306" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">3</text>
+<line x1="668.00" x2="668.00" y1="93.00" y2="280.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="668.00" y="306" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">4</text>
+<text x="30.00" y="129" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Full pool</text>
+<line x1="418.80" x2="650.16" y1="123.00" y2="123.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="531.34" cy="123.00" r="8" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="129" font-size="17" fill="#132d44" text-anchor="end" font-weight="400">+2.12   [0.56, 3.75]</text>
+<text x="30.00" y="173" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Random subset</text>
+<line x1="433.63" x2="656.54" y1="167.00" y2="167.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="543.38" cy="167.00" r="8" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="173" font-size="17" fill="#132d44" text-anchor="end" font-weight="400">+2.28   [0.77, 3.84]</text>
+<text x="30.00" y="217" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Matched subset</text>
+<line x1="314.41" x2="513.87" y1="211.00" y2="211.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="415.68" cy="211.00" r="8" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="217" font-size="17" fill="#132d44" text-anchor="end" font-weight="400">+0.52   [-0.88, 1.87]</text>
+<text x="30.00" y="261" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Restored prior</text>
+<line x1="425.67" x2="639.41" y1="255.00" y2="255.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="533.65" cy="255.00" r="8" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="261" font-size="17" fill="#132d44" text-anchor="end" font-weight="400">+2.15   [0.66, 3.61]</text>
+</g></svg>
