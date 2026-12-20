@@ -81,7 +81,9 @@ def explorer(root, data):
 def section(emit, table, root):
     t = tables(root)
     t.update(checks(t["rows"], root))
-    t["length"] = diagnostic(root)
+    # Stabilize the exploratory refit export across BLAS kernels.
+    # Forecasts and test statistics retain full precision.
+    t["length"] = diagnostic(root).round(7)
     follow = validate(root.parent / "validation")
     t.update({"fresh_" + k: v for k, v in follow.items()})
     fresh = follow["summary"].iloc[0]

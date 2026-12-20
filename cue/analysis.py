@@ -1,3 +1,5 @@
+from math import fsum
+
 import numpy as np
 import pandas as pd
 
@@ -19,7 +21,10 @@ def heldout(hist, new):
             ["probe", "flip"]
         ].transform("mean")
         x = centered.probe
-        slope = x @ centered.flip / (x @ x) if x @ x > 0 else 0
+        # BLAS dot products can change the last bit across CPU kernels.
+        # Accumulate the same elementwise products for reproducible exports.
+        denominator = fsum(x * x)
+        slope = fsum(x * centered.flip) / denominator if denominator else 0.0
         for r in group.itertuples():
             base = means.loc[r.rate]
             pred = np.clip(base.flip + slope * (r.probe - base.probe), 0, 1)

@@ -5,6 +5,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 import numpy as np
+import pandas as pd
 from threadpoolctl import threadpool_limits
 
 from cue import analysis, core, language, report, runner
@@ -99,6 +100,23 @@ class Study(unittest.TestCase):
                     if p["method"] in ("full", "readout")
                 )
             )
+
+    def test_heldout_slope(self):
+        hist = pd.DataFrame(
+            dict(
+                seed=[1, 2, 3],
+                rate=[0.5] * 3,
+                probe=[0.0, 0.5, 1.0],
+                flip=[0.0, 0.25, 0.5],
+            )
+        )
+        new = pd.DataFrame(dict(seed=[0], rate=[0.5], probe=[0.75], flip=[0.375]))
+        result = analysis.heldout(hist, new).iloc[0]
+        self.assertEqual(result.slope, 0.5)
+        self.assertEqual(result.plus_probe, 0.375)
+        flat = analysis.heldout(hist.assign(probe=0.5), new).iloc[0]
+        self.assertEqual(flat.slope, 0)
+        self.assertEqual(flat.plus_probe, flat.agreement)
 
     def test_report(self):
         report.build(Path("runs"), True)
