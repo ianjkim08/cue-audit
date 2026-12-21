@@ -15,7 +15,7 @@ def run(key, source, dest, phase):
     if phase == "test":
         lock = json.loads((dest / "forecast-lock.json").read_bytes())
         for name, digest in lock.items():
-            path = Path(name) if "/" in name else dest / name
+            path = dest / name if name in ("lock.json", "text.csv") else Path(name)
             if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
                 raise ValueError(name)
         if (
