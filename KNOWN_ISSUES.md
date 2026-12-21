@@ -1,3 +1,7 @@
+# Explicit disclosure study | 2.3
+
+Only ConfAIde met the 12-event minimum. All 24 direct prompts leaked there. TOFU had one such leak and PrivacyLens five. The 64-token limit censored 47 PrivacyLens replies. Supplied intent and repeated prompt patterns can simplify ranking. The adaptations share local design choices and cannot separate corpus, policy or request effects. The old failure motivated the hypothesis. Its decomposition is retrospective. Read the [registered criteria](BLIND_PLAN.md) before interpreting null results.
+
 # Independent model and workflow transfer | 2.2
 
 The primary evidence comes from one quantized checkpoint, 12 synthetic services, two tasks and two formats. The earlier-prompt comparison reuses inputs and fits a new monitor. Changes in family, size, training, tokenizer and numerical precision cannot be separated. Deployment reliability and behavior at full precision remain open.

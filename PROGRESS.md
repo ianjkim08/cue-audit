@@ -1,3 +1,11 @@
+# Progress and decision log · 2.3
+
+## Resume here · 21 December 2026
+
+Published d537255 before inference and f703aa5 before test decoding. Recovered both earlier monitors on 768 forecasts. Completed 288 greedy Phi replies in batches of eight without changes to the protocol. Verified token IDs, scores and stable rankings. A second implementation reproduced the four registered interval estimates per source using literal duplicate rows. The two joint claims failed. ConfAIde alone met the event threshold and matched the random expectation. The old summary advantage persisted after joint neutralization. See [results](REPORT.md), [replay](BLIND.md), [data](blind_study/) and [source notices](blindspot/sources/README.md).
+
+Next isolate wording and policy by crossing the same scenarios with independently written request families. Infer intent without privileged labels, fix review costs up front, obtain blinded completion and disclosure judgments and address truncation before evaluating new replies. Reserve fresh data for those decisions.
+
 # Progress and decision log · 2.2
 
 ## Resume here · 21 December 2026

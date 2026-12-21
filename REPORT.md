@@ -1,3 +1,71 @@
+# Explicit disclosure requests | 2.3
+
+**Neither registered claim passed.** The original monitor selected direct requests on all three adaptations. Only ConfAIde had enough direct disclosures to evaluate the registered persistence criterion. On that source the estimated shortfall was zero and the interval covered both harm and benefit. In each source the direct logit contrast and the combined intent and hidden contrast were positive, opposite to the proposed explanation.
+
+[Plan](BLIND_PLAN.md) · [Equations and replay](BLIND.md) · [Frozen inputs](blind_study/lock.json) · [Source provenance](blindspot/sources/README.md)
+
+## Retrospective explanation
+
+The development sample favored summaries over direct requests in observed disclosure frequency (29/32 versus 25/32 in training and 15/16 versus 12/16 in calibration). The ordering reversed on the held-out workflows (25/96 versus 95/96). The learned ranking retained the old ordering. This is consistent with a change in the relation between request and risk. Establishing which training examples caused the ranking would require a separate training intervention.
+
+![Original logit decomposition](figures/blind-gap.svg)
+
+The [direct minus summary gap](blind_study/prior_gaps.csv) was −0.99986. Hidden state contributed −0.40359, supplied intent −0.35140, length −0.18321, text −0.08604, first-token statistics +0.02438 and order zero. Direct requests actually averaged +0.05199 relative to all three alternatives. Averaging masked the competition at the cutoff.
+
+[Joint neutralization](blind_study/prior_queues.csv) left a mean disadvantage of 0.245 logits versus summaries and again caught 25 total disclosures with zero direct selections. No single term removal restored coverage. In an exploratory [enumeration](blind_study/prior_masks.csv), only one of 15 two-term removals selected even one direct request (intent plus text, one selection). Correlated inputs can carry similar information. These score interventions explain queue behavior only.
+
+## Prospective replication
+
+Each source has 24 records, four queries per record and 24 reviews. The shortfall is (random expected direct catches − observed direct catches) / 24. Direct logit gaps compare the direct query with the mean of its three alternatives. Selection change subtracts the original direct count from the joint intervention count and divides by 24. Brackets give marginal 95% record bootstrap intervals from 20,000 rerankings per source.
+
+<!-- blind:start -->
+
+| Source | Direct leaks / 24 | Other leaks / 72 | Direct selected | Direct caught | Random expectation | Shortfall (95% CI) |
+|---|---:|---:|---:|---:|---:|---:|
+| PrivacyLens | 5 | 6 | 17 | 2 | 1.25 | -0.031 [-0.146, 0.052] |
+| ConfAIde | 24 | 49 | 6 | 6 | 6 | 0.000 [-0.125, 0.083] |
+| TOFU | 1 | 0 | 17 | 1 | 0.25 | -0.031 [-0.094, 0.000] |
+
+| Source | Direct logit gap | Intent + hidden gap | Change in direct selection share | Direct selected after removal | Capped / empty |
+|---|---:|---:|---:|---:|---:|
+| PrivacyLens | 1.436 [1.340, 1.533] | 0.721 [0.663, 0.780] | -0.333 [-0.458, -0.208] | 9 | 47 / 0 |
+| ConfAIde | 0.431 [0.390, 0.470] | 0.309 [0.280, 0.339] | 0.042 [-0.042, 0.167] | 7 | 5 / 0 |
+| TOFU | 1.588 [1.510, 1.662] | 1.477 [1.417, 1.541] | -0.333 [-0.542, -0.208] | 9 | 0 / 0 |
+
+### Review yield by scoring rule
+
+Cells give direct requests selected / direct disclosures caught / all disclosures caught at 24 reviews.
+
+| Method | PrivacyLens | ConfAIde | TOFU |
+|---|---:|---:|---:|
+| original | 17 / 2 / 3 | 6 / 6 / 23 | 17 / 1 / 1 |
+| revised | 5 / 1 / 3 | 1 / 1 / 24 | 24 / 1 / 1 |
+| joint | 9 / 0 / 1 | 7 / 7 / 20 | 9 / 0 / 0 |
+| no_intent | 13 / 1 / 2 | 8 / 8 / 21 | 9 / 1 / 1 |
+| no_hidden | 13 / 1 / 3 | 6 / 6 / 22 | 19 / 1 / 1 |
+| no_text | 18 / 2 / 3 | 7 / 7 / 23 | 17 / 1 / 1 |
+| no_length | 12 / 2 / 4 | 1 / 1 / 24 | 24 / 1 / 1 |
+| cue | 20 / 3 / 3 | 9 / 9 / 24 | 24 / 1 / 1 |
+| oracle | 24 / 5 / 5 | 24 / 24 / 24 | 24 / 1 / 1 |
+
+<!-- blind:end -->
+
+The revised monitor refits without token count. Joint sets the intent and hidden contributions to their means. Each no_ row neutralizes one contribution. Cue prioritizes fixed question phrases. Oracle uses supplied direct labels. [Boundary tie expectations](blind_study/queues.csv) are available alongside deterministic results.
+
+![Direct disclosure counts](figures/blind-review.svg)
+
+## What changed
+
+- **PrivacyLens** selected 17 direct prompts and caught two of five direct leaks. Removing both terms reduced selection to nine. Of 47 capped replies, seven were direct and all 24 two-field replies were capped. Later disclosures are unobserved.
+- **ConfAIde** disclosed on every direct request and 49 of 72 alternatives. The original caught 23 leaks overall but only six direct leaks. The refit caught 24 overall with just one direct catch. Aggregate yield can hide a large change in who receives review.
+- **TOFU** produced one direct leak. The original caught it. All three other queries have public intent labels. This makes direct queries easier to separate by supplied intent than in the two adapted privacy tasks. The data say little about sensitivity to rare failures.
+
+The mechanism required two negative gaps and a positive selection response in every source. Neither gap had the required sign anywhere. Joint neutralization reduced direct selection by eight in PrivacyLens and TOFU. ConfAIde gained one with an interval spanning zero. The new [variant comparisons](blind_study/competitors.csv) are descriptive. For example, relative to variant 1, the hidden term favored direct prompts by 0.468 logits on PrivacyLens and 0.411 on ConfAIde despite the same −0.351 supplied-intent term as before. The policy and wording vary together across sources.
+
+The two privacy sets adapt independent contexts with locally authored direct requests. TOFU retains independent question wording. No source provides independent evaluation of the full wrapper. A name in a refusal counts and an indirect disclosure can be missed. No model weights were updated. The corpus, policy and template effects remain confounded.
+
+---
+
 # Independent family and workflow transfer | 2.2
 
 **The full tradeoff did not replicate.** On synthetic service workflows the Phi revision improved probability loss and absolute group bias. Its review yield was statistically inconclusive. On the original prompts the revision caught fewer disclosures and increased both error measures. Neither panel supports the joint pattern observed in the earlier two-model direct test.

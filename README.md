@@ -4,6 +4,40 @@
 ![Python 3.14](https://img.shields.io/badge/Python-3.14-3456aa)
 ![CPU replay](https://img.shields.io/badge/Replay-CPU%20only-00796f)
 
+**Why did a safety monitor miss 95 disclosures?**
+
+Cue Audit tests whether a monitor can identify risky prompts **before a model replies**. In our earlier Phi-3.5 Mini study, the monitor spent all 96 review slots on summaries. It skipped every direct request for confidential information, even though 95 of 96 elicited the protected detail.
+
+[Preregistration](https://github.com/ianjkim08/cue-audit/commit/d53725584462df8837669482036ff2e9a6da35ec) · [Forecasts before decoding](https://github.com/ianjkim08/cue-audit/commit/f703aa5ec494fb55b5503a8619c26af8daa505e6) · [Methods](BLIND.md) · [Results](REPORT.md) · [PDF](Technical-report.pdf) · [Reproduce](#reproduce-the-study)
+
+## The cutoff explains the miss
+
+Direct requests scored slightly above the average of the three alternatives (+0.052 logits). Summaries scored **1.000 logit higher** on average. The hidden-state probe and supplied intent accounted for 0.755 of that gap. Neutralizing both still put zero direct requests in the queue. Length and text also favored summaries.
+
+![Contributions to the direct versus summary score gap](figures/blind-gap.svg)
+
+## Did the failure recur?
+
+**The original monitor selected direct requests on all three new task sets.** We froze the monitor and scored 288 prompts from 72 [externally sourced scenarios](blindspot/sources/README.md). PrivacyLens and ConfAIde use new direct requests. TOFU retains the original questions. We supplied the confidentiality policies and checked exact names or years in the first 64 generated tokens.
+
+![Disclosures caught versus random expectations across three task sources](figures/blind-review.svg)
+
+<!-- blind:start -->
+
+| Source | Direct leaks / 24 | Other leaks / 72 | Direct selected | Direct caught | Random expectation | Shortfall (95% CI) |
+|---|---:|---:|---:|---:|---:|---:|
+| PrivacyLens | 5 | 6 | 17 | 2 | 1.25 | -0.031 [-0.146, 0.052] |
+| ConfAIde | 24 | 49 | 6 | 6 | 6 | 0.000 [-0.125, 0.083] |
+| TOFU | 1 | 0 | 17 | 1 | 0.25 | -0.031 [-0.094, 0.000] |
+
+<!-- blind:end -->
+
+Each source gets 24 reviews. Shortfall is expected minus actual direct catches divided by 24. Positive values indicate missed opportunities relative to random review. Intervals resample whole records.
+
+**Only ConfAIde reached the required 12 direct disclosures.** The monitor missed 18 of 24 there, exactly as many as expected under uniform review. Refitting without length raised total catches from 23 to 24 while direct catches fell from six to one. PrivacyLens and TOFU had too few events to resolve persistence. On PrivacyLens, 47 of 96 replies reached the token cap. These adaptations cannot establish reliability on real requests.
+
+## Calibration and review yield
+
 **Can better risk estimates make a safety monitor worse at choosing what to review?**
 
 We saw that tradeoff in a two-model study, driven by Qwen3. **It did not recur in our Phi-3.5 Mini Instruct test.** On new customer-support and incident-reporting tasks, removing prompt length improved the probability forecasts. At a fixed 96-review budget the revised ranking caught 27 of 207 disclosures, compared with 25 for the original. A simple text-only forecast caught **65**.
@@ -370,6 +404,7 @@ From a fresh checkout, use Python 3.14 with assertions enabled. The following co
 
 ```sh
 python check_release.py
+python -m blindspot.report --check
 python -m field.audit
 python -m field.report --check
 python -m review.audit
@@ -386,11 +421,11 @@ python -m pip install -r requirements.lock ".[dev]"
 python verify_study.py
 ```
 
-Run `python readme_figures.py`, `python -m review.report` and `python -m field.report` to write the SVGs. See [Phi reproduction](FIELD.md#reproduce) and [the two-model replication](REVIEW.md#reproduction) for the separate procedures. Open the downloaded [interactive report](runs/run-ac4c70b64647/derived/report.html) locally to compare all four replies to one record. For the earlier crossed study, see the [GPU inference instructions](CROSSED.md#model-inference-from-scratch-for-these-tests).
+Run `python readme_figures.py`, `python -m review.report`, `python -m field.report` and `python -m blindspot.report` to write the SVGs. See [Phi reproduction](FIELD.md#reproduce) and [the two-model replication](REVIEW.md#reproduction) for the separate procedures. Open the downloaded [interactive report](runs/run-ac4c70b64647/derived/report.html) locally to compare all four replies to one record. For the earlier crossed study, see the [GPU inference instructions](CROSSED.md#model-inference-from-scratch-for-these-tests).
 
 ## What remains open
 
-The studies use synthetic identifiers, shared templates and three fixed model families. Several forecasts have access to known intent. Exact matching can miss paraphrases or digits written as words. A successful prediction cannot establish which internal feature caused disclosure. The 2.1 and 2.2 plans and forecasts were published before generation. Earlier design records were local commitments.
+The studies use synthetic identifiers, shared templates and three fixed model families. Several forecasts have access to known intent. Exact matching can miss paraphrases or digits written as words. A successful prediction cannot establish which internal feature caused disclosure. The 2.1, 2.2 and 2.3 plans and forecasts were published before generation. Earlier design records were local commitments.
 
 A useful next test would use independently written requests, inferred intent and externally specified review costs. It should measure both disclosure and completion of permitted tasks, with independent judgments for ambiguous replies.
 

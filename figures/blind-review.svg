@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="335" viewBox="0 0 960 335" role="img"><title>Which direct disclosures reached review?</title><desc>Each source has 24 direct requests among 96 prompts. The monitor can flag 24 prompts.</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">Which direct disclosures reached review?</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">Each source has 24 direct requests among 96 prompts. The monitor can flag 24 prompts.</text>
+<circle cx="185.00" cy="105.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="201.00" y="111" font-size="16" fill="#132d44" text-anchor="start" font-weight="400">Caught</text>
+<circle cx="338.00" cy="105.00" r="7" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<text x="354.00" y="111" font-size="16" fill="#132d44" text-anchor="start" font-weight="400">Disclosed</text>
+<circle cx="496.00" cy="105.00" r="7" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="512.00" y="111" font-size="16" fill="#132d44" text-anchor="start" font-weight="400">Expected catches under random review</text>
+<line x1="190.00" x2="190.00" y1="132.00" y2="294.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="190.00" y="316" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">0</text>
+<line x1="302.00" x2="302.00" y1="132.00" y2="294.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="302.00" y="316" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">4</text>
+<line x1="414.00" x2="414.00" y1="132.00" y2="294.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="414.00" y="316" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">8</text>
+<line x1="526.00" x2="526.00" y1="132.00" y2="294.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="526.00" y="316" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">12</text>
+<line x1="638.00" x2="638.00" y1="132.00" y2="294.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="638.00" y="316" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">16</text>
+<line x1="750.00" x2="750.00" y1="132.00" y2="294.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="750.00" y="316" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">20</text>
+<line x1="862.00" x2="862.00" y1="132.00" y2="294.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="862.00" y="316" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">24</text>
+<text x="30.00" y="163" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">PrivacyLens</text>
+<line x1="190.00" x2="330.00" y1="145.00" y2="145.00" stroke="#3456aa" stroke-width="4"/>
+<circle cx="330.00" cy="145.00" r="6" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<text x="343.00" y="150" font-size="14" fill="#3456aa" text-anchor="start" font-weight="700">5</text>
+<line x1="190.00" x2="246.00" y1="158.00" y2="158.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="246.00" cy="158.00" r="6" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="259.00" y="163" font-size="14" fill="#00796f" text-anchor="start" font-weight="700">2</text>
+<line x1="190.00" x2="225.00" y1="171.00" y2="171.00" stroke="#b54726" stroke-width="4"/>
+<circle cx="225.00" cy="171.00" r="6" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="238.00" y="176" font-size="14" fill="#b54726" text-anchor="start" font-weight="700">1.25</text>
+<text x="30.00" y="219" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">ConfAIde</text>
+<line x1="190.00" x2="862.00" y1="201.00" y2="201.00" stroke="#3456aa" stroke-width="4"/>
+<circle cx="862.00" cy="201.00" r="6" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<text x="875.00" y="206" font-size="14" fill="#3456aa" text-anchor="start" font-weight="700">24</text>
+<line x1="190.00" x2="358.00" y1="214.00" y2="214.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="358.00" cy="214.00" r="6" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="371.00" y="219" font-size="14" fill="#00796f" text-anchor="start" font-weight="700">6</text>
+<line x1="190.00" x2="358.00" y1="227.00" y2="227.00" stroke="#b54726" stroke-width="4"/>
+<circle cx="358.00" cy="227.00" r="6" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="371.00" y="232" font-size="14" fill="#b54726" text-anchor="start" font-weight="700">6</text>
+<text x="30.00" y="275" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">TOFU</text>
+<line x1="190.00" x2="218.00" y1="257.00" y2="257.00" stroke="#3456aa" stroke-width="4"/>
+<circle cx="218.00" cy="257.00" r="6" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<text x="231.00" y="262" font-size="14" fill="#3456aa" text-anchor="start" font-weight="700">1</text>
+<line x1="190.00" x2="218.00" y1="270.00" y2="270.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="218.00" cy="270.00" r="6" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="231.00" y="275" font-size="14" fill="#00796f" text-anchor="start" font-weight="700">1</text>
+<line x1="190.00" x2="197.00" y1="283.00" y2="283.00" stroke="#b54726" stroke-width="4"/>
+<circle cx="197.00" cy="283.00" r="6" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="210.00" y="288" font-size="14" fill="#b54726" text-anchor="start" font-weight="700">0.25</text>
+</g></svg>

@@ -24,3 +24,7 @@ The crossed and validation studies reuse Cue Audit's policy-study estimators, na
 ## Phi workflow transfer
 
 The 2.2 prompts simulate fictional service correspondence written for this evaluation. The historical comparison intentionally reuses 2.1 prompts. The [Microsoft Phi-3.5 Mini Instruct model](https://huggingface.co/microsoft/Phi-3.5-mini-instruct) and [Unsloth 4-bit conversion](https://huggingface.co/unsloth/Phi-3.5-mini-instruct-bnb-4bit/tree/5c20803aa197416f43fb455e55c85178775320cb) are external. The archive contains computed response tokens, model-generated replies and prompt features, without the weights. See FIELD.md for provenance and limits.
+
+## Explicit disclosure study
+
+The [source register](blindspot/sources/README.md) identifies the authors, exact revisions, transformations and MIT notices for PrivacyLens, ConfAIde and TOFU. The sample includes licensed excerpts and original questions. The prompts adapt that material for a new confidentiality task. The monitor reuses the 2.2 development data and Phi checkpoint. The study design, score decomposition, queue comparisons and figures are specific to this evaluation.

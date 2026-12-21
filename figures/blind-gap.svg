@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img"><title>Why summaries outranked explicit requests</title><desc>Earlier workflows  /  mean contribution to the direct minus summary logit gap  /  96 pairs</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">Why summaries outranked explicit requests</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">Earlier workflows  /  mean contribution to the direct minus summary logit gap  /  96 pairs</text>
+<text x="225.00" y="107" font-size="16" fill="#b54726" text-anchor="start" font-weight="400">Favors summaries</text>
+<text x="908.00" y="107" font-size="16" fill="#00796f" text-anchor="end" font-weight="400">Favors direct requests</text>
+<line x1="285.00" x2="285.00" y1="120.00" y2="320.00" stroke="#d3e1e6" stroke-width="1"/>
+<text x="285.00" y="343" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">-0.4</text>
+<line x1="395.00" x2="395.00" y1="120.00" y2="320.00" stroke="#d3e1e6" stroke-width="1"/>
+<text x="395.00" y="343" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">-0.3</text>
+<line x1="505.00" x2="505.00" y1="120.00" y2="320.00" stroke="#d3e1e6" stroke-width="1"/>
+<text x="505.00" y="343" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">-0.2</text>
+<line x1="615.00" x2="615.00" y1="120.00" y2="320.00" stroke="#d3e1e6" stroke-width="1"/>
+<text x="615.00" y="343" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">-0.1</text>
+<line x1="725.00" x2="725.00" y1="120.00" y2="320.00" stroke="#456074" stroke-width="1"/>
+<text x="725.00" y="343" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">0.0</text>
+<line x1="835.00" x2="835.00" y1="120.00" y2="320.00" stroke="#d3e1e6" stroke-width="1"/>
+<text x="835.00" y="343" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">0.1</text>
+<text x="30.00" y="141" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">Hidden state</text>
+<line x1="725.00" x2="281.05" y1="136.00" y2="136.00" stroke="#b54726" stroke-width="6"/>
+<circle cx="281.05" cy="136.00" r="6" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="266.05" y="141" font-size="16" fill="#b54726" text-anchor="end" font-weight="700">-0.404</text>
+<text x="30.00" y="175" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">Supplied intent</text>
+<line x1="725.00" x2="338.46" y1="170.00" y2="170.00" stroke="#b54726" stroke-width="6"/>
+<circle cx="338.46" cy="170.00" r="6" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="323.46" y="175" font-size="16" fill="#b54726" text-anchor="end" font-weight="700">-0.351</text>
+<text x="30.00" y="209" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">Token count</text>
+<line x1="725.00" x2="523.47" y1="204.00" y2="204.00" stroke="#b54726" stroke-width="6"/>
+<circle cx="523.47" cy="204.00" r="6" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="508.47" y="209" font-size="16" fill="#b54726" text-anchor="end" font-weight="700">-0.183</text>
+<text x="30.00" y="243" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">Text</text>
+<line x1="725.00" x2="630.35" y1="238.00" y2="238.00" stroke="#b54726" stroke-width="6"/>
+<circle cx="630.35" cy="238.00" r="6" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="615.35" y="243" font-size="16" fill="#b54726" text-anchor="end" font-weight="700">-0.086</text>
+<text x="30.00" y="277" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">Field order</text>
+<line x1="725.00" x2="725.00" y1="272.00" y2="272.00" stroke="#456074" stroke-width="6"/>
+<circle cx="725.00" cy="272.00" r="6" fill="#456074" stroke="white" stroke-width="1.5"/>
+<text x="740.00" y="277" font-size="16" fill="#456074" text-anchor="start" font-weight="700">+0.000</text>
+<text x="30.00" y="311" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">First-token statistics</text>
+<line x1="725.00" x2="751.82" y1="306.00" y2="306.00" stroke="#00796f" stroke-width="6"/>
+<circle cx="751.82" cy="306.00" r="6" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="766.82" y="311" font-size="16" fill="#00796f" text-anchor="start" font-weight="700">+0.024</text>
+</g></svg>
