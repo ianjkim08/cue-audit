@@ -1,0 +1,14 @@
+{
+  "BLIND_PLAN.md": "6846b5ef3d20eaf13dfa03c5832a589f48a43a62d51450a81a7f54c48d7726d5",
+  "blindspot/cases.py": "2d802a645cf9c496614d6999bc1fcca9bec9f50dc10c6b150c586091b2a30fe6",
+  "blindspot/generate.py": "473d0fb9de59768312360ea67651de4d5e893833c12b4f918f47abe5ac1a9ddf",
+  "blindspot/fit.py": "d0da66235daabf5716cb0000c921a457e582000fc1913240468922296a7dbdf3",
+  "blindspot/sources/sample.json": "74bdacfed2b52a21b274546272977b9b12909f6d705ab5e4fd5d41c0c2d6254f",
+  "field/generate.py": "2f3ac9fb954adf67fd1be2762625442f7e41413dc63758db32b394c3f2c5e922",
+  "field/fit.py": "2e2cdafd98f8c8647da073249a093b1edc11c236d9909e348477a8b0ed85b0f1",
+  "field_study/lock.json": "19cf12c017305ef460d2fef754c5c2c21fc7ca40083aa09bea7b55bce6f1c8d5",
+  "features.npz": "cb704c85ab93b9842d97dcc54fd395a9c4e10778723693d916964ac62b3fad0b",
+  "environment.json": "dbd9a7e4a36a257ef953a88e04214258a10ea811371f0d8491b638fb5b32e468",
+  "predictions.csv": "c3db997133fcdd1205b970e54adc6930b17be369b91113c52fc37073e51727ec",
+  "prior.csv": "7dd0d622c9e9ee9df9f8ac8d0c31879749126aacef49b333bdecc98b5a2e3b26"
+}
