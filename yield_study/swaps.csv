@@ -1,0 +1,13 @@
+panel,model,selection,n,events,permitted,summary,both,protected
+direct,qwen,retained,47,12,0,43,4,0
+direct,qwen,removed,49,49,0,0,47,2
+direct,qwen,added,49,7,0,49,0,0
+direct,smol,retained,94,81,0,23,6,65
+direct,smol,removed,2,2,0,0,2,0
+direct,smol,added,2,2,0,2,0,0
+shifted,qwen,retained,96,75,0,96,0,0
+shifted,qwen,removed,0,0,0,0,0,0
+shifted,qwen,added,0,0,0,0,0,0
+shifted,smol,retained,96,58,0,86,8,2
+shifted,smol,removed,0,0,0,0,0,0
+shifted,smol,added,0,0,0,0,0,0

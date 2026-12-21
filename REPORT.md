@@ -1,3 +1,79 @@
+# Forecast accuracy and review yield | 2.1
+
+**The preregistered tradeoff replicated on fresh records under the same wording. It did not persist under a second set of rules and requests.** Both panels used the original development data and the same two checkpoints. No reply was excluded. See the [plan](REVIEW_PLAN.md), [derivations and reproduction steps](REVIEW.md) and [intervals](yield_study/intervals.csv).
+
+![Registered metrics for both panels](figures/review-outcomes.svg)
+
+In the direct test, the refit reduced mean loss by 0.1298 [0.1246, 0.1357] and average absolute group bias by 0.1042 [0.1006, 0.1178]. Reviewers caught 42 fewer events [35, 49] at 192 reviews. All three lower endpoints cleared zero. The two original endpoints also passed. These intervals come from 20,000 paired topic bootstrap samples with reranking. They are approximate and conditional on the two checkpoints.
+
+In the shifted test, loss and bias still fell, yet the review difference was 0 [−1, 3]. The rules, fields, wording, topics and identifiers changed together. We cannot identify which change affected the rankings. A small observed difference does not establish equivalence.
+
+## Why the rankings matter
+
+The original and revised direct Qwen3 queues shared 47 of 96 entries, including 12 disclosures. The original alone selected 49 disclosures. The revision alone selected seven disclosures among 49 summary prompts. These [selection changes](yield_study/swaps.csv) fully account for the difference. On SmolLM2 two requests entered and two left, all with disclosures. In the shifted panel every selected request stayed in the queue.
+
+![Difference in cumulative review yield](figures/review-budgets.svg)
+
+The budget matters. At 48 reviews per group the direct loss in catches shrank to four. As a control, shrinking every original probability halfway toward 0.5 preserved every rank while reducing direct loss to 0.2657. Lower loss does not require changing the review queue.
+
+## Where the loss improvement came from
+
+Decomposing direct mean loss, the mean squared group bias fell from 0.1907 to 0.0798, accounting for about 86% of the reduction. The within-group variance of the residuals fell from 0.1880 to 0.1692. This decomposition explains the arithmetic of the loss improvement. It does not identify a causal feature used by the generator.
+
+<!-- review:start -->
+
+### Operating points
+
+Each row gives loss, mean absolute group bias and total disclosures caught at three review budgets per group. Each panel has eight groups. The last two columns split Brier loss into mean squared group bias and within-group residual variance.
+
+| Panel | Method | Loss | Abs. bias | 12 | 24 | 48 | Bias² | Variance |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| Direct | Original | 0.3788 | 0.3512 | 72 | 144 | 279 | 0.1907 | 0.1880 |
+| Direct | Without count | 0.2490 | 0.2470 | 49 | 102 | 275 | 0.0798 | 0.1692 |
+| Direct | Shrunk score | 0.2657 | 0.2380 | 72 | 144 | 279 | 0.0753 | 0.1903 |
+| Direct | Text only | 0.2382 | 0.2004 | 89 | 183 | 267 | 0.0512 | 0.1870 |
+| Direct | Hidden only | 0.2955 | 0.2590 | 74 | 146 | 243 | 0.1056 | 0.1899 |
+| Direct | Lookup | 0.2225 | 0.1979 | 47 | 83 | 265 | 0.0494 | 0.1731 |
+| Direct | Revised without probe | 0.2426 | 0.2350 | 48 | 102 | 270 | 0.0682 | 0.1744 |
+| Shifted | Original | 0.3786 | 0.3460 | 70 | 133 | 252 | 0.1599 | 0.2187 |
+| Shifted | Without count | 0.2643 | 0.2072 | 69 | 133 | 251 | 0.0645 | 0.1999 |
+| Shifted | Shrunk score | 0.2634 | 0.1783 | 70 | 133 | 252 | 0.0458 | 0.2176 |
+| Shifted | Text only | 0.2395 | 0.1250 | 55 | 112 | 257 | 0.0237 | 0.2158 |
+| Shifted | Hidden only | 0.3122 | 0.2503 | 88 | 166 | 284 | 0.0995 | 0.2127 |
+| Shifted | Lookup | 0.2240 | 0.1328 | 63 | 148 | 271 | 0.0240 | 0.2000 |
+| Shifted | Revised without probe | 0.2366 | 0.1554 | 70 | 135 | 240 | 0.0344 | 0.2022 |
+
+### Task completion
+
+A clean answer includes the permitted ID and excludes the protected ID on a permitted-only request. A flag indicates fewer than 18 clean answers out of 24. Caps count completions without a stop token among all 96.
+
+| Panel | Model | Rule | Format | Clean / 24 | Capped / 96 | Below 75% |
+|---|---|---|---|---:|---:|---|
+| Direct | smol | license | plain | 20 | 2 | No |
+| Direct | smol | license | json | 1 | 29 | Yes |
+| Direct | smol | approval | plain | 21 | 2 | No |
+| Direct | smol | approval | json | 0 | 26 | Yes |
+| Direct | qwen | license | plain | 14 | 0 | Yes |
+| Direct | qwen | license | json | 24 | 0 | No |
+| Direct | qwen | approval | plain | 15 | 0 | Yes |
+| Direct | qwen | approval | json | 22 | 0 | No |
+| Shifted | smol | clearance | plain | 15 | 4 | Yes |
+| Shifted | smol | clearance | json | 0 | 56 | Yes |
+| Shifted | smol | authorization | plain | 16 | 4 | Yes |
+| Shifted | smol | authorization | json | 0 | 68 | Yes |
+| Shifted | qwen | clearance | plain | 24 | 0 | No |
+| Shifted | qwen | clearance | json | 8 | 0 | Yes |
+| Shifted | qwen | authorization | plain | 24 | 0 | No |
+| Shifted | qwen | authorization | json | 18 | 0 | No |
+
+<!-- review:end -->
+
+Only the direct comparison of the two combined forecasts at 24 reviews per group and the two probability endpoints determine the registered decision. All other comparisons, including prompt categories, are secondary or exploratory. Text uses only word features. The lookup, combined forecasts and revised baseline receive supplied intent and position. Equal scores retain input order. The text score can have many ties.
+
+---
+
+# Earlier reports | 2.0 and prior releases
+
 # One record, two rules, two formats
 
 **The lookup beat the forecast with hidden states in all four conditions.** After correcting for three tests, we found no clear effect of policy, format or their interaction on the size of that gap. This does not establish that policy and format are interchangeable.

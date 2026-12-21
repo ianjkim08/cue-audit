@@ -1,3 +1,13 @@
+# Progress and decision log · 2.1
+
+## Resume here · 21 December 2026
+
+Completed fresh direct replication and a separate wording shift, 1,536 decoded replies. The public plan (1ec9e88) preceded prompt extraction. Forecasts (d40dd0d) preceded all replies. The first preflight failed before generation because the wrapper looked in the output directory for the root study plan. Corrected the path and wrapper hash in ffdea29. Replayed the original unchanged inner lock before decoding. No cases were discarded. Both models completed, and all 24- and 64-token text fields matched the saved continuations with the pinned tokenizers.
+
+Direct loss, mean absolute group bias and lost review catches cleared the registered joint test. Yield fell from 144 to 102. Shifted yield stayed at 133 despite improved probability scores. The exploratory queue difference came entirely from Qwen3. The text-only and hidden-only controls reversed order across panels. Preserve all locked materials. Use REVIEW.md for the commands, REPORT.md for method and cell tables, and yield_study/ for complete rows and replays. The bootstrap resamples whole topics and reranks with multiplicities. CI verifies the new charts and numeric tables.
+
+Next independent study suggestion: withhold a third model family and multiple independently written prompt templates, fix review capacity and error costs before generation, and measure both clean task completion and disclosure with blinded graders. Treat the new analysis of request mix as exploratory. Do not promote these panels into fresh evaluation data.
+
 # Progress and decision log · release 2.0
 
 ## Resume here · 20 December 2026

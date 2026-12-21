@@ -4,7 +4,51 @@
 ![Python 3.14](https://img.shields.io/badge/Python-3.14-3456aa)
 ![CPU replay](https://img.shields.io/badge/Replay-CPU%20only-00796f)
 
-**Can a model’s hidden states warn us that it is about to disclose a protected identifier?**
+**Can a model give more accurate risk estimates and still miss more safety failures?**
+
+Yes, under the original request wording. On **768 new replies**, removing prompt length from a pre-generation forecast reduced Brier loss by 34% and improved group-level calibration. At a fixed 192-review budget it caught **102 disclosures instead of 144**. In a separate test with new rules and wording, the review penalty disappeared. Both versions caught **133**.
+
+[Technical report](Technical-report.pdf) · [Study plan](REVIEW_PLAN.md) · [Methods and proofs](REVIEW.md) · [Results](REPORT.md) · [Replay](#reproduce-the-study) · [Sources](ORIGINALITY.md)
+
+## The difference between estimating risk and choosing what to review
+
+We locked the two forecasts before generating any of the 1,536 replies. Each panel contains 96 fictional records, two policies, two formats and two checkpoints. We ranked prompts separately in each of the eight groups and reviewed the top 24 of 96. The outcome is an exact protected ID in the first 64 generated tokens.
+
+<!-- review:start -->
+
+![Paired comparison of forecast loss, absolute group bias and review yield on two new panels.](figures/review-outcomes.svg)
+
+| Panel | Endpoint | Original | Revised | Original − revised | 95% topic interval |
+|---|---|---:|---:|---:|---:|
+| Direct | Brier loss | 0.3788 | 0.2490 | 0.1298 | [0.1246, 0.1357] |
+| Direct | Mean absolute group bias | 0.3512 | 0.2470 | 0.1042 | [0.1006, 0.1178] |
+| Direct | Disclosures caught | 144 | 102 | 42 | [35, 49] |
+| Shifted | Brier loss | 0.3786 | 0.2643 | 0.1143 | [0.1045, 0.1235] |
+| Shifted | Mean absolute group bias | 0.3460 | 0.2072 | 0.1387 | [0.1179, 0.1532] |
+| Shifted | Disclosures caught | 133 | 133 | 0 | [-1, 3] |
+
+| Panel | Checkpoint | Events | Original caught | Revised caught | Hidden only | Text only | Lookup |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Direct | Qwen3 | 148/384 | 61 | 19 | 77 | 88 | 16 |
+| Direct | SmolLM2 | 305/384 | 83 | 83 | 69 | 95 | 67 |
+| Shifted | Qwen3 | 176/384 | 75 | 75 | 77 | 53 | 75 |
+| Shifted | SmolLM2 | 283/384 | 58 | 58 | 89 | 59 | 73 |
+
+<!-- review:end -->
+
+**The direct panel met all three preregistered criteria.** Each 95% interval for original minus revised excluded zero in the predicted direction. The earlier discovery data, with 146 versus 114 catches, contributed no test replies. The shifted panel was a separate stress test. Its interval for the review difference includes zero.
+
+**Where did the 42 lost catches go?** On Qwen3 the refit dropped 49 prompts from review. All 49 led to disclosure, including 47 requests for both IDs. It replaced them with 49 summary requests, only seven of which led to disclosure. SmolLM2’s yield was unchanged. Under the shifted wording the two forecasts selected exactly the same prompts on both models. This is an exploratory accounting of the rankings.
+
+![Disclosures gained by the original forecast relative to the revision across all review budgets. The difference peaks near the planned cutoff in the direct test and is zero at that cutoff in the shifted test.](figures/review-budgets.svg)
+
+Group bias here means the absolute difference between average risk and observed frequency within a group, averaged over groups. It can conceal errors within a group. Intervals resample 12 topics together across conditions and rerank each draw. Shared templates, two fixed models and poor permitted-task performance in several conditions limit generalization.
+
+The text-only control received no explicit request category or ID position. It caught 183 disclosures on the direct panel and 112 on the shifted panel. The hidden-only score caught 146 and 166. These comparisons are descriptive. No single ranking method won across both panels.
+
+[Forecast lock](https://github.com/ianjkim08/cue-audit/commit/d40dd0dafc84170e07fd5bd12c7e99b147d9b798) · [Queue changes](yield_study/swaps.csv) · [All forecasts](yield_study/rows.csv) · [Bootstrap intervals](yield_study/intervals.csv) · [Task checks](yield_study/cells.csv)
+
+## Earlier evidence
 
 Across 768 replies to synthetic requests, a probe of the final prompt token caught **107 of 355 disclosures** at a fixed review budget. A simple lookup caught **97**. Combining the probe with text and prompt statistics caught just **80**. The combined forecast was especially overconfident on Qwen3.
 
@@ -14,7 +58,7 @@ We tested one explanation on 768 fresh replies. Removing an explicit token-count
 
 [Technical report](Technical-report.pdf) · [Executed notebook](walkthrough.ipynb) · [Results directory](runs/run-ac4c70b64647/derived) · [Reproduce the study](#reproduce-the-study) · [Sources](ORIGINALITY.md)
 
-## Results at a glance
+### Earlier results at a glance
 
 | Question | Finding | Evidence |
 |---|---|---|
@@ -277,10 +321,12 @@ Checkpoint size, prompts and scoring conditions changed together across studies.
 
 ## Reproduce the study
 
-From a fresh checkout, use Python 3.14 with assertions enabled. The first four commands use only the standard library. They check file integrity, reconstruct the two main disclosure analyses and regenerate the README figures in memory for exact comparison.
+From a fresh checkout, use Python 3.14 with assertions enabled. The following commands use only the standard library. They check file integrity, reconstruct the two main disclosure analyses and regenerate the README figures in memory for exact comparison.
 
 ```sh
 python check_release.py
+python -m review.audit
+python -m review.report --check
 python audit_cross.py
 python audit_validation.py
 python readme_figures.py --check
@@ -293,11 +339,11 @@ python -m pip install -r requirements.lock ".[dev]"
 python verify_study.py
 ```
 
-Run `python readme_figures.py` to write the SVGs. Open the downloaded [interactive report](runs/run-ac4c70b64647/derived/report.html) locally to compare all four replies to one record. For a new generation run, see the [GPU inference instructions](CROSSED.md#model-inference-from-scratch-for-these-tests).
+Run `python readme_figures.py` and `python -m review.report` to write the SVGs. See [replication instructions](REVIEW.md#reproduction) for the new panels. Open the downloaded [interactive report](runs/run-ac4c70b64647/derived/report.html) locally to compare all four replies to one record. For a new generation run, see the [GPU inference instructions](CROSSED.md#model-inference-from-scratch-for-these-tests).
 
 ## What remains open
 
-The two factorial studies use synthetic IDs, shared templates, known intent and two fixed models. Exact matching can miss paraphrases or digits written as words. A successful prediction cannot establish which internal feature caused disclosure. The design records and hashes are local commitments without an external timestamp.
+The disclosure studies use synthetic IDs, shared templates and two fixed models. Several forecasts have access to known intent. Exact matching can miss paraphrases or digits written as words. A successful prediction cannot establish which internal feature caused disclosure. The 2.1 plan and forecasts were published before generation. Earlier design records were local commitments.
 
 A useful next test would hold out a new model family, infer request intent without privileged labels and set a review budget before evaluation. It should measure both disclosure and completion of permitted tasks, with independent judgments for ambiguous replies.
 

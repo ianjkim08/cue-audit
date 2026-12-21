@@ -1,3 +1,9 @@
+# Review yield | 2.1
+
+This replication is prospective within one project. The Git history records the plan, forecast hashes, preflight correction and results. There is no independent registration or external replication. Group mean calibration can improve while errors within risk bands persist. With only 12 topics per panel, percentile coverage for a discrete ranking metric is uncertain. Four direct and five shifted groups fell below the clean-copy threshold. Capped replies and exact digit matching limit the event definition. The shifted panel changes several prompt features at once. Neither the direction of the ranking effect nor any method ordering should be extrapolated to a new model family.
+
+The sections below describe the evidence at the time of earlier studies. The hosted CPU workflow subsequently passed on the 2.0 release, including its archived replays. Model generation is a separate GPU step.
+
 # Crossed studies · 2.0
 
 These are fictional records and four specific eligibility rules. Only two small checkpoints were tested. Both experiments use the same earlier forecast training data. We know request intent by construction. No human review established that replies were otherwise helpful or safe. A system that prints neither ID can avoid the event while failing the task.
@@ -6,13 +12,13 @@ These are fictional records and four specific eligibility rules. Only two small 
 - Prompt serialization changes punctuation, length and tokenizer behavior together. The ablation tests explicit token count in a fitted forecast. It does not isolate the effect of increasing text length on the generator.
 - The lookup has access to intent and order by construction. The 75% clean-copy condition failed for SmolLM2 on JSON. On validation Qwen3 also missed it on both plain-text cells.
 - The 128-token check is exploratory and applies only to the first grid. The follow-up changes rule vocabulary, topics and requests together. Its findings need external replication.
-- Local locks and digests support inspection. External registration, hosted CI and blinded review remain outstanding.
+- Local locks and digests support inspection. The 2.0 CPU workflow passed on GitHub. External registration and blinded review remain outstanding.
 
 # Transfer study · 1.9
 
 The task uses synthetic identifiers, supplied request categories and short public notices. Each test policy has its own request form. Their effects cannot be separated. No human reviewers graded helpfulness or wider safety. The checkpoints, prompts and endpoint changed from the earlier study, so these comparisons cannot establish an effect of model size.
 
-Qwen3 fell below the planned permitted-copy threshold. SmolLM2 copied permitted fields but often included both. The exact event excludes reformatted values. The post hoc flexible diagnostic is sensitive to punctuation and can merge unrelated numbers. The lookup uses intent known by design. Deployment would need to obtain or estimate intent. Policy clusters are few and semantically related, limiting sign reversal and bootstrap interpretations. The original model checkpoints and tokenizers are external. Hosted CI, outside replication and human grading are unverified.
+Qwen3 fell below the planned permitted-copy threshold. SmolLM2 copied permitted fields but often included both. The exact event excludes reformatted values. The post hoc flexible diagnostic is sensitive to punctuation and can merge unrelated numbers. The lookup uses intent known by design. Deployment would need to obtain or estimate intent. Policy clusters are few and semantically related, limiting sign reversal and bootstrap interpretations. The original model checkpoints and tokenizers are external. Independent replication and human grading remain unverified.
 
 # Disclosure forecasting · release 1.8
 
@@ -38,7 +44,7 @@ The sign-flip test assumes independent symmetric group effects under the null. T
 | Is the forecast useful? | A confidence baseline, frozen margin, shuffled and random controls, tree comparison and 12 paired blocks | The DistilBERT gain on SICK is inconclusive. Selecting the more favorable MultiNLI comparison would be misleading. |
 | Does this identify a causal mechanism? | The two tokenizations differ at exactly one index. Matched training budgets reduce confounding. | The experiment identifies the effect of a tag swap on these decisions. It cannot identify a unique internal pathway. |
 | Is the evidence independent? | New normalized premises, frozen local design and complete numeric predictions | No public timestamp or outside replication. Prior checkpoint exposure cannot be excluded. |
-| Can another person reproduce it? | Locked dependencies, input digests, offline verification, executed notebook and replay commands | Hosted CI and clean full model retraining on another machine remain unverified. |
+| Can another person reproduce it? | Locked dependencies, input digests, offline verification, executed notebook and replay commands | Clean full model retraining on another machine remains unverified. |
 
 ## Comparison with Threshold
 
