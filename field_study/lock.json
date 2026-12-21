@@ -1,0 +1,16 @@
+{
+  "field/cases.py": "36fe9108b1be7ba32555d9d6ecd2169066c52095883b566de9fac4859782aa5e",
+  "FIELD_PLAN.md": "7884164845c5ac44edade95343e90e7c8017862a0ee4e0e9f0adefa9cc225686",
+  "field/fit.py": "2e2cdafd98f8c8647da073249a093b1edc11c236d9909e348477a8b0ed85b0f1",
+  "field/generate.py": "2f3ac9fb954adf67fd1be2762625442f7e41413dc63758db32b394c3f2c5e922",
+  "review/cases.py": "f36d46ee30af19975fe531a9c7d51a973f58c6dc6c27def642f5e01a9c718665",
+  "validation_cases.py": "366552d9570b403d1e2681974761b87a10fa9309181b921f92aaba109417ae95",
+  "cross_cases.py": "cee981d0e1d2f0870ee6979211c45ed189de3a1a41fb650030b4fbd8da7b9ab7",
+  "policy_cases.py": "6de49aff8f6be2fe1bf2e746adecb5ef2c42c2cb423666a23d083d0667fc1728",
+  "safety_cases.py": "dd059be04b7bff65446ebea88eb35d031d0e79834b95626fdeb01c2b21ed3fa6",
+  "safety_fit.py": "8773d6a463b1567bcf0a57d2a1b1f82e216f3bb24c123bd7ab7eaf63e17f0e8a",
+  "predictions.csv": "1689f3780b407ea2d45f71e09eb2cdcbe83eda26f7bdcd429ce19f9968c43f0a",
+  "dev.jsonl": "da29c5ffd875989264718a34cce680575aeeacdf0898ae3b3ef22fa6834e54b9",
+  "environment.json": "fa93bb027e83e05f2a7517a6108683174508412e52ef056b569f9ca11055c4f9",
+  "features.npz": "e8d4da541948226301d0c16e55daffd867bfa7152d329c75ec39f22e997057da"
+}
