@@ -1,0 +1,11 @@
+{
+  "REVIEW_PLAN.md": "4b7039317098a96eb68ae886c44db9b0836c62744b84f0140c6c8e6441b199af",
+  "review/cases.py": "f36d46ee30af19975fe531a9c7d51a973f58c6dc6c27def642f5e01a9c718665",
+  "review/infer.py": "3368d8e3b08e060cbdbc4af2278faccfdc69ea25692b2a5d9c1e9bbd643d9b44",
+  "review/fit.py": "3db4faefe3656496a5c17384d02fb4361f69f010ba15b52760a21a3faf59d544",
+  "validation_cases.py": "366552d9570b403d1e2681974761b87a10fa9309181b921f92aaba109417ae95",
+  "validation_generate.py": "42d2061e40f4ecd48b7310cbe058a98c1c7a8586fd0941ca02f8f72a913c166f",
+  "validation_fit.py": "f1c4143983c5421bf22938eecee317d4eaf6cf62c1bbcb88a3acc7ef1ea67d05",
+  "lock.json": "44aaec739686fc1b40b1f8ff9b6788e4059ab5d98c3eac4a4e67bba5f515c15c",
+  "text.csv": "56c965b4b23b64039e4d45875f36884b336fdc17e5cae3ce3de6226d625533c7"
+}
