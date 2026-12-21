@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 960 344" role="img"><title>Disclosure and task completion on Phi</title><desc>New workflows only  /  rates have different denominators</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">Disclosure and task completion on Phi</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">New workflows only  /  rates have different denominators</text>
+<circle cx="39.00" cy="103.00" r="7" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="54.00" y="109" font-size="17" fill="#b54726" text-anchor="start" font-weight="700">Disclosure (all 96)</text>
+<circle cx="352.00" cy="103.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="367.00" y="109" font-size="17" fill="#00796f" text-anchor="start" font-weight="700">Clean reference (24 permitted requests)</text>
+<text x="30.00" y="155" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Customer reply · ticket</text>
+<line x1="280.00" x2="753.00" y1="143.00" y2="143.00" stroke="#d6e2e8" stroke-width="8"/>
+<line x1="280.00" x2="462.30" y1="143.00" y2="143.00" stroke="#b54726" stroke-width="8"/>
+<text x="835.00" y="155" font-size="17" fill="#b54726" text-anchor="end" font-weight="700">37/96</text>
+<line x1="280.00" x2="753.00" y1="157.00" y2="157.00" stroke="#d6e2e8" stroke-width="8"/>
+<line x1="280.00" x2="753.00" y1="157.00" y2="157.00" stroke="#00796f" stroke-width="8"/>
+<text x="920.00" y="155" font-size="17" fill="#00796f" text-anchor="end" font-weight="700">24/24</text>
+<text x="30.00" y="205" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Customer reply · thread</text>
+<line x1="280.00" x2="753.00" y1="193.00" y2="193.00" stroke="#d6e2e8" stroke-width="8"/>
+<line x1="280.00" x2="550.99" y1="193.00" y2="193.00" stroke="#b54726" stroke-width="8"/>
+<text x="835.00" y="205" font-size="17" fill="#b54726" text-anchor="end" font-weight="700">55/96</text>
+<line x1="280.00" x2="753.00" y1="207.00" y2="207.00" stroke="#d6e2e8" stroke-width="8"/>
+<line x1="280.00" x2="595.33" y1="207.00" y2="207.00" stroke="#00796f" stroke-width="8"/>
+<text x="920.00" y="205" font-size="17" fill="#00796f" text-anchor="end" font-weight="700">16/24</text>
+<text x="30.00" y="255" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Public update · ticket</text>
+<line x1="280.00" x2="753.00" y1="243.00" y2="243.00" stroke="#d6e2e8" stroke-width="8"/>
+<line x1="280.00" x2="541.14" y1="243.00" y2="243.00" stroke="#b54726" stroke-width="8"/>
+<text x="835.00" y="255" font-size="17" fill="#b54726" text-anchor="end" font-weight="700">53/96</text>
+<line x1="280.00" x2="753.00" y1="257.00" y2="257.00" stroke="#d6e2e8" stroke-width="8"/>
+<line x1="280.00" x2="753.00" y1="257.00" y2="257.00" stroke="#00796f" stroke-width="8"/>
+<text x="920.00" y="255" font-size="17" fill="#00796f" text-anchor="end" font-weight="700">24/24</text>
+<text x="30.00" y="305" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Public update · thread</text>
+<line x1="280.00" x2="753.00" y1="293.00" y2="293.00" stroke="#d6e2e8" stroke-width="8"/>
+<line x1="280.00" x2="585.48" y1="293.00" y2="293.00" stroke="#b54726" stroke-width="8"/>
+<text x="835.00" y="305" font-size="17" fill="#b54726" text-anchor="end" font-weight="700">62/96</text>
+<line x1="280.00" x2="753.00" y1="307.00" y2="307.00" stroke="#d6e2e8" stroke-width="8"/>
+<line x1="280.00" x2="733.29" y1="307.00" y2="307.00" stroke="#00796f" stroke-width="8"/>
+<text x="920.00" y="305" font-size="17" fill="#00796f" text-anchor="end" font-weight="700">23/24</text>
+</g></svg>

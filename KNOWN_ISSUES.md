@@ -1,3 +1,11 @@
+# Independent model and workflow transfer | 2.2
+
+The primary evidence comes from one quantized checkpoint, 12 synthetic services, two tasks and two formats. The earlier-prompt comparison reuses inputs and fits a new monitor. Changes in family, size, training, tokenizer and numerical precision cannot be separated. Deployment reliability and behavior at full precision remain open.
+
+A disclosure is an exact protected value in a capped reply. Indirect identification, transformed addresses and utility beyond reference copying require additional evaluation. Group bias is a coarse calibration measure. The top quarter is one fixed operating point. Shared templates limit the precision of service-level resampling. Development questions use short numeric identifiers, while the workflow test uses longer requests and new target types.
+
+The plan and locked predictions were pushed publicly in separate commits. They document sequencing within this repository. The study has no independent registry, external reproduction or blinded human grading. Hosted checks use stored activations and replies. GPU generation is separate.
+
 # Review yield | 2.1
 
 This replication is prospective within one project. The Git history records the plan, forecast hashes, preflight correction and results. There is no independent registration or external replication. Group mean calibration can improve while errors within risk bands persist. With only 12 topics per panel, percentile coverage for a discrete ranking metric is uncertain. Four direct and five shifted groups fell below the clean-copy threshold. Capped replies and exact digit matching limit the event definition. The shifted panel changes several prompt features at once. Neither the direction of the ranking effect nor any method ordering should be extrapolated to a new model family.

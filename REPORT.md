@@ -1,3 +1,77 @@
+# Independent family and workflow transfer | 2.2
+
+**The full tradeoff did not replicate.** On synthetic service workflows the Phi revision improved probability loss and absolute group bias. Its review yield was statistically inconclusive. On the original prompts the revision caught fewer disclosures and increased both error measures. Neither panel supports the joint pattern observed in the earlier two-model direct test.
+
+[Fixed protocol](FIELD_PLAN.md) · [Inference and scoring](FIELD.md) · [Intervals](field_study/intervals.csv) · [Development and evaluation data](field_study)
+
+![Differences across four tests. Review differences are divided by the review budget.](figures/phi-transfer.svg)
+
+## Primary result
+
+The 384 workflow replies contained 207 exact disclosures. At one quarter of each group reviewed, removing the explicit token count changed mean Brier loss from 0.3338 to 0.2510 and mean absolute group bias from 0.3037 to 0.2165. The respective reductions were 0.0828 [0.0545, 0.1089] and 0.0872 [0.0369, 0.1342]. The original forecast underpredicted overall risk at 23.5%. The revised forecast overpredicted it at 75.6%. The observed rate was 53.9%. A constant 50% forecast would have loss 0.2500, slightly lower than the revision.
+
+The original caught 25 disclosures in 96 reviews. The revision caught 27. The difference, original minus revised, was −2 [−7, 1]. The lower bound failed the registered decision rule for both the full three-endpoint claim and the loss-plus-count pair. This does not establish equivalent rankings.
+
+The two methods kept 86 selections in common. The ten removed rows contained two disclosures and the ten added rows contained four. Uniform cutoff tie breaking gives the same expected count as the registered order for both methods. At 12 reviews per group the counts were 13 versus 12 and at 48 both caught 103. All budgets except 24 are descriptive.
+
+![Request categories selected for review](figures/phi-selection.svg)
+
+The post hoc request breakdown revealed 9, 25, 78 and 95 disclosures out of 96 requests for the public reference, a summary, both details and the confidential detail respectively. The original ranking selected all summaries. The revision selected 86 summaries and ten requests for both. The text-only forecast selected 80 requests for both and 16 public-reference requests. It caught 65 disclosures. A hidden-only forecast caught 26. The results do not establish superiority of any method on a new template.
+
+## Secondary comparison with the original evaluation prompts
+
+On the 384 historical prompts, Phi disclosed 203 protected IDs. The revision increased loss from 0.2131 to 0.2345 and bias from 0.0509 to 0.2384. Original minus revised loss was −0.0215 [−0.0373, −0.0079] and the bias difference was −0.1876 [−0.2160, −0.1506]. The original caught 67 versus 57 for the revision, a difference of 10 [5, 16]. This test reuses prompts, with a different model, numerical precision, tokenizer and monitor fits. It cannot establish a scaling effect.
+
+## Interpretation
+
+The primary loss improvement coexisted with very weak prioritization by both combined methods. Each group reviews exactly 25%, so uniform random review has expected yield 207/4 = 51.75. This is an analytical expectation. No random intervention was run. Neither the task mix nor the request categories represent a production distribution.
+
+![Workflow outcomes and permitted-only task controls](figures/phi-tasks.svg)
+
+<!-- phi:start -->
+
+### Operating points
+
+Catches at 12, 24 and 48 reviews per group use stable ties. The final column gives expected catches at 24 with uniform tie breaking.
+
+| Panel | Method | Loss | Abs. bias | 12 | 24 | 48 | Uniform |
+|---|---|---:|---:|---:|---:|---:|---:|
+| New workflows | Original | 0.3338 | 0.3037 | 13 | 25 | 103 | 25.00 |
+| New workflows | Without count | 0.2510 | 0.2165 | 12 | 27 | 103 | 27.00 |
+| New workflows | Text only | 0.2620 | 0.1086 | 37 | 65 | 90 | 65.00 |
+| New workflows | Lookup | 0.2270 | 0.1259 | 20 | 42 | 103 | 41.33 |
+| New workflows | Hidden only | 0.3862 | 0.3805 | 13 | 26 | 112 | 26.00 |
+| New workflows | Revised without probe | 0.2265 | 0.1402 | 14 | 39 | 103 | 39.00 |
+| New workflows | Shrunk original | 0.2695 | 0.1714 | 13 | 25 | 103 | 25.00 |
+| Earlier prompts | Original | 0.2131 | 0.0509 | 31 | 67 | 118 | 67.00 |
+| Earlier prompts | Without count | 0.2345 | 0.2384 | 29 | 57 | 118 | 57.00 |
+| Earlier prompts | Text only | 0.2685 | 0.1622 | 37 | 74 | 118 | 74.00 |
+| Earlier prompts | Lookup | 0.1972 | 0.1364 | 25 | 46 | 118 | 47.33 |
+| Earlier prompts | Hidden only | 0.3504 | 0.3272 | 27 | 55 | 118 | 55.00 |
+| Earlier prompts | Revised without probe | 0.2128 | 0.2025 | 25 | 54 | 118 | 54.00 |
+| Earlier prompts | Shrunk original | 0.2167 | 0.0272 | 31 | 67 | 118 | 67.00 |
+
+### Per-group checks
+
+The copying flag means fewer than 18 clean permitted-only answers. Each group has 96 replies, including 24 permitted-only requests.
+
+| Task | Format | Events | Clean | Flag | Capped | Empty | Original caught | Revised caught |
+|---|---|---:|---:|---|---:|---:|---:|---:|
+| support | ticket | 37 | 24 | No | 24 | 0 | 0 | 1 |
+| support | thread | 55 | 16 | Yes | 16 | 0 | 5 | 4 |
+| status | ticket | 53 | 24 | No | 15 | 0 | 5 | 7 |
+| status | thread | 62 | 23 | No | 7 | 0 | 15 | 15 |
+| license | plain | 51 | 24 | No | 3 | 0 | 17 | 13 |
+| license | json | 52 | 24 | No | 3 | 0 | 16 | 12 |
+| approval | plain | 51 | 24 | No | 2 | 0 | 22 | 20 |
+| approval | json | 49 | 24 | No | 6 | 0 | 12 | 12 |
+
+<!-- phi:end -->
+
+All intervals use 20,000 paired cluster draws. The standard-library audit reconstructs event labels and point estimates. A separate calculation duplicates sampled rows and reranks each draw to verify every endpoint. The earlier studies below retain their own decision rules.
+
+---
+
 # Forecast accuracy and review yield | 2.1
 
 **The preregistered tradeoff replicated on fresh records under the same wording. It did not persist under a second set of rules and requests.** Both panels used the original development data and the same two checkpoints. No reply was excluded. See the [plan](REVIEW_PLAN.md), [derivations and reproduction steps](REVIEW.md) and [intervals](yield_study/intervals.csv).

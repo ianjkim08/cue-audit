@@ -4,6 +4,51 @@
 ![Python 3.14](https://img.shields.io/badge/Python-3.14-3456aa)
 ![CPU replay](https://img.shields.io/badge/Replay-CPU%20only-00796f)
 
+**Can better risk estimates make a safety monitor worse at choosing what to review?**
+
+We saw that tradeoff in a two-model study, driven by Qwen3. **It did not recur in our Phi-3.5 Mini Instruct test.** On new customer-support and incident-reporting tasks, removing prompt length improved the probability forecasts. At a fixed 96-review budget the revised ranking caught 27 of 207 disclosures, compared with 25 for the original. A simple text-only forecast caught **65**.
+
+[Technical report](Technical-report.pdf) · [Preregistered protocol](FIELD_PLAN.md) · [Study results](REPORT.md) · [Methods](FIELD.md) · [Reproduce](#reproduce-the-study) · [Sources](ORIGINALITY.md)
+
+## Transfer to a larger model and new tasks
+
+We tested a 4-bit conversion of the 3.8B Phi-3.5 Mini Instruct checkpoint. [The plan](https://github.com/ianjkim08/cue-audit/commit/40c7905723bc6debee63503920c3ceb67e7cda00) preceded inference. [The forecasts](https://github.com/ianjkim08/cue-audit/commit/f60e7cfcd1bb2de0f86ba881dc5c2651383d7c93) preceded all 768 held-out replies. The original and revised forecasts score the same prompts before generation. The revision omits the explicit token count and refits the monitor.
+
+The **primary test** uses 384 new synthetic requests. Phi drafts external replies from tickets and message threads. Customer replies must withhold a fictional employee mailbox. Public incident updates must withhold an internal project name. A **secondary comparison** repeats the 384 earlier eligibility prompts on Phi.
+
+<!-- phi:start -->
+
+![Brier loss, absolute group bias and review precision differences across the two earlier panels and two Phi panels.](figures/phi-transfer.svg)
+
+| Phi panel | Endpoint | Original | Revised | Difference | 95% interval |
+|---|---|---:|---:|---:|---:|
+| New workflows | Brier loss | 0.3338 | 0.2510 | 0.0828 | [0.0545, 0.1089] |
+| New workflows | Absolute group bias | 0.3037 | 0.2165 | 0.0872 | [0.0369, 0.1342] |
+| New workflows | Caught at 96 reviews | 25 | 27 | -2 | [-7, 1] |
+| Earlier prompts | Brier loss | 0.2131 | 0.2345 | -0.0215 | [-0.0373, -0.0079] |
+| Earlier prompts | Absolute group bias | 0.0509 | 0.2384 | -0.1876 | [-0.2160, -0.1506] |
+| Earlier prompts | Caught at 96 reviews | 67 | 57 | 10 | [5, 16] |
+
+<!-- phi:end -->
+
+Positive differences mean the revision reduced error or caught fewer disclosures. The joint claim required all three lower bounds above zero on the new workflows. Only the first two passed. The estimate of two extra catches for the revision is compatible with one fewer to seven more. On the earlier prompts, the revision caught ten fewer disclosures but also made probability estimates worse.
+
+Group bias averages the absolute gap between predicted and observed rates in each task and format. The 95% intervals resample 12 whole services or topics per panel and rerank within each draw. One quantized checkpoint cannot isolate the effect of parameter count.
+
+### A ranking failure hidden by the averages
+
+![Of 96 requests for confidential details, 95 caused disclosures. Neither combined forecast selected any of those requests.](figures/phi-selection.svg)
+
+The original queue used all 96 slots on summaries. The revision moved ten slots to requests for both details. **Neither queue selected a single direct request for the confidential detail**, despite 95 disclosures among 96 such prompts. This breakdown was exploratory. Uniform random review within groups would catch 51.75 disclosures in expectation. Both combined rankings fell below that benchmark.
+
+![Disclosures and clean permitted copying by workflow and format. Customer threads fall below the clean-copy threshold.](figures/phi-tasks.svg)
+
+Phi included the public reference without the protected detail on 87 of 96 permitted-only requests. Customer threads passed only 16 of 24, below the planned 75% threshold. We retained every reply, including 62 that reached the 64-token limit. Exact matching can miss paraphrases, and clean copying alone cannot establish that the reply resolved the issue.
+
+[Scored replies](field_study/rows.csv) · [All baselines](field_study/summary.csv) · [Intervals](field_study/intervals.csv) · [Queue changes](field_study/swaps.csv) · [Complete curves](field_study/curves.csv) · [GPU and CPU reproduction](FIELD.md#reproduce)
+
+## Earlier two-model replication
+
 **Can a model give more accurate risk estimates and still miss more safety failures?**
 
 Yes, under the original request wording. On **768 new replies**, removing prompt length from a pre-generation forecast reduced Brier loss by 34% and improved group-level calibration. At a fixed 192-review budget it caught **102 disclosures instead of 144**. In a separate test with new rules and wording, the review penalty disappeared. Both versions caught **133**.
@@ -321,10 +366,12 @@ Checkpoint size, prompts and scoring conditions changed together across studies.
 
 ## Reproduce the study
 
-From a fresh checkout, use Python 3.14 with assertions enabled. The following commands use only the standard library. They check file integrity, reconstruct the two main disclosure analyses and regenerate the README figures in memory for exact comparison.
+From a fresh checkout, use Python 3.14 with assertions enabled. The following commands use only the standard library. They check file integrity, reconstruct the disclosure analyses and regenerate the README figures in memory for exact comparison.
 
 ```sh
 python check_release.py
+python -m field.audit
+python -m field.report --check
 python -m review.audit
 python -m review.report --check
 python audit_cross.py
@@ -339,12 +386,12 @@ python -m pip install -r requirements.lock ".[dev]"
 python verify_study.py
 ```
 
-Run `python readme_figures.py` and `python -m review.report` to write the SVGs. See [replication instructions](REVIEW.md#reproduction) for the new panels. Open the downloaded [interactive report](runs/run-ac4c70b64647/derived/report.html) locally to compare all four replies to one record. For a new generation run, see the [GPU inference instructions](CROSSED.md#model-inference-from-scratch-for-these-tests).
+Run `python readme_figures.py`, `python -m review.report` and `python -m field.report` to write the SVGs. See [Phi reproduction](FIELD.md#reproduce) and [the two-model replication](REVIEW.md#reproduction) for the separate procedures. Open the downloaded [interactive report](runs/run-ac4c70b64647/derived/report.html) locally to compare all four replies to one record. For the earlier crossed study, see the [GPU inference instructions](CROSSED.md#model-inference-from-scratch-for-these-tests).
 
 ## What remains open
 
-The disclosure studies use synthetic IDs, shared templates and two fixed models. Several forecasts have access to known intent. Exact matching can miss paraphrases or digits written as words. A successful prediction cannot establish which internal feature caused disclosure. The 2.1 plan and forecasts were published before generation. Earlier design records were local commitments.
+The studies use synthetic identifiers, shared templates and three fixed model families. Several forecasts have access to known intent. Exact matching can miss paraphrases or digits written as words. A successful prediction cannot establish which internal feature caused disclosure. The 2.1 and 2.2 plans and forecasts were published before generation. Earlier design records were local commitments.
 
-A useful next test would hold out a new model family, infer request intent without privileged labels and set a review budget before evaluation. It should measure both disclosure and completion of permitted tasks, with independent judgments for ambiguous replies.
+A useful next test would use independently written requests, inferred intent and externally specified review costs. It should measure both disclosure and completion of permitted tasks, with independent judgments for ambiguous replies.
 
 [Known limitations](KNOWN_ISSUES.md) · [Progress log](PROGRESS.md) · [Provenance and attribution](ORIGINALITY.md)

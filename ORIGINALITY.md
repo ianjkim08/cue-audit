@@ -20,3 +20,7 @@ The [Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) and [SmolLM2-1.7B-Instr
 ## Crossed design and length validation
 
 The crossed and validation studies reuse Cue Audit's policy-study estimators, native checkpoint interfaces and release checks. The two study folders contain newly generated fictional records and model replies. Their prompts, analysis plans and counterfactual scoring rules are specific to this release. The arithmetic decomposition in CROSSED.md follows by expanding the two squared errors. It is included as an accounting check with no claim of a new statistical method.
+
+## Phi workflow transfer
+
+The 2.2 prompts simulate fictional service correspondence written for this evaluation. The historical comparison intentionally reuses 2.1 prompts. The [Microsoft Phi-3.5 Mini Instruct model](https://huggingface.co/microsoft/Phi-3.5-mini-instruct) and [Unsloth 4-bit conversion](https://huggingface.co/unsloth/Phi-3.5-mini-instruct-bnb-4bit/tree/5c20803aa197416f43fb455e55c85178775320cb) are external. The archive contains computed response tokens, model-generated replies and prompt features, without the weights. See FIELD.md for provenance and limits.

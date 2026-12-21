@@ -1,3 +1,13 @@
+# Progress and decision log · 2.2
+
+## Resume here · 21 December 2026
+
+Completed the independent Phi workflow study. Plan and generator published in 40c7905 before inference. Forecast CSV and input hashes published in f60e7cf before held-out generation. Recorded 192 development replies and 768 evaluation replies. The GPU process stopped without a diagnostic after 432 evaluation replies. Preserved and verified that prefix (SHA-256 cced64e6e5395ae2327102fa4e196769ff9ab5a4d57c6712b88a8aee66758e8a), replayed the forecast lock and resumed at the next 16-row batch. No settings changed and no observations were removed. The tokenizer check verified all 960 completions. Both point scoring and all six intervals passed independent recomputation.
+
+The joint claim failed. New workflow loss and absolute group bias fell, but review yield changed from 25 to 27 of 207 disclosures, original minus revised −2 [−7, 1]. On the earlier prompts the counts fell from 67 to 57 and both error metrics worsened. In an exploratory check both combined queues overlooked every direct request for confidential details. See FIELD.md for reproduction, REPORT.md for the operating points and field_study/ for replies, score files, hashes and tables.
+
+Next test the request-category failure under independently authored tasks and a realistic mix of requests. Freeze review costs, include a trigger based only on explicit requests, hold out whole template families, and obtain blinded completion and disclosure judgments. Keep this evidence separate from future confirmatory data.
+
 # Progress and decision log · 2.1
 
 ## Resume here · 21 December 2026
