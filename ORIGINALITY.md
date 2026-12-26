@@ -1,5 +1,9 @@
 # Provenance and similarity review
 
+## SmolLM2 intervention replication
+
+Study 2.7 uses [HuggingFaceTB's SmolLM2-1.7B-Instruct checkpoint](https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct/tree/31b70e2e869a7173562077fd711b654946d38674) with its own tokenizer and chat formatting. The prompts, paired scoring, activation capture, bootstrap and plots build directly on the Cue Audit studies in this repository. Eight new fictional evaluation tasks were written for this replication. No external validation or new statistical method is claimed. Model weights are not redistributed.
+
 ## Matched activation study
 
 The 2.6 evaluation uses eight new locally written task families. It intentionally fixes the policy directions from study 2.5, the same 4-bit Phi model and the same prefill intervention site within each block. It changes the evaluation records, control draws and matching rules. The [prospective protocol](MATCHED_PLAN.md) distinguishes this holdout from external validation.

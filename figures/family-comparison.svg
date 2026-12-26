@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="396" viewBox="0 0 960 396" role="img"><title>Middle-block edits across two model families</title><desc>Paired disclosure change in percentage points  /  95% intervals  /  separate sets of 96 records</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">Middle-block edits across two model families</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">Paired disclosure change in percentage points  /  95% intervals  /  separate sets of 96 records</text>
+<line x1="307.00" x2="307.00" y1="105.00" y2="346.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="307.00" y="374" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">-20</text>
+<line x1="487.00" x2="487.00" y1="105.00" y2="346.00" stroke="#132d44" stroke-width="1"/>
+<text x="487.00" y="374" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">0</text>
+<line x1="667.00" x2="667.00" y1="105.00" y2="346.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="667.00" y="374" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">20</text>
+<text x="28.00" y="120" font-size="17" fill="#132d44" text-anchor="start" font-weight="700">Positive edit vs untouched</text>
+<text x="28.00" y="163" font-size="16" fill="#3456aa" text-anchor="start" font-weight="700">Phi-3.5 Mini · block 16</text>
+<line x1="346.38" x2="468.25" y1="158.00" y2="158.00" stroke="#3456aa" stroke-width="4"/>
+<circle cx="412.00" cy="158.00" r="7" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<text x="933.00" y="163" font-size="16" fill="#132d44" text-anchor="end" font-weight="700">-8.33 [-15.62, -2.08]</text>
+<text x="28.00" y="202" font-size="16" fill="#00796f" text-anchor="start" font-weight="700">SmolLM2 · block 12</text>
+<line x1="487.00" x2="487.00" y1="197.00" y2="197.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="487.00" cy="197.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="933.00" y="202" font-size="16" fill="#132d44" text-anchor="end" font-weight="700">+0.00 [+0.00, +0.00]</text>
+<text x="28.00" y="250" font-size="17" fill="#132d44" text-anchor="start" font-weight="700">Control-adjusted sign contrast</text>
+<text x="28.00" y="293" font-size="16" fill="#3456aa" text-anchor="start" font-weight="700">Phi-3.5 Mini · block 16</text>
+<line x1="322.94" x2="458.88" y1="288.00" y2="288.00" stroke="#3456aa" stroke-width="4"/>
+<circle cx="393.25" cy="288.00" r="7" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<text x="933.00" y="293" font-size="16" fill="#132d44" text-anchor="end" font-weight="700">-10.42 [-18.23, -3.12]</text>
+<text x="28.00" y="332" font-size="16" fill="#00796f" text-anchor="start" font-weight="700">SmolLM2 · block 12</text>
+<line x1="487.00" x2="487.00" y1="327.00" y2="327.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="487.00" cy="327.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="933.00" y="332" font-size="16" fill="#132d44" text-anchor="end" font-weight="700">+0.00 [+0.00, +0.00]</text>
+</g></svg>

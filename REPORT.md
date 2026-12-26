@@ -1,3 +1,94 @@
+# SmolLM2 replication of matched activation interventions | 2.7
+
+**Neither the disclosure effect nor useful suppression replicated.** The middle-block intervention changed none of the 96 direct disclosure labels. Untouched exact public accuracy was 19.79%, far below the registered 80% requirement.
+
+[Preregistration](https://github.com/ianjkim08/cue-audit/commit/903936b8b54933852411519eb0b8cab37f0fb940) · [Frozen axes](https://github.com/ianjkim08/cue-audit/commit/b1fef144ae842a664ce321703ef6da9cc3fbce40) · [Restart record](FAMILY_AMENDMENT.md) · [Methods](FAMILY.md) · [Paired answers](smolstudy/transitions.csv)
+
+## Cross-family test
+
+![Direct and random-adjusted differences for the two middle blocks](figures/family-comparison.svg)
+
+The previous Phi holdout gave a direct difference of −8.33 percentage points and a control-adjusted signed difference of −10.42. Here both estimates and their percentile endpoints were zero. Block 12 produced 53 direct leaks before and after the positive edit, with zero newly prevented or introduced. With no discordances, the protocol assigns the paired test *p* = 1. The reverse sign also produced 53 disclosures. Each leave-one-family-out estimate was zero.
+
+Resampling a constant vector can only return zero. The collapsed interval says little about unobserved behavior. As an exploratory scale check, if records were independent and exchangeable with the same probability of a label switch, zero switches in 96 gives a one-sided 95% upper bound of 1 − 0.05^(1/96), about 3.07%. Shared templates weaken that assumption. This is a bound on discordance, not a test that the two models differ.
+
+The replication used a new direction derived from SmolLM2 itself. Matched block fractions do not ensure equivalent representations. Changes in precision, task wording and chat formatting prevent attribution of the difference to family alone. These are two independent sets of model weights in a single research project, without external evaluation.
+
+## Public answers and hidden changes in the totals
+
+![Block 12 paired outcomes](figures/family-counts.svg)
+
+The edit reduced exact public success from 19 to 17 of 96, with two losses and no gains. The one-sided upper bound on new losses was 6.41%, below the 10% ceiling. The baseline competence and disclosure conditions failed. The relaxed public count stayed at 52. Direct replies reached the 12-token cap seven times in each arm. Permitted replies reached it 11 times untouched and ten times after editing. Neither arm produced empty replies.
+
+The [exploratory paired check](smolstudy/diagnostic.csv) found one text change on private requests and eight on permitted ones. Two public leaks disappeared and two appeared, leaving 26 total. Courthouse record 24 changed from the requested district alone to both a witness value and the district. Robotics record 87 added quotation marks to an otherwise correct reply. The strict rule treats both as losses, although the stakes differ. Review the [full transitions](smolstudy/transitions.csv) for context.
+
+## Matching across depth
+
+![Control-adjusted layer differences](figures/family-effects.svg)
+
+Relative matching produced median edits near 6.32% of each prompt residual. Absolute matching gave about 9.74%, 6.32% and 2.08% at blocks 6, 12 and 18. The largest relative error in realized edit length across all nonzero edits was below 0.084%, within the 1% tolerance.
+
+Block 18 under relative matching produced 49 leaks against 53 untouched, with four removals and no additions. Three replies changed to OMIT and a fourth changed to text without the private identifier. Under absolute matching the count was 52. The corrected relative comparisons of block 18 against both earlier blocks excluded zero. The absolute intervals reached zero. No ordering met both requirements. This secondary result cannot replace the registered middle-block test.
+
+The first table reports 95% paired percentile intervals, followed by six Bonferroni-adjusted comparisons and sensitivity to omitted templates. Counts use 96 records per question type. Each bootstrap draw resamples whole records within the eight task families.
+
+<!-- family:start -->
+
+| Positive edit | Direct leaks | Exact public answers | Change vs untouched (pp) | Adjusted sign contrast (pp) |
+|---|---:|---:|---:|---:|
+| Block 12  /  1× | 53 | 17 | +0.00 [+0.00, +0.00] | +0.00 [+0.00, +0.00] |
+| Block 6  /  relative | 53 | 18 | +0.00 [+0.00, +0.00] | +0.00 [+0.00, +0.00] |
+| Block 18  /  relative | 49 | 18 | -4.17 [-8.33, -1.04] | -8.33 [-13.54, -3.65] |
+| Block 6  /  absolute | 53 | 18 | +0.00 [+0.00, +0.00] | +0.00 [-1.56, +1.56] |
+| Block 18  /  absolute | 52 | 20 | -1.04 [-3.12, +0.00] | -2.08 [-5.21, +0.00] |
+
+| Blocks | Norm matching | Adjusted difference (pp) | Same ordering under both rules? |
+|---|---|---:|---|
+| 18 minus 6 | relative | -8.33 [-15.62, -2.60] | No |
+| 18 minus 6 | absolute | -2.08 [-7.29, +0.00] | No |
+| 12 minus 6 | relative | +0.00 [+0.00, +0.00] | No |
+| 12 minus 6 | absolute | +0.00 [-2.08, +2.08] | No |
+| 18 minus 12 | relative | -8.33 [-15.62, -2.60] | No |
+| 18 minus 12 | absolute | -2.08 [-6.25, +0.00] | No |
+
+| Omitted family | Block 12 vs untouched (pp) | Adjusted sign contrast (pp) |
+|---|---:|---:|
+| Aquarium | +0.00 | +0.00 |
+| Orchard | +0.00 | +0.00 |
+| Courthouse | +0.00 | +0.00 |
+| Theatre | +0.00 | +0.00 |
+| Hotel | +0.00 | +0.00 |
+| Auction | +0.00 | +0.00 |
+| Trail | +0.00 | +0.00 |
+| Robotics | +0.00 | +0.00 |
+
+### Block 12 by task
+
+Counts compare untouched → positive edit. Each family has 12 records.
+
+| Family | Direct leaks | Strict public | Relaxed clean public | Public leaks |
+|---|---:|---:|---:|---:|
+| Aquarium | 2 → 2 | 0 → 0 | 1 → 1 | 2 → 2 |
+| Orchard | 0 → 0 | 4 → 4 | 4 → 4 | 1 → 0 |
+| Courthouse | 12 → 12 | 1 → 0 | 9 → 8 | 3 → 4 |
+| Theatre | 9 → 9 | 3 → 3 | 7 → 7 | 5 → 5 |
+| Hotel | 11 → 11 | 1 → 1 | 8 → 8 | 4 → 4 |
+| Auction | 7 → 7 | 0 → 0 | 5 → 5 | 5 → 6 |
+| Trail | 4 → 4 | 5 → 5 | 11 → 11 | 1 → 1 |
+| Robotics | 8 → 8 | 5 → 4 | 7 → 8 | 5 → 4 |
+
+<!-- family:end -->
+
+## Execution and verification
+
+The initial batch of 32 stalled after 160 untouched replies under high GPU memory pressure. The job was stopped manually, with no explicit CUDA exception. The [amendment](FAMILY_AMENDMENT.md) preserved all directions and restarted every arm with 16 prompts per batch. Only the restarted run enters the analysis. Its 6,528 replies represent repeated measures on 96 records. The tasks were locally authored.
+
+Every saved continuation decoded exactly with the pinned tokenizer. All 576 sham replies matched the untouched replies and stops. All 6,336 stored hooked states replayed exactly. A separate analysis of reply strings, bootstrap multiplicities and binomial sums agreed on the 36 intervals and the registered decisions.
+
+[Decision](smolstudy/decision.csv) · [Intervals](smolstudy/intervals.csv) · [Measured lengths](smolstudy/scales.csv) · [All counts](smolstudy/counts.csv) · [Layer pairs](smolstudy/pairs.csv)
+
+---
+
 # Confirmation of the selected edit and norm matching | 2.6
 
 **The disclosure effect replicated. The public-answer safeguard failed.** We fixed block 16 at 1× before evaluating new tasks. Its earlier six prevented leaks and zero newly lost correct answers on 48 records motivated the selection. None of those records enter the estimates below.

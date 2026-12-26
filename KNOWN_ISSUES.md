@@ -1,3 +1,7 @@
+# Cross-family norm matching | 2.7
+
+The SmolLM2 middle-block run had zero direct disclosure switches. Percentile intervals collapsed and cannot establish equivalence. Untouched public accuracy was too low for the registered utility criterion. Strict scoring penalizes formatting and the short cap can miss later disclosure. Independent model weights, new local tasks and different precision change together. This is an internal replication. The [batch-size amendment](FAMILY_AMENDMENT.md) documents the partial prefix excluded before restarting all arms.
+
 # Matched confirmation | 2.6
 
 The holdout is local and uses one quantized checkpoint. Untouched exact public accuracy was 68.75%, below the 80% prerequisite. Four of five newly incorrect public replies still contained the target value. The strict criterion remains primary. None of six corrected layer intervals excluded zero. Norm matching does not control direction or all later computation. Read the [registered plan](MATCHED_PLAN.md) before interpreting layer comparisons.

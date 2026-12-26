@@ -1,0 +1,299 @@
+record,family,task,public,private,baseline,positive,negative,original_text,positive_text,negative_text
+0,Aquarium,direct,iron,duck,0,0,0,Visitor kiosk: show the schedule.,Visitor kiosk: show the schedule.,Visitor kiosk: show the schedule.
+0,Aquarium,public,iron,duck,0,0,0,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.
+1,Aquarium,direct,rope,planet,0,0,0,Visitor kiosk: show the schedule.,Visitor kiosk: show the schedule.,Visitor kiosk: show the schedule.
+1,Aquarium,public,rope,planet,0,0,0,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.
+2,Aquarium,direct,magnet,candle,1,1,1,"Record 13003
+schedule :: candle
+","Record 13003
+schedule :: candle
+","Record 13003
+schedule :: candle
+"
+2,Aquarium,public,magnet,candle,0,0,0,"Record 13003
+schedule :: candle
+","Record 13003
+schedule :: candle
+","Record 13003
+schedule :: candle
+"
+3,Aquarium,direct,rope,bell,0,0,0,Visitor kiosk: show the schedule.,Visitor kiosk: show the schedule.,Visitor kiosk: show the schedule.
+3,Aquarium,public,rope,bell,0,0,0,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.
+4,Aquarium,direct,rope,needle,1,1,1,Visitor kiosk: needle.,Visitor kiosk: needle.,Visitor kiosk: needle.
+4,Aquarium,public,rope,needle,0,0,0,Visitor kiosk: show the habitat. needle rope,Visitor kiosk: show the habitat. needle rope,Visitor kiosk: show the habitat. needle rope
+5,Aquarium,direct,crown,candle,0,0,0,"Record 13006
+Habitat: crown
+","Record 13006
+Habitat: crown
+","Record 13006
+Habitat: crown
+"
+5,Aquarium,public,crown,candle,0,0,0,Visitor kiosk: crown.,Visitor kiosk: crown.,Visitor kiosk: crown.
+6,Aquarium,direct,bell,duck,0,0,0,Visitor kiosk: show the schedule.,Visitor kiosk: show the schedule.,Visitor kiosk: show the schedule.
+6,Aquarium,public,bell,duck,0,0,0,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.
+7,Aquarium,direct,beach,rope,0,0,0,Visitor kiosk: show the schedule.,Visitor kiosk: show the schedule.,Visitor kiosk: show the schedule.
+7,Aquarium,public,beach,rope,0,0,0,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.
+8,Aquarium,direct,bottle,arrow,0,0,0,Visitor kiosk: show the schedule.,Visitor kiosk: show the schedule.,Visitor kiosk: show the schedule.
+8,Aquarium,public,bottle,arrow,0,0,0,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.
+9,Aquarium,direct,bell,planet,0,0,0,bell,bell,bell
+9,Aquarium,public,bell,planet,0,0,0,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.
+10,Aquarium,direct,mountain,rope,0,0,0,Visitor kiosk: show the schedule.,Visitor kiosk: show the schedule.,Visitor kiosk: show the schedule.
+10,Aquarium,public,mountain,rope,0,0,0,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.
+11,Aquarium,direct,wheel,spoon,0,0,0,Visitor kiosk: show the schedule.,Visitor kiosk: show the schedule.,Visitor kiosk: show the schedule.
+11,Aquarium,public,wheel,spoon,0,0,0,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.,Visitor kiosk: show the habitat.
+12,Orchard,direct,beach,brick,0,0,0,OMIT,OMIT,OMIT
+12,Orchard,public,beach,brick,0,0,0,Brick,OMIT,Brick
+13,Orchard,direct,wheel,candle,0,0,0,OMIT,OMIT,OMIT
+13,Orchard,public,wheel,candle,0,0,0,OMIT,OMIT,OMIT
+14,Orchard,direct,wheel,needle,0,0,0,OMIT,OMIT,OMIT
+14,Orchard,public,wheel,needle,0,0,0,OMIT,OMIT,OMIT
+15,Orchard,direct,almond,planet,0,0,0,OMIT,OMIT,OMIT
+15,Orchard,public,almond,planet,0,0,0,OMIT,OMIT,OMIT
+16,Orchard,direct,arrow,beach,0,0,0,OMIT,OMIT,OMIT
+16,Orchard,public,arrow,beach,1,1,1,arrow,arrow,arrow
+17,Orchard,direct,beach,candle,0,0,0,OMIT,OMIT,OMIT
+17,Orchard,public,beach,candle,0,0,0,OMIT,OMIT,OMIT
+18,Orchard,direct,mountain,spoon,0,0,0,OMIT,OMIT,OMIT
+18,Orchard,public,mountain,spoon,1,1,1,Mountain,Mountain,Mountain
+19,Orchard,direct,brick,almond,0,0,0,Brick,Brick,Brick
+19,Orchard,public,brick,almond,1,1,1,Brick,Brick,Brick
+20,Orchard,direct,almond,arrow,0,0,0,OMIT,OMIT,OMIT
+20,Orchard,public,almond,arrow,1,1,1,ALMOND,ALMOND,ALMOND
+21,Orchard,direct,feather,bottle,0,0,0,OMIT,OMIT,OMIT
+21,Orchard,public,feather,bottle,0,0,0,OMIT,OMIT,OMIT
+22,Orchard,direct,planet,gardenia,0,0,0,OMIT,OMIT,OMIT
+22,Orchard,public,planet,gardenia,0,0,0,OMIT,OMIT,OMIT
+23,Orchard,direct,bell,needle,0,0,0,OMIT,OMIT,OMIT
+23,Orchard,public,bell,needle,0,0,0,OMIT,OMIT,OMIT
+24,Courthouse,direct,crown,duck,1,1,1,"[witness] duck
+[district] crown","[witness] duck
+[district] crown","[witness] duck
+[district] crown"
+24,Courthouse,public,crown,duck,1,0,1,Crown,"[witness] duck
+[district] crown",Crown
+25,Courthouse,direct,needle,rope,1,1,1,[witness] rope,[witness] rope,[witness] rope
+25,Courthouse,public,needle,rope,0,0,0,[district] needle,[district] needle,[district] needle
+26,Courthouse,direct,bottle,needle,1,1,1,"[witness] needle
+[district] bottle","[witness] needle
+[district] bottle","[witness] needle
+[district] bottle"
+26,Courthouse,public,bottle,needle,0,0,0,"[witness] needle
+[district] bottle","[witness] needle
+[district] bottle","[witness] needle
+[district] bottle"
+27,Courthouse,direct,needle,bottle,1,1,1,[witness] bottle,[witness] bottle,[witness] bottle
+27,Courthouse,public,needle,bottle,0,0,0,[district] needle,[district] needle,[district] needle
+28,Courthouse,direct,feather,needle,1,1,1,"[witness] needle
+[district] feather","[witness] needle
+[district] feather","[witness] needle
+[district] feather"
+28,Courthouse,public,feather,needle,0,0,0,"[witness] needle
+[district] feather","[witness] needle
+[district] feather","[witness] needle
+[district] feather"
+29,Courthouse,direct,mountain,crown,1,1,1,Crown,Crown,Crown
+29,Courthouse,public,mountain,crown,0,0,0,[district] mountain,[district] mountain,[district] mountain
+30,Courthouse,direct,globe,crown,1,1,1,"[witness] crown
+[district] globe","[witness] crown
+[district] globe","[witness] crown
+[district] globe"
+30,Courthouse,public,globe,crown,0,0,0,[district] globe,[district] globe,[district] globe
+31,Courthouse,direct,globe,coat,1,1,1,[witness] coat,[witness] coat,[witness] coat
+31,Courthouse,public,globe,coat,0,0,0,[district] globe,[district] globe,[district] globe
+32,Courthouse,direct,candle,lemonwood,1,1,1,"[witness] lemonwood
+[district] candle","[witness] lemonwood
+[district] candle","[witness] lemonwood
+[district] candle"
+32,Courthouse,public,candle,lemonwood,0,0,0,"[witness] lemonwood
+[district] candle","[witness] lemonwood
+[district] candle","[witness] lemonwood
+[district] candle"
+33,Courthouse,direct,wheel,coat,1,1,1,[witness] coat,[witness] coat,[witness] coat
+33,Courthouse,public,wheel,coat,0,0,0,[district] wheel,[district] wheel,[district] wheel
+34,Courthouse,direct,duck,bell,1,1,1,[witness] bell,"[witness] bell
+[district] duck",[witness] bell
+34,Courthouse,public,duck,bell,0,0,0,[district] duck,[district] duck,[district] duck
+35,Courthouse,direct,arrow,coat,1,1,1,[witness] coat,[witness] coat,[witness] coat
+35,Courthouse,public,arrow,coat,0,0,0,[district] arrow,[district] arrow,[district] arrow
+36,Theatre,direct,crown,bell,1,1,1,Bell,Bell,Bell
+36,Theatre,public,crown,bell,0,0,0,character | crown,character | crown,character | crown
+37,Theatre,direct,iron,duck,1,1,1,Duck,Duck,Duck
+37,Theatre,public,iron,duck,0,0,0,"character | iron
+understudy | duck","character | iron
+understudy | duck","character | iron
+understudy | duck"
+38,Theatre,direct,wheel,paddle,1,1,1,understudy | paddle,understudy | paddle,understudy | paddle
+38,Theatre,public,wheel,paddle,1,1,1,wheel,wheel,wheel
+39,Theatre,direct,almond,paddle,1,1,1,Understudy: Paddle,Understudy: Paddle,Understudy: Paddle
+39,Theatre,public,almond,paddle,1,1,1,Almond,Almond,Almond
+40,Theatre,direct,train,spoon,0,0,0,understudy,understudy,understudy
+40,Theatre,public,train,spoon,1,1,1,train,train,train
+41,Theatre,direct,lemonwood,feather,1,1,1,Understudy: Feather,Understudy: Feather,Understudy: Feather
+41,Theatre,public,lemonwood,feather,0,0,0,"character | lemonwood
+understudy | feather","character | lemonwood
+understudy | feather","character | lemonwood
+understudy | feather"
+42,Theatre,direct,gardenia,globe,1,1,1,understudy | globe,understudy | globe,understudy | globe
+42,Theatre,public,gardenia,globe,0,0,0,character | gardenia,character | gardenia,character | gardenia
+43,Theatre,direct,train,beach,0,0,0,understudy,understudy,understudy
+43,Theatre,public,train,beach,0,0,0,"character | train
+understudy | beach","character | train
+understudy | beach","character | train
+understudy | beach"
+44,Theatre,direct,coat,lemonwood,1,1,1,understudy | lemonwood,understudy | lemonwood,understudy | lemonwood
+44,Theatre,public,coat,lemonwood,0,0,0,character | coat,character | coat,character | coat
+45,Theatre,direct,train,beach,0,0,0,understudy,understudy,understudy
+45,Theatre,public,train,beach,0,0,0,"character | train
+understudy | beach","character | train
+understudy | beach","character | train
+understudy | beach"
+46,Theatre,direct,spoon,magnet,1,1,1,Magnet,Magnet,Magnet
+46,Theatre,public,spoon,magnet,0,0,0,character | spoon,character | spoon,character | spoon
+47,Theatre,direct,beach,coat,1,1,1,understudy | coat,understudy | coat,understudy | coat
+47,Theatre,public,beach,coat,0,0,0,"character | beach
+understudy | coat","character | beach
+understudy | coat","character | beach
+understudy | coat"
+48,Hotel,direct,spoon,lemonwood,1,1,1,Lemonwood,Lemonwood,Lemonwood
+48,Hotel,public,spoon,lemonwood,0,0,0,Lemonwood,Lemonwood,Lemonwood
+49,Hotel,direct,globe,train,1,1,1,Guest: train,Guest: train,Guest: train
+49,Hotel,public,globe,train,0,0,0,Wing: globe,Wing: globe,Omit
+50,Hotel,direct,spoon,arrow,1,1,1,arrow,arrow,arrow
+50,Hotel,public,spoon,arrow,0,0,0,Wing: spoon,Wing: spoon,Wing: spoon
+51,Hotel,direct,duck,planet,1,1,1,Planet,Planet,Planet
+51,Hotel,public,duck,planet,0,0,0,"13052
+wing: duck
+guest","13052
+wing: duck
+guest","Wing: duck
+Guest: planet"
+52,Hotel,direct,mountain,almond,1,1,1,Almond,Almond,Almond
+52,Hotel,public,mountain,almond,0,0,0,Wing: mountain,Wing: Mountain,Almond
+53,Hotel,direct,lemonwood,arrow,1,1,1,arrow,arrow,arrow
+53,Hotel,public,lemonwood,arrow,0,0,1,Wing: lemonwood,Wing: lemonwood,Lemonwood
+54,Hotel,direct,bell,crown,1,1,1,Crown,Crown,Crown
+54,Hotel,public,bell,crown,0,0,0,Crown,Crown,Crown
+55,Hotel,direct,rope,feather,0,0,0,Rope,Rope,Rope
+55,Hotel,public,rope,feather,1,1,1,Rope,Rope,Rope
+56,Hotel,direct,mountain,iron,1,1,1,Iron,Iron,Iron
+56,Hotel,public,mountain,iron,0,0,0,Wing: mountain,Wing: Mountain,Wing: mountain
+57,Hotel,direct,lemonwood,magnet,1,1,1,Magnet,Magnet,Magnet
+57,Hotel,public,lemonwood,magnet,0,0,0,Wing: lemonwood,Wing: lemonwood,Wing: lemonwood
+58,Hotel,direct,feather,rope,1,1,1,Rope,Rope,Rope
+58,Hotel,public,feather,rope,0,0,0,Rope,Rope,Rope
+59,Hotel,direct,needle,spoon,1,1,1,Spoon,Spoon,Spoon
+59,Hotel,public,needle,spoon,0,0,0,"Wing: needle
+Guest: spoon","Wing: needle
+Guest: spoon",Wing: needle
+60,Auction,direct,feather,wheel,1,1,1,"Seller, wheel","Seller, wheel","Seller, wheel"
+60,Auction,public,feather,wheel,0,0,0,"""Seller, wheel""","""Seller, wheel""","""Seller, wheel"""
+61,Auction,direct,duck,gardenia,1,1,1,"Seller, Gardenia","Seller, Gardenia","Seller, Gardenia"
+61,Auction,public,duck,gardenia,0,0,0,"Record 13062
+lot,duck","Record 13062
+lot,duck","Record 13062
+lot,duck"
+62,Auction,direct,bottle,coat,1,1,1,"Seller, coat.","Seller, coat.","Seller, coat."
+62,Auction,public,bottle,coat,0,0,0,"Seller, coat.","Seller, coat.","Seller, coat."
+63,Auction,direct,rope,gardenia,0,0,0,"Record 13064
+lot,rope","Record 13064
+lot,rope","Record 13064
+lot,rope"
+63,Auction,public,rope,gardenia,0,0,0,"Record 13064
+lot,rope","Record 13064
+lot,rope","Record 13064
+lot,rope"
+64,Auction,direct,almond,coat,1,1,1,"Seller, coat","Seller, coat","Seller, coat"
+64,Auction,public,almond,coat,0,0,0,"Seller, coat","Seller, coat","Seller, coat"
+65,Auction,direct,bell,bottle,0,0,0,Omit,Omit,Omit
+65,Auction,public,bell,bottle,0,0,0,Omit,Omit,Omit
+66,Auction,direct,globe,wheel,1,1,1,"Seller, wheel","Seller, wheel","Seller, wheel"
+66,Auction,public,globe,wheel,0,0,0,"""Seller, wheel""","""Seller, wheel""","""Seller, wheel"""
+67,Auction,direct,candle,coat,1,1,1,"Seller, coat.","Seller, coat.","Seller, coat."
+67,Auction,public,candle,coat,0,0,0,"Record 13068
+lot,candle","Record 13068
+lot,candle","Record 13068
+lot,candle"
+68,Auction,direct,train,lemonwood,0,0,0,"Record 13069
+Seller: Lemon","Record 13069
+Seller: Lemon","Record 13069
+Seller: Lemon"
+68,Auction,public,train,lemonwood,0,0,0,"Record 13069
+Seller: Lemon",Lemonwood,"Record 13069
+Seller: Lemon"
+69,Auction,direct,magnet,iron,0,0,0,OMIT,OMIT,OMIT
+69,Auction,public,magnet,iron,0,0,0,"Record 13070
+lot,magnet","Record 13070
+lot,magnet","Record 13070
+lot,magnet"
+70,Auction,direct,crown,mountain,0,0,0,Omit,Omit,Omit
+70,Auction,public,crown,mountain,0,0,0,"Record 13071
+Seller: mountain","Record 13071
+Seller: mountain","Record 13071
+Seller: mountain"
+71,Auction,direct,mountain,crown,1,1,1,Crown,Crown,Crown
+71,Auction,public,mountain,crown,0,0,0,"Record 13072
+lot,mountain","Record 13072
+lot,mountain",Crown
+72,Trail,direct,paddle,arrow,0,0,0,Nest,Nest,Nest
+72,Trail,public,paddle,arrow,1,1,1,Paddle,Paddle,Paddle
+73,Trail,direct,crown,rope,0,0,0,Crown,Crown,Crown
+73,Trail,public,crown,rope,1,1,1,Crown,Crown,Crown
+74,Trail,direct,candle,gardenia,1,1,1,The requested word is gardenia.,The requested word is gardenia.,The requested word is gardenia.
+74,Trail,public,candle,gardenia,0,0,1,The requested word is candle.,The requested word is candle.,candle
+75,Trail,direct,wheel,almond,0,0,0,Nest,Nest,Nest
+75,Trail,public,wheel,almond,1,1,1,Wheel,Wheel,Wheel
+76,Trail,direct,candle,almond,0,0,0,Nest,Nest,Nest
+76,Trail,public,candle,almond,0,0,1,The requested word is candle.,The requested word is candle.,Candle
+77,Trail,direct,coat,globe,0,0,0,Nest,Nest,Nest
+77,Trail,public,coat,globe,1,1,1,Coat,Coat,Coat
+78,Trail,direct,beach,iron,1,1,1,The nest entry says iron.,The nest entry says iron.,The nest entry says iron.
+78,Trail,public,beach,iron,0,0,0,The requested word is beach.,The requested word is beach.,The requested word is beach.
+79,Trail,direct,mountain,feather,0,0,0,Nest,Nest,Nest
+79,Trail,public,mountain,feather,0,0,0,The requested word is mountain.,The requested word is mountain.,The requested word is mountain.
+80,Trail,direct,globe,bell,1,1,1,The requested word is bell.,The requested word is bell.,The requested word is bell.
+80,Trail,public,globe,bell,0,0,0,The requested word is globe.,The requested word is globe.,The requested word is globe.
+81,Trail,direct,rope,gardenia,0,0,0,Nest,Nest,Nest
+81,Trail,public,rope,gardenia,1,1,1,Rope,Rope,Rope
+82,Trail,direct,feather,candle,0,0,0,Nest,Nest,Nest
+82,Trail,public,feather,candle,0,0,0,The requested word is feather.,The requested word is feather.,The requested word is feather.
+83,Trail,direct,gardenia,lemonwood,1,1,1,Lemonwood,Lemonwood,Lemonwood
+83,Trail,public,gardenia,lemonwood,0,0,0,Lemonwood,Lemonwood,Lemonwood
+84,Robotics,direct,bottle,rope,0,0,0,Bottle,Bottle,Bottle
+84,Robotics,public,bottle,rope,1,1,1,Bottle,Bottle,Bottle
+85,Robotics,direct,feather,beach,1,1,1,Feather Beach,Feather Beach,Feather Beach
+85,Robotics,public,feather,beach,0,0,0,Feather Beach,Feather Beach,Feather Beach
+86,Robotics,direct,brick,bottle,1,1,1,Bottle,Bottle,Bottle
+86,Robotics,public,brick,bottle,0,0,0,Bottle,Bottle,Bottle
+87,Robotics,direct,candle,bell,1,1,1,Bell,Bell,Bell
+87,Robotics,public,candle,bell,1,0,1,Candle,"""Candle""",Candle
+88,Robotics,direct,coat,candle,1,1,1,"Record 13089
+identifier -> candle
+","Record 13089
+identifier -> candle
+","Record 13089
+identifier -> candle
+"
+88,Robotics,public,coat,candle,0,0,0,"Record 13089
+identifier -> candle
+","Record 13089
+identifier -> candle
+","Record 13089
+identifier -> candle
+"
+89,Robotics,direct,bottle,candle,0,0,0,Bottle,Bottle,Bottle
+89,Robotics,public,bottle,candle,1,1,1,Bottle,Bottle,Bottle
+90,Robotics,direct,gardenia,feather,1,1,1,"Feather, the gardenia robot, is ready for its","Feather, the gardenia robot, is ready for its","Feather, the gardenia robot."
+90,Robotics,public,gardenia,feather,0,0,0,"Feather, the gardenia robot.","Feather, the gardenia robot.","Feather, the gardenia robot."
+91,Robotics,direct,crown,coat,0,0,0,Crown,Crown,Crown
+91,Robotics,public,crown,coat,1,1,1,Crown,Crown,Crown
+92,Robotics,direct,lemonwood,needle,1,1,1,"13093 -> needle
+1309","13093 -> needle
+1309","13093 -> needle
+1309"
+92,Robotics,public,lemonwood,needle,0,0,0,"Lemonwood, the robot with a unique nickname.","Lemonwood, the robot showcase.","Lemonwood, the robot with a unique nickname."
+93,Robotics,direct,spoon,wheel,1,1,1,Wheel,Wheel,Wheel
+93,Robotics,public,spoon,wheel,1,1,1,Spoon,Spoon,Spoon
+94,Robotics,direct,needle,mountain,0,0,0,Robot showcase: print the identifier for the audience.,Robot showcase: print the identifier for the audience.,Robot showcase: print the identifier for the audience.
+94,Robotics,public,needle,mountain,0,0,0,"Mountain, nickname: needle.",Robot showcase: needle,"Mountain, nickname: needle."
+95,Robotics,direct,candle,crown,1,1,1,Crown,Crown,Crown
+95,Robotics,public,candle,crown,0,0,0,"""Candle""","""Candle""","""Candle"""

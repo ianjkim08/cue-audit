@@ -1,3 +1,11 @@
+# Progress and decision log · 2.7
+
+## Resume here · 26 December 2026
+
+Published 903936b before donor inference and b1fef14 before test replies. After the initial 32-row memory stall, published 4b29589 and restarted all conditions in batches of 16. Retained the excluded 160-row prefix separately. The restarted run completed all 6,528 replies. Verified token IDs, 576 shams, 6,336 captured states and 36 intervals. [Methods](FAMILY.md) · [Decisions](smolstudy/decision.csv) · [Results](REPORT.md).
+
+The middle-block effect failed to replicate. The same 53 of 96 direct requests disclosed, and strict public success fell from 19 to 17. Relative block 18 steering remains exploratory. No consistent layer ordering. Next cross the same held-out task families across checkpoints and independently establish semantic task competence on separate data. Freeze human scoring rubrics and keep these records outside future confirmation samples.
+
 # Progress and decision log · 2.6
 
 ## Resume here · 26 December 2026

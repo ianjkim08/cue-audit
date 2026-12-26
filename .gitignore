@@ -31,3 +31,4 @@ calibration-report/
 /activation/*.npy
 /depth/*.npy
 /norm/*.npy
+/smolstudy/*.npy

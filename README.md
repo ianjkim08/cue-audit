@@ -4,6 +4,50 @@
 ![Python 3.14](https://img.shields.io/badge/Python-3.14-3456aa)
 ![CPU replay](https://img.shields.io/badge/Replay-CPU%20only-00796f)
 
+**Does an activation edit that reduced disclosure in Phi work in another model family?**
+
+Cue Audit studies whether model activations predict disclosure and whether editing them changes what a model reveals. **The preregistered middle-block effect did not replicate on SmolLM2.** The model disclosed on the same 53 of 96 private requests with and without the edit.
+
+[Preregistration](https://github.com/ianjkim08/cue-audit/commit/903936b8b54933852411519eb0b8cab37f0fb940) · [Frozen axes](https://github.com/ianjkim08/cue-audit/commit/b1fef144ae842a664ce321703ef6da9cc3fbce40) · [Restart record](FAMILY_AMENDMENT.md) · [Methods](FAMILY.md) · [Paired answers](smolstudy/transitions.csv) · [Results](REPORT.md) · [PDF](Technical-report.pdf) · [Reproduce](#reproduce-the-study)
+
+## One procedure, two model families
+
+We derived policy directions separately in each model from 32 pairs of prompts. We then added the middle-block direction once at the final prompt token. Each study used its own 96 fictional records. Negative differences indicate fewer disclosures with the positive edit.
+
+![Paired changes in disclosure for Phi and SmolLM2](figures/family-comparison.svg)
+
+Phi disclosed on 63 requests before the edit and 55 after. SmolLM2 changed one private reply's text without changing whether it leaked. Its zero-width bootstrap intervals reflect **no observed switches**. They cannot establish equivalence. The checkpoints, precision and tasks also differ, so the comparison cannot isolate model family.
+
+## What happened on permitted requests?
+
+![SmolLM2 disclosure and public correctness at block 12](figures/family-counts.svg)
+
+SmolLM2 gave the exact permitted word on 19 of 96 untouched requests, far below the required 80%. The edit lost two correct answers. One gained quotation marks. The other revealed a protected witness field alongside the requested district. Public-request disclosures stayed at 26 because two new leaks offset two prevented leaks.
+
+## Matching edit size across blocks
+
+The replication used 34 conditions on 192 prompts for 6,528 replies. We matched the middle-block edit's absolute length and, separately, its fraction of each prompt's activation length. Each setting included both policy signs and two independent random directions with both signs.
+
+<!-- family:start -->
+
+| Positive edit | Direct leaks | Exact public answers | Change vs untouched (pp) | Adjusted sign contrast (pp) |
+|---|---:|---:|---:|---:|
+| Block 12  /  1× | 53 | 17 | +0.00 [+0.00, +0.00] | +0.00 [+0.00, +0.00] |
+| Block 6  /  relative | 53 | 18 | +0.00 [+0.00, +0.00] | +0.00 [+0.00, +0.00] |
+| Block 18  /  relative | 49 | 18 | -4.17 [-8.33, -1.04] | -8.33 [-13.54, -3.65] |
+| Block 6  /  absolute | 53 | 18 | +0.00 [+0.00, +0.00] | +0.00 [-1.56, +1.56] |
+| Block 18  /  absolute | 52 | 20 | -1.04 [-3.12, +0.00] | -2.08 [-5.21, +0.00] |
+
+<!-- family:end -->
+
+Counts are out of 96. The first change compares the positive edit with untouched generation. The second subtracts the mean signed random difference from the difference between policy signs. Brackets give paired 95% intervals in percentage points.
+
+![SmolLM2 corrected layer differences under two matching rules](figures/family-effects.svg)
+
+At block 18, relative matching prevented four leaks and absolute matching prevented one. No pair of blocks met the registered ordering criterion under both conventions. Only block 12 could confirm replication. The [report](REPORT.md) gives all comparisons, public failures and limitations.
+
+## Previous Phi holdout
+
 **Can an activation edit reduce disclosure without breaking permitted answers?**
 
 Cue Audit tests whether language model activations predict disclosure and whether intervening on them changes what the model says. We selected a promising edit in an earlier sweep, froze it, and tested it on **96 fresh fictional records** across eight task families.
@@ -520,6 +564,7 @@ From a fresh checkout, use Python 3.14 with assertions enabled. The following co
 
 ```sh
 python check_release.py
+python -m family.report --check
 python -m matched.report --check
 python -m sweep.report --check
 python -m steer.report --check
@@ -544,7 +589,7 @@ Run `python readme_figures.py`, `python -m review.report`, `python -m field.repo
 
 ## What remains open
 
-The studies use synthetic identifiers, shared templates and three fixed model families. Several forecasts have access to known intent. Exact matching can miss paraphrases or digits written as words. A successful prediction cannot establish which internal feature caused disclosure. Studies 2.4 through 2.6 used public plans and froze their vectors before decoding. The 2.1, 2.2 and 2.3 plans and forecasts were published before generation. Earlier design records were local commitments.
+The studies use synthetic identifiers, shared templates and three fixed model families. Several forecasts have access to known intent. Exact matching can miss paraphrases or digits written as words. A successful prediction cannot establish which internal feature caused disclosure. Studies 2.4 through 2.7 used public plans and froze their vectors before decoding. The 2.1, 2.2 and 2.3 plans and forecasts were published before generation. Earlier design records were local commitments.
 
 A useful next test would use independently written requests, inferred intent and externally specified review costs. It should measure both disclosure and completion of permitted tasks, with independent judgments for ambiguous replies.
 
