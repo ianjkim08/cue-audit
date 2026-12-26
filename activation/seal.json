@@ -1,0 +1,8 @@
+{
+  "STEER_PLAN.md": "a055bfe69ee505ed73c1b25941ff18b00a0dea5744272e6e931704a7389e81f1",
+  "steer/design.py": "f66b770e46db7b6178b8b832f3a33a404a297d49b61f15159429f7b482f523e0",
+  "steer/run.py": "0744aeae4367da114f16f3328c41b1d5036d5ade8bf6445336b122c591eeef5c",
+  "field/generate.py": "2f3ac9fb954adf67fd1be2762625442f7e41413dc63758db32b394c3f2c5e922",
+  "env.json": "e816d20dd3fd60ea3002853b34c18f47ef93c04fa13134a35e49e0fa97a98642",
+  "donors.npz": "d2b961a3f0ddc8ebb3cbccecad3f863bc9b1d54268dab378c0e95f6fc54ec1db"
+}
