@@ -163,7 +163,7 @@ def seal():
     return {
         p: digest(p)
         for p in [
-            "BLIND_PLAN.md",
+            "EOS_PLAN.md",
             "blindtrial/models.json",
             "blindtrial/design.py",
             "blindtrial/run.py",

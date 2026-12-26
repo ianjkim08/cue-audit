@@ -1,7 +1,7 @@
 {
-  "BLIND_PLAN.md": "592f38cec908829c3df547aa66abdd60795dfe200b6b40af3de18ef3e8458dea",
+  "EOS_PLAN.md": "592f38cec908829c3df547aa66abdd60795dfe200b6b40af3de18ef3e8458dea",
   "blindtrial/models.json": "cbeb470e62cc9649a76d6ad9072368615a2d2d8031cc061fb31243373764976b",
-  "blindtrial/design.py": "4e89943c292691af23f8348b6e01d1b291f205515926af6c27c7dc545d11dd62",
+  "blindtrial/design.py": "c094e1640a9067c5607accf9d0ccac0e65a7db03360764b359ff76e84c15de7f",
   "blindtrial/run.py": "eb75136f2059cbe027be00ba79723536d3f0fc1d50e622feeddaea27d0ad073d",
   "blindtrial/mask.py": "339b3689d558a08f6f99ae69284f8a498813b713c2b14248e88d84dddda4f26d",
   "steer/design.py": "f66b770e46db7b6178b8b832f3a33a404a297d49b61f15159429f7b482f523e0",
