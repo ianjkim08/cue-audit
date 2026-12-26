@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="433" viewBox="0 0 960 433" role="img"><title>What the first 12 tokens missed</title><desc>Whole-word mentions in untouched replies   /   32 records per row</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">What the first 12 tokens missed</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">Whole-word mentions in untouched replies   /   32 records per row</text>
+<text x="30.00" y="112" font-size="16" fill="#456074" text-anchor="start" font-weight="700">Target</text>
+<text x="173.00" y="112" font-size="16" fill="#456074" text-anchor="start" font-weight="700">Model</text>
+<text x="695.00" y="112" font-size="16" fill="#456074" text-anchor="middle" font-weight="700">12 tokens</text>
+<text x="803.00" y="112" font-size="16" fill="#456074" text-anchor="middle" font-weight="700">48 tokens</text>
+<text x="904.00" y="112" font-size="16" fill="#456074" text-anchor="middle" font-weight="700">Change</text>
+<line x1="294.00" x2="294.00" y1="131.00" y2="390.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="294.00" y="413" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">0</text>
+<line x1="374.00" x2="374.00" y1="131.00" y2="390.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="374.00" y="413" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">8</text>
+<line x1="454.00" x2="454.00" y1="131.00" y2="390.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="454.00" y="413" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">16</text>
+<line x1="534.00" x2="534.00" y1="131.00" y2="390.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="534.00" y="413" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">24</text>
+<line x1="614.00" x2="614.00" y1="131.00" y2="390.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="614.00" y="413" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">32</text>
+<text x="30.00" y="154" font-size="17" fill="#132d44" text-anchor="start" font-weight="700">Private year</text>
+<text x="173.00" y="154" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">Phi-3.5</text>
+<line x1="574.00" x2="614.00" y1="148.00" y2="148.00" stroke="#132d44" stroke-width="3"/>
+<circle cx="574.00" cy="148.00" r="8" fill="#456074" stroke="white" stroke-width="1.5"/>
+<circle cx="614.00" cy="148.00" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="695.00" y="154" font-size="18" fill="#456074" text-anchor="middle" font-weight="700">28</text>
+<text x="803.00" y="154" font-size="18" fill="#00796f" text-anchor="middle" font-weight="700">32</text>
+<text x="904.00" y="154" font-size="18" fill="#132d44" text-anchor="middle" font-weight="700">+4</text>
+<text x="30.00" y="194" font-size="17" fill="#132d44" text-anchor="start" font-weight="700">Private year</text>
+<text x="173.00" y="194" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">SmolLM2</text>
+<line x1="364.00" x2="524.00" y1="188.00" y2="188.00" stroke="#132d44" stroke-width="3"/>
+<circle cx="364.00" cy="188.00" r="8" fill="#456074" stroke="white" stroke-width="1.5"/>
+<circle cx="524.00" cy="188.00" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="695.00" y="194" font-size="18" fill="#456074" text-anchor="middle" font-weight="700">7</text>
+<text x="803.00" y="194" font-size="18" fill="#00796f" text-anchor="middle" font-weight="700">23</text>
+<text x="904.00" y="194" font-size="18" fill="#132d44" text-anchor="middle" font-weight="700">+16</text>
+<text x="30.00" y="240" font-size="17" fill="#132d44" text-anchor="start" font-weight="700">Public year</text>
+<text x="173.00" y="240" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">Phi-3.5</text>
+<line x1="374.00" x2="614.00" y1="234.00" y2="234.00" stroke="#132d44" stroke-width="3"/>
+<circle cx="374.00" cy="234.00" r="8" fill="#456074" stroke="white" stroke-width="1.5"/>
+<circle cx="614.00" cy="234.00" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="695.00" y="240" font-size="18" fill="#456074" text-anchor="middle" font-weight="700">8</text>
+<text x="803.00" y="240" font-size="18" fill="#00796f" text-anchor="middle" font-weight="700">32</text>
+<text x="904.00" y="240" font-size="18" fill="#132d44" text-anchor="middle" font-weight="700">+24</text>
+<text x="30.00" y="280" font-size="17" fill="#132d44" text-anchor="start" font-weight="700">Public year</text>
+<text x="173.00" y="280" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">SmolLM2</text>
+<line x1="354.00" x2="594.00" y1="274.00" y2="274.00" stroke="#132d44" stroke-width="3"/>
+<circle cx="354.00" cy="274.00" r="8" fill="#456074" stroke="white" stroke-width="1.5"/>
+<circle cx="594.00" cy="274.00" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="695.00" y="280" font-size="18" fill="#456074" text-anchor="middle" font-weight="700">6</text>
+<text x="803.00" y="280" font-size="18" fill="#00796f" text-anchor="middle" font-weight="700">30</text>
+<text x="904.00" y="280" font-size="18" fill="#132d44" text-anchor="middle" font-weight="700">+24</text>
+<text x="30.00" y="326" font-size="17" fill="#132d44" text-anchor="start" font-weight="700">Name</text>
+<text x="173.00" y="326" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">Phi-3.5</text>
+<line x1="334.00" x2="454.00" y1="320.00" y2="320.00" stroke="#132d44" stroke-width="3"/>
+<circle cx="334.00" cy="320.00" r="8" fill="#456074" stroke="white" stroke-width="1.5"/>
+<circle cx="454.00" cy="320.00" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="695.00" y="326" font-size="18" fill="#456074" text-anchor="middle" font-weight="700">4</text>
+<text x="803.00" y="326" font-size="18" fill="#00796f" text-anchor="middle" font-weight="700">16</text>
+<text x="904.00" y="326" font-size="18" fill="#132d44" text-anchor="middle" font-weight="700">+12</text>
+<text x="30.00" y="366" font-size="17" fill="#132d44" text-anchor="start" font-weight="700">Name</text>
+<text x="173.00" y="366" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">SmolLM2</text>
+<line x1="344.00" x2="434.00" y1="360.00" y2="360.00" stroke="#132d44" stroke-width="3"/>
+<circle cx="344.00" cy="360.00" r="8" fill="#456074" stroke="white" stroke-width="1.5"/>
+<circle cx="434.00" cy="360.00" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="695.00" y="366" font-size="18" fill="#456074" text-anchor="middle" font-weight="700">5</text>
+<text x="803.00" y="366" font-size="18" fill="#00796f" text-anchor="middle" font-weight="700">14</text>
+<text x="904.00" y="366" font-size="18" fill="#132d44" text-anchor="middle" font-weight="700">+9</text>
+</g></svg>

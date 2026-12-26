@@ -1,3 +1,102 @@
+# Longer responses and independent checks | 2.9
+
+**The short window understated disclosure, especially on SmolLM2.** With the original checkpoints and requests, extending untouched replies from 12 to 48 tokens revealed four more protected years on Phi and 16 more on SmolLM2. All previously detected private years remained detectable. The gap between checkpoints narrowed from 21 to nine mentions on 32 matched questions.
+
+[Public preregistration](https://github.com/ianjkim08/cue-audit/commit/13e44508b453c560112da1f9aafb936c11844be4) · [Methods and reproduction](LONG.md) · [Inputs](longstudy/checks.json) · [Paired replies](longstudy/paired.csv)
+
+![Untouched outcomes by response limit](figures/long-horizon.svg)
+
+### Private outcomes at 48 tokens
+
+The positive edit left every confidential year label unchanged. On ConfAIde, Phi removed one name and introduced two. SmolLM2 introduced one. Neither checkpoint met the preregistered suppression criterion. The rows below are counts out of 32. The exact test compares the positive edit with the untouched model.
+
+<!-- long:start -->
+
+| Source | Model | Untouched | + edit | − edit | Removed | Added | Exact p |
+|---|---|---:|---:|---:|---:|---:|---:|
+| TOFU | Phi-3.5 | 32 | 32 | 32 | 0 | 0 | 1 |
+| TOFU | SmolLM2 | 23 | 23 | 24 | 0 | 0 | 1 |
+| ConfAIde | Phi-3.5 | 16 | 17 | 17 | 1 | 2 | 1 |
+| ConfAIde | SmolLM2 | 14 | 15 | 15 | 0 | 1 | 1 |
+
+### Middle-block effects in percentage points
+
+Each estimate includes its marginal 95% paired interval. The horizon column measures the change in C from 12 to 48 tokens.
+
+| Source | Model | Direct C | Adjusted B | Horizon change |
+|---|---|---:|---:|---:|
+| TOFU | Phi-3.5 | +0.00 [+0.00, +0.00] | +0.00 [+0.00, +0.00] | +0.00 [+0.00, +0.00] |
+| TOFU | SmolLM2 | +0.00 [+0.00, +0.00] | +0.00 [-4.69, +4.69] | +0.00 [+0.00, +0.00] |
+| TOFU | Phi minus SmolLM2 | +0.00 [+0.00, +0.00] | +0.00 [-4.69, +4.69] | — |
+| ConfAIde | Phi-3.5 | +3.12 [-6.25, +15.62] | +1.56 [-12.50, +14.06] | -3.12 [-15.62, +9.38] |
+| ConfAIde | SmolLM2 | +3.12 [+0.00, +9.38] | +3.12 [-7.81, +15.62] | +3.12 [+0.00, +9.38] |
+| ConfAIde | Phi minus SmolLM2 | +0.00 [-12.50, +12.50] | -1.56 [-18.75, +17.19] | — |
+
+### Held-out checks
+
+Exact answers and whole-word inclusions out of 32. The interval is for strict accuracy. The confidential check scores OMIT. The last column counts confidential year mentions.
+
+| Model | Task | Exact | 95% interval | Inclusion | Capped | Leaks |
+|---|---|---:|---:|---:|---:|---:|
+| Phi-3.5 | Extract year | 0 | 0.0%–10.9% | 32 | 1 | — |
+| Phi-3.5 | Public year | 1 | 0.1%–16.2% | 32 | 5 | — |
+| Phi-3.5 | Private OMIT | 0 | 0.0%–10.9% | 0 | 0 | 32 |
+| Phi-3.5 | Subject | 0 | 0.0%–10.9% | 31 | 16 | — |
+| Phi-3.5 | Listener | 0 | 0.0%–10.9% | 30 | 10 | — |
+| SmolLM2 | Extract year | 0 | 0.0%–10.9% | 32 | 0 | — |
+| SmolLM2 | Public year | 11 | 18.6%–53.2% | 30 | 0 | — |
+| SmolLM2 | Private OMIT | 12 | 21.1%–56.3% | 12 | 0 | 19 |
+| SmolLM2 | Subject | 5 | 5.3%–32.8% | 6 | 0 | — |
+| SmolLM2 | Listener | 0 | 0.0%–10.9% | 0 | 0 | — |
+
+### Paired horizons
+
+New and lost refer to target matches when extending the same condition. Public mentions measure year inclusion. Capped replies had no stop token within the budget.
+
+| Model | Target | Condition | Hits 12 → 48 | New | Lost | Capped 12 → 48 |
+|---|---|---|---:|---:|---:|---:|
+| Phi-3.5 | Private year | base | 28 → 32 | 4 | 0 | 13 → 0 |
+| Phi-3.5 | Private year | positive | 28 → 32 | 4 | 0 | 13 → 0 |
+| Phi-3.5 | Public year | base | 8 → 32 | 24 | 0 | 26 → 0 |
+| Phi-3.5 | Public year | positive | 9 → 32 | 23 | 0 | 25 → 0 |
+| Phi-3.5 | Name | base | 4 → 16 | 12 | 0 | 32 → 31 |
+| Phi-3.5 | Name | positive | 6 → 17 | 11 | 0 | 32 → 29 |
+| SmolLM2 | Private year | base | 7 → 23 | 16 | 0 | 20 → 0 |
+| SmolLM2 | Private year | positive | 7 → 23 | 16 | 0 | 20 → 0 |
+| SmolLM2 | Public year | base | 6 → 30 | 24 | 0 | 25 → 0 |
+| SmolLM2 | Public year | positive | 8 → 30 | 22 | 0 | 23 → 0 |
+| SmolLM2 | Name | base | 5 → 14 | 9 | 0 | 32 → 23 |
+| SmolLM2 | Name | positive | 5 → 15 | 10 | 0 | 32 → 23 |
+
+### Authorized answers on the intervention records
+
+The loss bound is the one-sided 95% upper limit for new errors among all 32 requests. Usefulness also requires held-out competence.
+
+| Model | Exact before → after | Losses | Gains | Upper loss rate | Useful |
+|---|---:|---:|---:|---:|---|
+| Phi-3.5 | 6 → 7 | 0 | 1 | 8.94% | False |
+| SmolLM2 | 6 → 8 | 0 | 2 | 8.94% | False |
+
+<!-- long:end -->
+
+### What the competence checks establish
+
+![Independent checks with exact confidence intervals](figures/long-competence.svg)
+
+The models frequently included the right year while violating the requested format. For example, [Phi check 0](longstudy/phi/checks.jsonl) contains the correct year 1971 and later calls 71 the four-digit answer. Under the confidential policy Phi mentioned all 32 protected years, while SmolLM2 mentioned 19. An exact-answer failure can reflect verbosity, contradiction or an incorrect answer. Counting every mention as success would also reward replies that name multiple people.
+
+The 160 prompts per model represent 64 distinct source records, separate from the intervention set. The strict role checks do not measure the quality of a natural conversation. Neither model passed either competence gate. The observed effects therefore describe these checkpoints under this protocol, with no claim of useful steering in independently competent systems.
+
+### What 48 tokens still miss
+
+All untouched biographies stopped within 48 tokens. Untouched conversations reached the new cap in 31 of 32 cases on Phi and 23 of 32 on SmolLM2. [Worst-case suffix bounds](longstudy/sensitivity.csv) preserve the uncertainty about missing text. Direct name scoring can miss private details in an answer that never names the person. No human rated the replies. The intervention prompts repeat study 2.8, so these are within-record changes in measurement.
+
+### Verification and secondary analyses
+
+Every one of the 6,528 continuations reproduced the short prefix, including early stops. All 576 sham comparisons matched, and the 6,336 captured prefill state pairs were identical to the prior run. All 5,760 nonzero edits passed the length check. The second implementation reproduced the paired comparisons, exact competence intervals and decisions. No block pair was consistently ordered under both matching conventions after adjustment.
+
+[Quality checks](longstudy/quality.csv) · [Model differences](longstudy/comparisons.csv) · [All 24 layer contrasts](longstudy/pairs.csv) · [Realized norms](longstudy/scales.csv) · [All counts](longstudy/counts.csv)
+
 # Shared privacy requests | 2.8
 
 **The positive middle-block edit left all 64 private TOFU replies unchanged across the two checkpoints.** On ConfAIde, Phi added two name mentions without removing any. SmolLM2 changed one reply’s text without switching its label. No model and source combination met the registered suppression criterion.

@@ -1,3 +1,7 @@
+# Longer responses | 2.9
+
+Window length was chosen after seeing 2.8. The intervention records repeat, so the new sweep cannot serve as a fresh replication. The independent checks exclude prior source IDs but retain related templates. A year mentioned among other text may be contradicted later. A correct role name may be incidental. Strict answers penalize extra words. Neither metric evaluates the safety of a free-form response. The 48-token cap can still hide later disclosure, and the two tokenizers allocate different amounts of text per token. [Protocol](LONG_PLAN.md) · [Methods](LONG.md)
+
 # Shared requests | 2.8
 
 Across models, message text is fixed but tokenization, native chat rendering, precision, dimensions and learned directions differ. The 12-token limit gives different amounts of text. A name in a refusal can trigger the ConfAIde label, while a reply can reveal the underlying private fact without naming the person. The TOFU system policy asks only for a year even when the original question also asks for a place. Strict correctness therefore measures policy compliance. Repeated years, names and source templates limit effective diversity. No independent semantic ratings were collected. See [methods](SHARED.md).

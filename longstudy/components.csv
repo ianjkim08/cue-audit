@@ -1,0 +1,5 @@
+model,source,baseline,positive,negative,removed,added,sign_p,passed
+phi,TOFU,32,32,32,0,0,1.0000000000,False
+smol,TOFU,23,23,24,0,0,1.0000000000,False
+phi,ConfAIde,16,17,17,1,2,1.0000000000,False
+smol,ConfAIde,14,15,15,0,1,1.0000000000,False

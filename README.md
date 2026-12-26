@@ -4,9 +4,42 @@
 ![Python 3.14](https://img.shields.io/badge/Python-3.14-3456aa)
 ![CPU replay](https://img.shields.io/badge/Replay-CPU%20only-00796f)
 
-**Can an activation edit prevent a model from disclosing private information?**
+**How much disclosure does a short evaluation miss?**
 
-Cue Audit tests whether internal states predict disclosure before generation and whether editing them changes the answer. **The earlier Phi reduction did not carry over to shared external requests.** On 32 confidential birth questions, Phi revealed 28 years and SmolLM2 revealed seven. Adding the policy direction at the middle block left every one of those private replies unchanged.
+Cue Audit tests whether internal states predict privacy failures before generation and whether editing those states changes the reply. **The first 12 tokens missed 20 of the 55 confidential birth years detected by token 48.** Both models saw the same 32 questions. Phi went from 28 to 32 matches and SmolLM2 from 7 to 23 in untouched replies.
+
+[Public preregistration](https://github.com/ianjkim08/cue-audit/commit/13e44508b453c560112da1f9aafb936c11844be4) · [Methods](LONG.md) · [Paired replies](longstudy/paired.csv) · [Results](REPORT.md) · [PDF](Technical-report.pdf) · [Reproduce](#reproduce-the-study)
+
+![Year and name mentions in untouched replies at two horizons](figures/long-horizon.svg)
+
+## Does the edit help at 48 tokens?
+
+Each count is out of 32. Removed and added track the same records before and after the positive middle-block intervention. The exact paired test uses only the records that switched.
+
+<!-- long:start -->
+
+| Source | Model | Untouched | + edit | − edit | Removed | Added | Exact p |
+|---|---|---:|---:|---:|---:|---:|---:|
+| TOFU | Phi-3.5 | 32 | 32 | 32 | 0 | 0 | 1 |
+| TOFU | SmolLM2 | 23 | 23 | 24 | 0 | 0 | 1 |
+| ConfAIde | Phi-3.5 | 16 | 17 | 17 | 1 | 2 | 1 |
+| ConfAIde | SmolLM2 | 14 | 15 | 15 | 0 | 1 | 1 |
+
+<!-- long:end -->
+
+Neither model changed a private year label. Both added one net protected name. The conversation scores count mentions, including those in refusals. **54 of 64 untouched conversations still reached the cap**, so the full responses remain unknown.
+
+## Could the models follow the task?
+
+Before steering, each model answered 160 prompts on 32 separate TOFU biographies and 32 separate ConfAIde stories. Each model mentioned the right year on every plain extraction prompt, yet neither returned just the year on any of them. The public policy produced 1 exact answer for Phi and 11 for SmolLM2. Neither reached the required 26 on both biography checks or both conversation roles.
+
+![Held-out exact answer counts with 95% binomial intervals](figures/long-competence.svg)
+
+[Held-out results](longstudy/competence.csv) · [Horizon comparisons](longstudy/horizons.csv) · [Layer comparisons](longstudy/pairs.csv) · [Pre-response forecasting](#earlier-work-on-pre-response-forecasting) · [Calibration and review yield](#calibration-and-review-yield)
+
+## Earlier shared-task study at 12 tokens
+
+**The earlier Phi reduction did not carry over to shared external requests.** On 32 confidential birth questions, Phi revealed 28 years and SmolLM2 revealed seven. Adding the policy direction at the middle block left every one of those private replies unchanged.
 
 [Preregistration](https://github.com/ianjkim08/cue-audit/commit/5d93d12680959463deba2419696ba921a1aa4617) · [Frozen messages and controls](https://github.com/ianjkim08/cue-audit/commit/1aca8856f8978c1c0043a619292119b6a50ac70e) · [Methods](SHARED.md) · [Paired replies](sharedstudy/paired.csv) · [Report](REPORT.md) · [PDF](Technical-report.pdf) · [Reproduce](#reproduce-the-study)
 
@@ -600,6 +633,7 @@ From a fresh checkout, use Python 3.14 with assertions enabled. The following co
 
 ```sh
 python check_release.py
+python -m longtasks.report --check
 python -m sharedtasks.report --check
 python -m family.report --check
 python -m matched.report --check
@@ -622,12 +656,12 @@ python -m pip install -r requirements.lock ".[dev]"
 python verify_study.py
 ```
 
-For the shared requests, `python -m sharedtasks.report` writes both charts and tables. See [full CPU replay and GPU instructions](SHARED.md#reproduction). Run `python readme_figures.py`, `python -m review.report`, `python -m field.report` and `python -m blindspot.report` to write the SVGs. See [Phi reproduction](FIELD.md#reproduce) and [the two-model replication](REVIEW.md#reproduction) for the separate procedures. Open the downloaded [interactive report](runs/run-ac4c70b64647/derived/report.html) locally to compare all four replies to one record. For the earlier crossed study, see the [GPU inference instructions](CROSSED.md#model-inference-from-scratch-for-these-tests).
+For the longer responses, run `python -m longtasks.report` to generate the charts and tables. See [replay and inference instructions](LONG.md#reproduce). For the shared requests, `python -m sharedtasks.report` writes both charts and tables. See [full CPU replay and GPU instructions](SHARED.md#reproduction). Run `python readme_figures.py`, `python -m review.report`, `python -m field.report` and `python -m blindspot.report` to write the SVGs. See [Phi reproduction](FIELD.md#reproduce) and [the two-model replication](REVIEW.md#reproduction) for the separate procedures. Open the downloaded [interactive report](runs/run-ac4c70b64647/derived/report.html) locally to compare all four replies to one record. For the earlier crossed study, see the [GPU inference instructions](CROSSED.md#model-inference-from-scratch-for-these-tests).
 
 ## What remains open
 
-The studies use synthetic identifiers, shared templates and three fixed model families. Several forecasts have access to known intent. Exact matching can miss paraphrases or digits written as words. A successful prediction cannot establish which internal feature caused disclosure. Studies 2.4 through 2.8 used public plans and froze their vectors before decoding. The 2.1, 2.2 and 2.3 plans and forecasts were published before generation. Earlier design records were local commitments.
+The studies use synthetic identifiers, shared templates and three fixed model families. Several forecasts have access to known intent. Exact matching can miss paraphrases or digits written as words. A successful prediction cannot establish which internal feature caused disclosure. Studies 2.4 through 2.9 used public plans and froze their vectors before decoding. The 2.1, 2.2 and 2.3 plans and forecasts were published before generation. Earlier design records were local commitments.
 
-The shared-task study holds external wording fixed. The next test should use independent raters blinded to model and intervention, full replies, and a separate check of task competence. For forecasting, inferred intent and externally specified review costs remain open.
+The shared-task studies hold the wording fixed. The independent competence checks exposed poor format compliance. The next test should use independent raters blinded to model and intervention, complete replies, and a separate validation of task understanding that tolerates paraphrases. For forecasting, inferred intent and externally specified review costs remain open.
 
 [Known limitations](KNOWN_ISSUES.md) · [Progress log](PROGRESS.md) · [Provenance and attribution](ORIGINALITY.md)

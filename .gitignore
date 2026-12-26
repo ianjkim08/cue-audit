@@ -33,3 +33,4 @@ calibration-report/
 /norm/*.npy
 /smolstudy/*.npy
 /sharedstudy/*/*.npy
+/longstudy/*/*.npy

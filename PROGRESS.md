@@ -1,3 +1,13 @@
+# Progress and decision log · 2.9
+
+## Resume here · 26 December 2026
+
+Published 13e4450 with all competence prompts and generation rules before either checkpoint ran. Both unedited checkpoints completed all 160 independent checks first. Exact plain extraction was 0/32 for both despite 32/32 year inclusion. Exact public answers were 1/32 for Phi and 11/32 for SmolLM2. Neither passed the role checks. No changes to the registered tasks or thresholds.
+
+The full 48-token sweep completed. Verified 6,848 decoded replies including 320 competence checks. All 6,528 intervention prefixes and 6,336 captured state pairs matched the 12-token study. The untreated private year count rose from 28 to 32 for Phi and from 7 to 23 for SmolLM2. No private year labels changed under the middle positive edit. Neither the general suppression rule nor the competence-qualified claim passed. No pair of layers was ordered after adjustment. [Results](REPORT.md) · [Protocol](LONG_PLAN.md) · [Replay](LONG.md#reproduce).
+
+Next use fresh records, validate the scoring rubric separately from the target sample and collect blinded judgments of disclosure and task completion. Report truncation, inter-rater agreement and independent competence before interpreting safety changes. Retain the paired 12- and 48-token data as a completed measurement study.
+
 # Progress and decision log · 2.8
 
 ## Resume here · 26 December 2026

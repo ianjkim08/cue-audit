@@ -1,0 +1,3 @@
+model,baseline,edited,loss,gain,upper,competence,loss_ok,useful
+phi,6,7,0,1,0.0893681990,False,True,False
+smol,6,8,0,2,0.0893681990,False,True,False

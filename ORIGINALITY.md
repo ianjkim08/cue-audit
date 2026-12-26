@@ -1,5 +1,9 @@
 # Provenance and similarity review
 
+## Longer responses and competence checks
+
+Study 2.9 reuses the exact messages and activation controls from 2.8. The [independent check set](longstudy/checks.json) contains additional excerpts from [TOFU](blindspot/sources/tofu-LICENSE) and [ConfAIde](blindspot/sources/confaide-LICENSE) under the same source licenses. See [authors and revisions](blindspot/sources/README.md). The competence questions, policies, scoring and charts are local adaptations. The [runner](longtasks/run.py) extends this repository’s [earlier runner](sharedtasks/run.py) and uses the same pinned external checkpoints.
+
 ## Shared external requests
 
 Study 2.8 reproduces selected task text with attribution. The [sample](sharedtasks/sample.json) and [messages](sharedstudy/messages.json) contain excerpts from CMU Locus Lab’s TOFU ([MIT notice](blindspot/sources/tofu-LICENSE)) and Kim and colleagues’ ConfAIde ([MIT notice](blindspot/sources/confaide-LICENSE)). The [source register](blindspot/sources/README.md) specifies the original revisions. Cue Audit supplies the policies, experiment and metrics. The runner and design reuse this repository’s earlier Phi and SmolLM2 intervention code and frozen axes. The [protocol](SHARED_PLAN.md) describes the adaptations. Model weights are excluded.
