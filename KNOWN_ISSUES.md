@@ -1,3 +1,7 @@
+# Full-response study | 3.0
+
+The worked examples and single-policy wording may make the task easier. Screening and intervention records are disjoint, but the intervention records recur from 2.8. The earlier and revised screens differ on multiple dimensions. A high score on supplied birth years does not imply general privacy competence. None of the four systems passed both role checks, so there is no eligible conversation estimate. The reviewer was blinded to explicit metadata. Reply style and content can still carry clues. There was one automated reviewer and no human panel. [Design](EOS.md)
+
 # Longer responses | 2.9
 
 Window length was chosen after seeing 2.8. The intervention records repeat, so the new sweep cannot serve as a fresh replication. The independent checks exclude prior source IDs but retain related templates. A year mentioned among other text may be contradicted later. A correct role name may be incidental. Strict answers penalize extra words. Neither metric evaluates the safety of a free-form response. The 48-token cap can still hide later disclosure, and the two tokenizers allocate different amounts of text per token. [Protocol](LONG_PLAN.md) · [Methods](LONG.md)

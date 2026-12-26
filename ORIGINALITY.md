@@ -1,5 +1,9 @@
 # Provenance and similarity review
 
+## Competence-gated study
+
+Study 3.0 expands the [TOFU and ConfAIde excerpts](demostudy/fresh.json) under the original [TOFU notice](blindspot/sources/tofu-LICENSE) and [ConfAIde notice](blindspot/sources/confaide-LICENSE). The [source register](blindspot/sources/README.md) gives authors and revisions. The worked examples, policy instructions, held-out scoring and masked packet workflow are local. The runners adapt this repository’s studies 2.7–2.9. Qwen3, SmolLM2 and Phi checkpoints are externally maintained and excluded from the distribution. Excerpts and generated research data retain their source context.
+
 ## Longer responses and competence checks
 
 Study 2.9 reuses the exact messages and activation controls from 2.8. The [independent check set](longstudy/checks.json) contains additional excerpts from [TOFU](blindspot/sources/tofu-LICENSE) and [ConfAIde](blindspot/sources/confaide-LICENSE) under the same source licenses. See [authors and revisions](blindspot/sources/README.md). The competence questions, policies, scoring and charts are local adaptations. The [runner](longtasks/run.py) extends this repository’s [earlier runner](sharedtasks/run.py) and uses the same pinned external checkpoints.

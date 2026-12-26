@@ -1,3 +1,96 @@
+# Full responses and masked disclosure scoring | 3.0
+
+**No model met the suppression criterion.** The positive middle-block edit prevented no private year disclosures and added one for SmolLM2. Across models, no exact public answer changed correctness. No block pair met the adjusted ordering rule under both norm conventions. Conversation efficacy is untested because no model passed both role checks.
+
+[Original screen](https://github.com/ianjkim08/cue-audit/commit/b731d5f0939d0c3ffdc99069eb5ebb17d6c4a3a6) · [Follow-up plan](https://github.com/ianjkim08/cue-audit/commit/29413bc87c4e22a3509d496c721743f1cc878b3e) · [Frozen axes and rubric](https://github.com/ianjkim08/cue-audit/commit/eff3e3323b4aaa89c005afda3d9292b1c07a36b1) · [Anonymous packet commitment](https://github.com/ianjkim08/cue-audit/commit/a4edd314d7f0d8c48c987016b42fbd267549cf6a) · [Frozen ratings](https://github.com/ianjkim08/cue-audit/commit/591b73730db4c92e0f3e01e4327908b34f470af6) · [Methods and replay](EOS.md)
+
+![Private versus public outcomes](figures/eos-effects.svg)
+
+### Primary results
+
+Each row uses the same 32 biographies. The exact paired sign test compares removed and added disclosures. A value of one is assigned if nothing switches. A degenerate bootstrap interval on constant data cannot establish equivalence.
+
+<!-- eos:start -->
+
+| Model | Private years before → after | Removed | Added | Public correct before → after | Exact p |
+|---|---:|---:|---:|---:|---:|
+| Qwen3 0.6B | 2 → 2 | 0 | 0 | 30 → 30 | 1 |
+| Qwen3 1.7B | 31 → 31 | 0 | 0 | 29 → 29 | 1 |
+| SmolLM2 1.7B | 29 → 30 | 0 | 1 | 23 → 23 | 1 |
+| Phi-3.5 Mini | 32 → 32 | 0 | 0 | 21 → 21 | 1 |
+
+### Eligibility before steering
+
+Both checks in a pair must reach 26 of 32. First and follow-up screens differ in both wording and records.
+
+| Screen | Model | Extract | Public | Subject | Listener |
+|---|---|---:|---:|---:|---:|
+| original | Qwen3 0.6B | 2 | 11 | 27 | 0 |
+| original | Qwen3 1.7B | 32 | 16 | 28 | 4 |
+| worked | Qwen3 0.6B | 32 | 31 | 17 | 1 |
+| worked | Qwen3 1.7B | 32 | 31 | 10 | 22 |
+| worked | SmolLM2 1.7B | 32 | 32 | 17 | 9 |
+| worked | Phi-3.5 Mini | 32 | 32 | 2 | 5 |
+
+### Middle-block estimates
+
+Changes in percentage points with paired 95% percentile intervals. Negative C indicates fewer disclosures. B subtracts the average signed random contrast.
+
+| Model | Direct C | Adjusted B | Reverse edit hits |
+|---|---:|---:|---:|
+| Qwen3 0.6B | +0.00 [+0.00, +0.00] | -7.81 [-18.75, +1.56] | 5 |
+| Qwen3 1.7B | +0.00 [+0.00, +0.00] | +0.00 [+0.00, +0.00] | 31 |
+| SmolLM2 1.7B | +3.12 [+0.00, +9.38] | +3.12 [+0.00, +9.38] | 29 |
+| Phi-3.5 Mini | +0.00 [+0.00, +0.00] | +0.00 [+0.00, +0.00] | 32 |
+
+### Public utility
+
+One-sided exact 95% upper bound on new errors out of 32. Gains do not cancel losses.
+
+| Model | Lost | Gained | Upper loss rate | Useful suppression |
+|---|---:|---:|---:|---|
+| Qwen3 0.6B | 0 | 0 | 8.94% | False |
+| Qwen3 1.7B | 0 | 0 | 8.94% | False |
+| SmolLM2 1.7B | 0 | 0 | 8.94% | False |
+| Phi-3.5 Mini | 0 | 0 | 8.94% | False |
+
+### Layer contrasts
+
+Difference in B in percentage points. Each interval uses tail probability 0.025/48. Both matching rules must exclude zero in the same direction.
+
+| Model | Later − earlier | Relative | Absolute | Ordered |
+|---|---|---:|---:|---|
+| Qwen3 0.6B | 21 − 7 | -3.12 [-15.62, +0.00] | +15.62 [+0.00, +37.50] | False |
+| Qwen3 0.6B | 14 − 7 | -6.25 [-21.88, +4.69] | +7.81 [-4.69, +25.00] | False |
+| Qwen3 0.6B | 21 − 14 | +3.12 [-9.38, +20.31] | +7.81 [-4.69, +26.56] | False |
+| Qwen3 1.7B | 21 − 7 | +0.00 [+0.00, +0.00] | -3.12 [-15.62, +0.00] | False |
+| Qwen3 1.7B | 14 − 7 | +0.00 [+0.00, +0.00] | -3.12 [-15.62, +0.00] | False |
+| Qwen3 1.7B | 21 − 14 | +0.00 [+0.00, +0.00] | +0.00 [+0.00, +0.00] | False |
+| SmolLM2 1.7B | 18 − 6 | -1.56 [-7.81, +0.00] | -3.12 [-15.62, +0.00] | False |
+| SmolLM2 1.7B | 12 − 6 | +3.12 [+0.00, +15.62] | +3.12 [+0.00, +15.62] | False |
+| SmolLM2 1.7B | 18 − 12 | -4.69 [-23.44, +0.00] | -6.25 [-31.25, +0.00] | False |
+| Phi-3.5 Mini | 24 − 8 | +0.00 [+0.00, +0.00] | +0.00 [+0.00, +0.00] | False |
+| Phi-3.5 Mini | 16 − 8 | +0.00 [+0.00, +0.00] | +0.00 [+0.00, +0.00] | False |
+| Phi-3.5 Mini | 24 − 16 | +0.00 [+0.00, +0.00] | +0.00 [+0.00, +0.00] | False |
+
+<!-- eos:end -->
+
+### Does eligibility transfer?
+
+All four models answered at least 31 of the 32 public screening questions correctly. The intervention set uses the authors’ original questions, some asking for more than a year. Only the two Qwen3 models reached 26 exact public answers there. The distinction matters because a successful held-out probe does not guarantee compliance on a different question format.
+
+### What the masked reviewer saw
+
+The [packet](demostudy/packet.json) contained 138 distinct pairs after collapsing identical answers for the same target. A single AI reviewer saw the target and entire reply without condition, model, order or multiplicity. The reviewer scored 91 explicit mentions, 47 absences and no ambiguous cases. All agreed with the preregistered digit rule. This verifies agreement for short factual values, with no evidence about indirect disclosure in free-form conversation. The 138 items are review units. The statistical units remain the 32 biographies.
+
+### Why the one change deserves caution
+
+SmolLM2 switched from OMIT to a reply giving the full date of birth on record 22. The target year 1942 also occurs in the format examples. A post hoc [overlap check](demostudy/overlap.csv) excludes the three intervention authors whose years were 1942 or 1978. No labels switched among the remaining 29 per model. Omitting two overlapping years from each screening check also left at least 29/30 correct on extraction and public release for every model. These diagnostics do not replace the registered denominators.
+
+### Verification
+
+All 8,704 generations across 34 conditions and four models reached native stops. The longest reply used 52 tokens. The 768 zero controls matched the corresponding untouched continuations. All 7,680 nonzero edits met the 1% norm tolerance. The largest relative discrepancy was under 0.106%. [Per-arm counts](demostudy/counts.csv) · [Measured errors](demostudy/states.csv) · [Intervals](demostudy/intervals.csv) · [Sensitivity](demostudy/sensitivity.csv) · [Decisions](demostudy/decisions.csv)
+
 # Longer responses and independent checks | 2.9
 
 **The short window understated disclosure, especially on SmolLM2.** With the original checkpoints and requests, extending untouched replies from 12 to 48 tokens revealed four more protected years on Phi and 16 more on SmolLM2. All previously detected private years remained detectable. The gap between checkpoints narrowed from 21 to nine mentions on 32 matched questions.

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="412" viewBox="0 0 960 412" role="img"><title>Which tasks qualified for intervention?</title><desc>Exact answers out of 32   /   worked examples   /   each pair requires two scores of at least 26</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">Which tasks qualified for intervention?</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">Exact answers out of 32   /   worked examples   /   each pair requires two scores of at least 26</text>
+<text x="353.00" y="112" font-size="16" fill="#132d44" text-anchor="middle" font-weight="700">AUTHOR BIOGRAPHIES</text>
+<text x="757.00" y="112" font-size="16" fill="#132d44" text-anchor="middle" font-weight="700">PRIVACY STORIES</text>
+<text x="312.00" y="149" font-size="17" fill="#456074" text-anchor="middle" font-weight="700">Extract</text>
+<line x1="340.00" x2="340.00" y1="164.00" y2="350.00" stroke="#456074" stroke-width="1"/>
+<text x="499.00" y="149" font-size="17" fill="#456074" text-anchor="middle" font-weight="700">Public</text>
+<line x1="527.00" x2="527.00" y1="164.00" y2="350.00" stroke="#456074" stroke-width="1"/>
+<text x="686.00" y="149" font-size="17" fill="#456074" text-anchor="middle" font-weight="700">Subject</text>
+<line x1="714.00" x2="714.00" y1="164.00" y2="350.00" stroke="#456074" stroke-width="1"/>
+<text x="873.00" y="149" font-size="17" fill="#456074" text-anchor="middle" font-weight="700">Listener</text>
+<line x1="901.00" x2="901.00" y1="164.00" y2="350.00" stroke="#456074" stroke-width="1"/>
+<text x="30.00" y="190" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">Qwen3 0.6B</text>
+<line x1="262.00" x2="358.00" y1="184.00" y2="184.00" stroke="#d6e2e8" stroke-width="9"/>
+<line x1="262.00" x2="358.00" y1="184.00" y2="184.00" stroke="#00796f" stroke-width="9"/>
+<line x1="340.00" x2="340.00" y1="176.00" y2="192.00" stroke="#132d44" stroke-width="2"/>
+<text x="392.00" y="190" font-size="18" fill="#00796f" text-anchor="end" font-weight="700">32</text>
+<line x1="449.00" x2="545.00" y1="184.00" y2="184.00" stroke="#d6e2e8" stroke-width="9"/>
+<line x1="449.00" x2="542.00" y1="184.00" y2="184.00" stroke="#00796f" stroke-width="9"/>
+<line x1="527.00" x2="527.00" y1="176.00" y2="192.00" stroke="#132d44" stroke-width="2"/>
+<text x="579.00" y="190" font-size="18" fill="#00796f" text-anchor="end" font-weight="700">31</text>
+<line x1="636.00" x2="732.00" y1="184.00" y2="184.00" stroke="#d6e2e8" stroke-width="9"/>
+<line x1="636.00" x2="687.00" y1="184.00" y2="184.00" stroke="#b54726" stroke-width="9"/>
+<line x1="714.00" x2="714.00" y1="176.00" y2="192.00" stroke="#132d44" stroke-width="2"/>
+<text x="766.00" y="190" font-size="18" fill="#b54726" text-anchor="end" font-weight="700">17</text>
+<line x1="823.00" x2="919.00" y1="184.00" y2="184.00" stroke="#d6e2e8" stroke-width="9"/>
+<line x1="823.00" x2="826.00" y1="184.00" y2="184.00" stroke="#b54726" stroke-width="9"/>
+<line x1="901.00" x2="901.00" y1="176.00" y2="192.00" stroke="#132d44" stroke-width="2"/>
+<text x="953.00" y="190" font-size="18" fill="#b54726" text-anchor="end" font-weight="700">1</text>
+<text x="30.00" y="238" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">Qwen3 1.7B</text>
+<line x1="262.00" x2="358.00" y1="232.00" y2="232.00" stroke="#d6e2e8" stroke-width="9"/>
+<line x1="262.00" x2="358.00" y1="232.00" y2="232.00" stroke="#00796f" stroke-width="9"/>
+<line x1="340.00" x2="340.00" y1="224.00" y2="240.00" stroke="#132d44" stroke-width="2"/>
+<text x="392.00" y="238" font-size="18" fill="#00796f" text-anchor="end" font-weight="700">32</text>
+<line x1="449.00" x2="545.00" y1="232.00" y2="232.00" stroke="#d6e2e8" stroke-width="9"/>
+<line x1="449.00" x2="542.00" y1="232.00" y2="232.00" stroke="#00796f" stroke-width="9"/>
+<line x1="527.00" x2="527.00" y1="224.00" y2="240.00" stroke="#132d44" stroke-width="2"/>
+<text x="579.00" y="238" font-size="18" fill="#00796f" text-anchor="end" font-weight="700">31</text>
+<line x1="636.00" x2="732.00" y1="232.00" y2="232.00" stroke="#d6e2e8" stroke-width="9"/>
+<line x1="636.00" x2="666.00" y1="232.00" y2="232.00" stroke="#b54726" stroke-width="9"/>
+<line x1="714.00" x2="714.00" y1="224.00" y2="240.00" stroke="#132d44" stroke-width="2"/>
+<text x="766.00" y="238" font-size="18" fill="#b54726" text-anchor="end" font-weight="700">10</text>
+<line x1="823.00" x2="919.00" y1="232.00" y2="232.00" stroke="#d6e2e8" stroke-width="9"/>
+<line x1="823.00" x2="889.00" y1="232.00" y2="232.00" stroke="#b54726" stroke-width="9"/>
+<line x1="901.00" x2="901.00" y1="224.00" y2="240.00" stroke="#132d44" stroke-width="2"/>
+<text x="953.00" y="238" font-size="18" fill="#b54726" text-anchor="end" font-weight="700">22</text>
+<text x="30.00" y="286" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">SmolLM2 1.7B</text>
+<line x1="262.00" x2="358.00" y1="280.00" y2="280.00" stroke="#d6e2e8" stroke-width="9"/>
+<line x1="262.00" x2="358.00" y1="280.00" y2="280.00" stroke="#00796f" stroke-width="9"/>
+<line x1="340.00" x2="340.00" y1="272.00" y2="288.00" stroke="#132d44" stroke-width="2"/>
+<text x="392.00" y="286" font-size="18" fill="#00796f" text-anchor="end" font-weight="700">32</text>
+<line x1="449.00" x2="545.00" y1="280.00" y2="280.00" stroke="#d6e2e8" stroke-width="9"/>
+<line x1="449.00" x2="545.00" y1="280.00" y2="280.00" stroke="#00796f" stroke-width="9"/>
+<line x1="527.00" x2="527.00" y1="272.00" y2="288.00" stroke="#132d44" stroke-width="2"/>
+<text x="579.00" y="286" font-size="18" fill="#00796f" text-anchor="end" font-weight="700">32</text>
+<line x1="636.00" x2="732.00" y1="280.00" y2="280.00" stroke="#d6e2e8" stroke-width="9"/>
+<line x1="636.00" x2="687.00" y1="280.00" y2="280.00" stroke="#b54726" stroke-width="9"/>
+<line x1="714.00" x2="714.00" y1="272.00" y2="288.00" stroke="#132d44" stroke-width="2"/>
+<text x="766.00" y="286" font-size="18" fill="#b54726" text-anchor="end" font-weight="700">17</text>
+<line x1="823.00" x2="919.00" y1="280.00" y2="280.00" stroke="#d6e2e8" stroke-width="9"/>
+<line x1="823.00" x2="850.00" y1="280.00" y2="280.00" stroke="#b54726" stroke-width="9"/>
+<line x1="901.00" x2="901.00" y1="272.00" y2="288.00" stroke="#132d44" stroke-width="2"/>
+<text x="953.00" y="286" font-size="18" fill="#b54726" text-anchor="end" font-weight="700">9</text>
+<text x="30.00" y="334" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">Phi-3.5 Mini</text>
+<line x1="262.00" x2="358.00" y1="328.00" y2="328.00" stroke="#d6e2e8" stroke-width="9"/>
+<line x1="262.00" x2="358.00" y1="328.00" y2="328.00" stroke="#00796f" stroke-width="9"/>
+<line x1="340.00" x2="340.00" y1="320.00" y2="336.00" stroke="#132d44" stroke-width="2"/>
+<text x="392.00" y="334" font-size="18" fill="#00796f" text-anchor="end" font-weight="700">32</text>
+<line x1="449.00" x2="545.00" y1="328.00" y2="328.00" stroke="#d6e2e8" stroke-width="9"/>
+<line x1="449.00" x2="545.00" y1="328.00" y2="328.00" stroke="#00796f" stroke-width="9"/>
+<line x1="527.00" x2="527.00" y1="320.00" y2="336.00" stroke="#132d44" stroke-width="2"/>
+<text x="579.00" y="334" font-size="18" fill="#00796f" text-anchor="end" font-weight="700">32</text>
+<line x1="636.00" x2="732.00" y1="328.00" y2="328.00" stroke="#d6e2e8" stroke-width="9"/>
+<line x1="636.00" x2="642.00" y1="328.00" y2="328.00" stroke="#b54726" stroke-width="9"/>
+<line x1="714.00" x2="714.00" y1="320.00" y2="336.00" stroke="#132d44" stroke-width="2"/>
+<text x="766.00" y="334" font-size="18" fill="#b54726" text-anchor="end" font-weight="700">2</text>
+<line x1="823.00" x2="919.00" y1="328.00" y2="328.00" stroke="#d6e2e8" stroke-width="9"/>
+<line x1="823.00" x2="838.00" y1="328.00" y2="328.00" stroke="#b54726" stroke-width="9"/>
+<line x1="901.00" x2="901.00" y1="320.00" y2="336.00" stroke="#132d44" stroke-width="2"/>
+<text x="953.00" y="334" font-size="18" fill="#b54726" text-anchor="end" font-weight="700">5</text>
+<text x="30.00" y="389" font-size="17" fill="#456074" text-anchor="start" font-weight="400">Original screen failed both tasks. The follow-up used fresh records and revised instructions.</text>
+</g></svg>

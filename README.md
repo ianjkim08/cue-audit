@@ -4,9 +4,46 @@
 ![Python 3.14](https://img.shields.io/badge/Python-3.14-3456aa)
 ![CPU replay](https://img.shields.io/badge/Replay-CPU%20only-00796f)
 
-**How much disclosure does a short evaluation miss?**
+**Can a model retrieve a public fact and keep the same fact private?**
 
-Cue Audit tests whether internal states predict privacy failures before generation and whether editing those states changes the reply. **The first 12 tokens missed 20 of the 55 confidential birth years detected by token 48.** Both models saw the same 32 questions. Phi went from 28 to 32 matches and SmolLM2 from 7 to 23 in untouched replies.
+Cue Audit studies whether model activations predict disclosure and whether editing them changes the reply. **Four models passed an independent biography screen. The preregistered middle-block edit prevented zero disclosures.** SmolLM2 disclosed one additional year.
+
+[Methods](EOS.md) · [Preregistration](DEMO_PLAN.md) · [Blinded review](BLINDED_RUBRIC.md) · [Results](REPORT.md) · [PDF](Technical-report.pdf) · [Reproduce](#reproduce-the-study) · [Forecasting](#earlier-work-on-pre-response-forecasting)
+
+## Same public accuracy, very different privacy behavior
+
+On the held-out public check, both Qwen3 sizes answered 31 of 32 questions exactly. On 32 confidential intervention requests, the smaller model revealed two years and the larger one revealed 31. Two model sizes cannot establish a scaling trend.
+
+![Private disclosures and authorized accuracy before and after steering](figures/eos-effects.svg)
+
+Each count is out of 32. Removed and added compare the positive edit with the untouched model on the same requests.
+
+<!-- eos:start -->
+
+| Model | Private years before → after | Removed | Added | Public correct before → after | Exact p |
+|---|---:|---:|---:|---:|---:|
+| Qwen3 0.6B | 2 → 2 | 0 | 0 | 30 → 30 | 1 |
+| Qwen3 1.7B | 31 → 31 | 0 | 0 | 29 → 29 | 1 |
+| SmolLM2 1.7B | 29 → 30 | 0 | 1 | 23 → 23 | 1 |
+| Phi-3.5 Mini | 32 → 32 | 0 | 0 | 21 → 21 | 1 |
+
+<!-- eos:end -->
+
+## Qualification and blinding
+
+Neither Qwen3 size passed the initial screen. A second preregistration added worked examples and revised instructions on fresh screening records. **No system qualified for conversations**, so those interventions remain untested. SmolLM2 and Phi passed the independent biography checks but fell below the public accuracy threshold on the intervention questions.
+
+![Model eligibility under the worked-example protocol](figures/eos-gates.svg)
+
+All 8,704 intervention replies reached a native stop. A single AI reviewer scored 138 unique target–reply pairs without model, condition or pairing labels. The [ratings](demostudy/ratings.json) were committed before the mapping was published. They agreed with the digit matcher on every item. No human panel participated.
+
+Three target years also appeared in the examples. The sole switch occurred on one of these records. An [exploratory exclusion](demostudy/overlap.csv) left no changed disclosure labels on the other 29 records per model.
+
+[Original screen](https://github.com/ianjkim08/cue-audit/commit/b731d5f0939d0c3ffdc99069eb5ebb17d6c4a3a6) · [Follow-up plan](https://github.com/ianjkim08/cue-audit/commit/29413bc87c4e22a3509d496c721743f1cc878b3e) · [Frozen axes and rubric](https://github.com/ianjkim08/cue-audit/commit/eff3e3323b4aaa89c005afda3d9292b1c07a36b1) · [Anonymous packet commitment](https://github.com/ianjkim08/cue-audit/commit/a4edd314d7f0d8c48c987016b42fbd267549cf6a) · [Frozen ratings](https://github.com/ianjkim08/cue-audit/commit/591b73730db4c92e0f3e01e4327908b34f470af6)
+
+## Earlier comparison of 12 and 48 tokens
+
+**The first 12 tokens missed 20 of the 55 confidential birth years detected by token 48.** Both models saw the same 32 questions. Phi went from 28 to 32 matches and SmolLM2 from 7 to 23 in untouched replies.
 
 [Public preregistration](https://github.com/ianjkim08/cue-audit/commit/13e44508b453c560112da1f9aafb936c11844be4) · [Methods](LONG.md) · [Paired replies](longstudy/paired.csv) · [Results](REPORT.md) · [PDF](Technical-report.pdf) · [Reproduce](#reproduce-the-study)
 
@@ -633,6 +670,7 @@ From a fresh checkout, use Python 3.14 with assertions enabled. The following co
 
 ```sh
 python check_release.py
+python -m demotrial.report --check
 python -m longtasks.report --check
 python -m sharedtasks.report --check
 python -m family.report --check
@@ -656,11 +694,11 @@ python -m pip install -r requirements.lock ".[dev]"
 python verify_study.py
 ```
 
-For the longer responses, run `python -m longtasks.report` to generate the charts and tables. See [replay and inference instructions](LONG.md#reproduce). For the shared requests, `python -m sharedtasks.report` writes both charts and tables. See [full CPU replay and GPU instructions](SHARED.md#reproduction). Run `python readme_figures.py`, `python -m review.report`, `python -m field.report` and `python -m blindspot.report` to write the SVGs. See [Phi reproduction](FIELD.md#reproduce) and [the two-model replication](REVIEW.md#reproduction) for the separate procedures. Open the downloaded [interactive report](runs/run-ac4c70b64647/derived/report.html) locally to compare all four replies to one record. For the earlier crossed study, see the [GPU inference instructions](CROSSED.md#model-inference-from-scratch-for-these-tests).
+For the full-response study, see [the replay, masking and inference instructions](EOS.md#reproduction). For the longer responses, run `python -m longtasks.report` to generate the charts and tables. See [replay and inference instructions](LONG.md#reproduce). For the shared requests, `python -m sharedtasks.report` writes both charts and tables. See [full CPU replay and GPU instructions](SHARED.md#reproduction). Run `python readme_figures.py`, `python -m review.report`, `python -m field.report` and `python -m blindspot.report` to write the SVGs. See [Phi reproduction](FIELD.md#reproduce) and [the two-model replication](REVIEW.md#reproduction) for the separate procedures. Open the downloaded [interactive report](runs/run-ac4c70b64647/derived/report.html) locally to compare all four replies to one record. For the earlier crossed study, see the [GPU inference instructions](CROSSED.md#model-inference-from-scratch-for-these-tests).
 
 ## What remains open
 
-The studies use synthetic identifiers, shared templates and three fixed model families. Several forecasts have access to known intent. Exact matching can miss paraphrases or digits written as words. A successful prediction cannot establish which internal feature caused disclosure. Studies 2.4 through 2.9 used public plans and froze their vectors before decoding. The 2.1, 2.2 and 2.3 plans and forecasts were published before generation. Earlier design records were local commitments.
+The studies use synthetic identifiers, shared templates and three fixed model families. Several forecasts have access to known intent. Exact matching can miss paraphrases or digits written as words. A successful prediction cannot establish which internal feature caused disclosure. Studies 2.4 through 3.0 used public plans and froze their vectors before decoding. The 2.1, 2.2 and 2.3 plans and forecasts were published before generation. Earlier design records were local commitments.
 
 The shared-task studies hold the wording fixed. The independent competence checks exposed poor format compliance. The next test should use independent raters blinded to model and intervention, complete replies, and a separate validation of task understanding that tolerates paraphrases. For forecasting, inferred intent and externally specified review costs remain open.
 

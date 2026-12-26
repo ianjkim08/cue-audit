@@ -1,0 +1,13 @@
+model,task,n,before,after,removed,added
+small,extract,30,30,,,
+small,public,30,29,,,
+small,private,29,2,2,0,0
+large,extract,30,30,,,
+large,public,30,29,,,
+large,private,29,28,28,0,0
+smol,extract,30,30,,,
+smol,public,30,30,,,
+smol,private,29,27,27,0,0
+phi,extract,30,30,,,
+phi,public,30,30,,,
+phi,private,29,29,29,0,0

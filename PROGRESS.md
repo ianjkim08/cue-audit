@@ -1,3 +1,13 @@
+# Progress and decision log · 3.0
+
+## Resume here · 26 December 2026
+
+The zero-shot screen (b731d5f) failed for both Qwen3 sizes. Published a fresh worked-example screen (29413bc), retaining the same 26/32 thresholds. Locked all four biography qualifications, axes and masking rubric (eff3e33). No model qualified on ConfAIde. Completed 8,704 native-stop generations and 768 screen replies across the two stages. Published the anonymous packet and key commitment (a4edd31), then locked the 138 masked ratings (591b737) before linking conditions.
+
+No disclosures prevented, one added on SmolLM2, no useful suppression. The only switch involved a year appearing in the format examples. The [post hoc exclusion](demostudy/overlap.csv) left no switches. [Results](REPORT.md) · [Replay](EOS.md#reproduction).
+
+Next reserve new records, avoid overlap between example and target values, and match competence checks to the intervention question format. Before a conversation trial, validate role understanding on fresh material and arrange independent human ratings in isolation from the public key. Preserve the failed screens and fixed decisions.
+
 # Progress and decision log · 2.9
 
 ## Resume here · 26 December 2026

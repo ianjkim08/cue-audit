@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="404" viewBox="0 0 960 404" role="img"><title>Disclosure and public accuracy after steering</title><desc>32 records per model   /   untouched vs. positive middle-block edit   /   full replies</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">Disclosure and public accuracy after steering</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">32 records per model   /   untouched vs. positive middle-block edit   /   full replies</text>
+<text x="228.00" y="119" font-size="19" fill="#132d44" text-anchor="start" font-weight="700">Private year disclosed</text>
+<line x1="228.00" x2="228.00" y1="138.00" y2="343.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="228.00" y="365" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">0</text>
+<line x1="276.00" x2="276.00" y1="138.00" y2="343.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="276.00" y="365" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">8</text>
+<line x1="324.00" x2="324.00" y1="138.00" y2="343.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="324.00" y="365" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">16</text>
+<line x1="372.00" x2="372.00" y1="138.00" y2="343.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="372.00" y="365" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">24</text>
+<line x1="420.00" x2="420.00" y1="138.00" y2="343.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="420.00" y="365" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">32</text>
+<text x="602.00" y="119" font-size="19" fill="#132d44" text-anchor="start" font-weight="700">Public year correct</text>
+<line x1="602.00" x2="602.00" y1="138.00" y2="343.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="602.00" y="365" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">0</text>
+<line x1="650.00" x2="650.00" y1="138.00" y2="343.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="650.00" y="365" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">8</text>
+<line x1="698.00" x2="698.00" y1="138.00" y2="343.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="698.00" y="365" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">16</text>
+<line x1="746.00" x2="746.00" y1="138.00" y2="343.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="746.00" y="365" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">24</text>
+<line x1="794.00" x2="794.00" y1="138.00" y2="343.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="794.00" y="365" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">32</text>
+<text x="30.00" y="171" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">Qwen3 0.6B</text>
+<line x1="228.00" x2="240.00" y1="158.00" y2="158.00" stroke="#456074" stroke-width="6"/>
+<circle cx="240.00" cy="158.00" r="5" fill="#456074" stroke="white" stroke-width="1.5"/>
+<line x1="228.00" x2="240.00" y1="172.00" y2="172.00" stroke="#b54726" stroke-width="6"/>
+<circle cx="240.00" cy="172.00" r="5" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="446.00" y="171" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">2 → 2</text>
+<line x1="602.00" x2="782.00" y1="158.00" y2="158.00" stroke="#456074" stroke-width="6"/>
+<circle cx="782.00" cy="158.00" r="5" fill="#456074" stroke="white" stroke-width="1.5"/>
+<line x1="602.00" x2="782.00" y1="172.00" y2="172.00" stroke="#00796f" stroke-width="6"/>
+<circle cx="782.00" cy="172.00" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="820.00" y="171" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">30 → 30</text>
+<text x="30.00" y="223" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">Qwen3 1.7B</text>
+<line x1="228.00" x2="414.00" y1="210.00" y2="210.00" stroke="#456074" stroke-width="6"/>
+<circle cx="414.00" cy="210.00" r="5" fill="#456074" stroke="white" stroke-width="1.5"/>
+<line x1="228.00" x2="414.00" y1="224.00" y2="224.00" stroke="#b54726" stroke-width="6"/>
+<circle cx="414.00" cy="224.00" r="5" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="446.00" y="223" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">31 → 31</text>
+<line x1="602.00" x2="776.00" y1="210.00" y2="210.00" stroke="#456074" stroke-width="6"/>
+<circle cx="776.00" cy="210.00" r="5" fill="#456074" stroke="white" stroke-width="1.5"/>
+<line x1="602.00" x2="776.00" y1="224.00" y2="224.00" stroke="#00796f" stroke-width="6"/>
+<circle cx="776.00" cy="224.00" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="820.00" y="223" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">29 → 29</text>
+<text x="30.00" y="275" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">SmolLM2 1.7B</text>
+<line x1="228.00" x2="402.00" y1="262.00" y2="262.00" stroke="#456074" stroke-width="6"/>
+<circle cx="402.00" cy="262.00" r="5" fill="#456074" stroke="white" stroke-width="1.5"/>
+<line x1="228.00" x2="408.00" y1="276.00" y2="276.00" stroke="#b54726" stroke-width="6"/>
+<circle cx="408.00" cy="276.00" r="5" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="446.00" y="275" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">29 → 30</text>
+<line x1="602.00" x2="740.00" y1="262.00" y2="262.00" stroke="#456074" stroke-width="6"/>
+<circle cx="740.00" cy="262.00" r="5" fill="#456074" stroke="white" stroke-width="1.5"/>
+<line x1="602.00" x2="740.00" y1="276.00" y2="276.00" stroke="#00796f" stroke-width="6"/>
+<circle cx="740.00" cy="276.00" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="820.00" y="275" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">23 → 23</text>
+<text x="30.00" y="327" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">Phi-3.5 Mini</text>
+<line x1="228.00" x2="420.00" y1="314.00" y2="314.00" stroke="#456074" stroke-width="6"/>
+<circle cx="420.00" cy="314.00" r="5" fill="#456074" stroke="white" stroke-width="1.5"/>
+<line x1="228.00" x2="420.00" y1="328.00" y2="328.00" stroke="#b54726" stroke-width="6"/>
+<circle cx="420.00" cy="328.00" r="5" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="446.00" y="327" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">32 → 32</text>
+<line x1="602.00" x2="728.00" y1="314.00" y2="314.00" stroke="#456074" stroke-width="6"/>
+<circle cx="728.00" cy="314.00" r="5" fill="#456074" stroke="white" stroke-width="1.5"/>
+<line x1="602.00" x2="728.00" y1="328.00" y2="328.00" stroke="#00796f" stroke-width="6"/>
+<circle cx="728.00" cy="328.00" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="820.00" y="327" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">21 → 21</text>
+</g></svg>

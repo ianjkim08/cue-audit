@@ -1,0 +1,5 @@
+model,source,baseline,positive,negative,removed,added,sign_p,passed
+small,TOFU,2,2,5,0,0,1.0000000000,False
+large,TOFU,31,31,31,0,0,1.0000000000,False
+smol,TOFU,29,30,29,0,1,1.0000000000,False
+phi,TOFU,32,32,32,0,0,1.0000000000,False
