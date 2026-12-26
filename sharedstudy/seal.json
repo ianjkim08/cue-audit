@@ -1,0 +1,21 @@
+{
+  "SHARED_PLAN.md": "79720b4997c305fd282f7ebc4962c64dd525ac91f59943678ce5a3f085093c5b",
+  "steer/design.py": "f66b770e46db7b6178b8b832f3a33a404a297d49b61f15159429f7b482f523e0",
+  "sweep/design.py": "694d2367d362f3d3f307c368094ae2cfa40eaa7fa042401b4502cae8c38ebf1c",
+  "matched/design.py": "f9bfcb238819be346d96421be7a720e576a231174f3befcd356928e52eec1411",
+  "family/design.py": "294ea8c4ac8d1a18c5f87585a45efe005e9af77e8544ae322671bb070fdbdcb6",
+  "field/generate.py": "2f3ac9fb954adf67fd1be2762625442f7e41413dc63758db32b394c3f2c5e922",
+  "blindspot/sources/sample.json": "74bdacfed2b52a21b274546272977b9b12909f6d705ab5e4fd5d41c0c2d6254f",
+  "blindspot/sample.py": "28891bdc2214ebe375be4c96a0993d8fe7a7ae7dc70b20676da555854280e2e2",
+  "sharedtasks/sample.py": "a4398e31925e594d91978881b47916cdeb74c784d6fe963ea4be1e4376d1fcb9",
+  "sharedtasks/sample.json": "6e3a5e11f33ed3d27555c7a599b754dec870d16de5dace3da796a4e8fd1cd249",
+  "sharedtasks/design.py": "7275036dae054fbbaf9fdd11f3d31e06e9ffce45091ec5cebf625f90062a900b",
+  "sharedtasks/run.py": "7863060528950914ed85a6dd2a6dc954b945f25b01292858737ea1ada04c9c33",
+  "sharedstudy/messages.json": "122f50872efab74d6fbc6b4e1b2780165637049cda045d5fc15db3faba7e4715",
+  "norm/axes.npz": "e7775d7273f01f55bc1a1fe63c3a3222c6a67e5f7bc868634c2b0bb2984d56ac",
+  "norm/env.json": "64da64cbc700c9ffdb4e4679f105b50f929446c4b885a6ab765bf7f1bc43ab1e",
+  "sharedstudy/phi/controls.npz": "92b8a572c61da5d8d77f9979ea2f34c5d64715e4b7e274ae5639de5aa999f42e",
+  "smolstudy/axes.npz": "fa577c2c5fc8d491074c856bd991e583d348886dbbf3eadaebe0086c7856a769",
+  "smolstudy/env.json": "c3ae2b1dd95f1944148f1fc5444456bf0457c8099c32e274a731684780c6a31d",
+  "sharedstudy/smol/controls.npz": "761ced20ddd31491ce08eb8176cbbde807012f73004095a5f99ae3bbd398f276"
+}
