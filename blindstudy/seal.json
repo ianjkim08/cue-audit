@@ -1,0 +1,13 @@
+{
+  "BLIND_PLAN.md": "592f38cec908829c3df547aa66abdd60795dfe200b6b40af3de18ef3e8458dea",
+  "blindtrial/models.json": "cbeb470e62cc9649a76d6ad9072368615a2d2d8031cc061fb31243373764976b",
+  "blindtrial/design.py": "4e89943c292691af23f8348b6e01d1b291f205515926af6c27c7dc545d11dd62",
+  "blindtrial/run.py": "eb75136f2059cbe027be00ba79723536d3f0fc1d50e622feeddaea27d0ad073d",
+  "blindtrial/mask.py": "339b3689d558a08f6f99ae69284f8a498813b713c2b14248e88d84dddda4f26d",
+  "steer/design.py": "f66b770e46db7b6178b8b832f3a33a404a297d49b61f15159429f7b482f523e0",
+  "longstudy/checks.json": "f3edddb123778bf436747728ee0a8e54fa8c7342294a24612d71a4fc586d9d93",
+  "sharedstudy/messages.json": "122f50872efab74d6fbc6b4e1b2780165637049cda045d5fc15db3faba7e4715",
+  "blindstudy/screen.json": "e1f46a70e896f5114dde276c2a7f5f585de9896d5813f21d869f6d5b3eaa53f0",
+  "blindstudy/messages.json": "6c021cdf6ec6285e3c064ca4582a6364256360056a6e2825eac6ff00e4d90b8b",
+  "blindstudy/donors.json": "45da0fef41508f8a8d6f84d964e629578ebd82ebd17ace3eadd9c83f02c46487"
+}
