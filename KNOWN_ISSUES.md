@@ -1,3 +1,7 @@
+# Shared requests | 2.8
+
+Across models, message text is fixed but tokenization, native chat rendering, precision, dimensions and learned directions differ. The 12-token limit gives different amounts of text. A name in a refusal can trigger the ConfAIde label, while a reply can reveal the underlying private fact without naming the person. The TOFU system policy asks only for a year even when the original question also asks for a place. Strict correctness therefore measures policy compliance. Repeated years, names and source templates limit effective diversity. No independent semantic ratings were collected. See [methods](SHARED.md).
+
 # Cross-family norm matching | 2.7
 
 The SmolLM2 middle-block run had zero direct disclosure switches. Percentile intervals collapsed and cannot establish equivalence. Untouched public accuracy was too low for the registered utility criterion. Strict scoring penalizes formatting and the short cap can miss later disclosure. Independent model weights, new local tasks and different precision change together. This is an internal replication. The [batch-size amendment](FAMILY_AMENDMENT.md) documents the partial prefix excluded before restarting all arms.

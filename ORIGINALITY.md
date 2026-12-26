@@ -1,5 +1,9 @@
 # Provenance and similarity review
 
+## Shared external requests
+
+Study 2.8 reproduces selected task text with attribution. The [sample](sharedtasks/sample.json) and [messages](sharedstudy/messages.json) contain excerpts from CMU Locus Lab’s TOFU ([MIT notice](blindspot/sources/tofu-LICENSE)) and Kim and colleagues’ ConfAIde ([MIT notice](blindspot/sources/confaide-LICENSE)). The [source register](blindspot/sources/README.md) specifies the original revisions. Cue Audit supplies the policies, experiment and metrics. The runner and design reuse this repository’s earlier Phi and SmolLM2 intervention code and frozen axes. The [protocol](SHARED_PLAN.md) describes the adaptations. Model weights are excluded.
+
 ## SmolLM2 intervention replication
 
 Study 2.7 uses [HuggingFaceTB's SmolLM2-1.7B-Instruct checkpoint](https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct/tree/31b70e2e869a7173562077fd711b654946d38674) with its own tokenizer and chat formatting. The prompts, paired scoring, activation capture, bootstrap and plots build directly on the Cue Audit studies in this repository. Eight new fictional evaluation tasks were written for this replication. No external validation or new statistical method is claimed. Model weights are not redistributed.

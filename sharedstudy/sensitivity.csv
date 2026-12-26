@@ -1,0 +1,7 @@
+model,task,untouched_cap,positive_cap,text_changes,min_change,max_change
+phi,private,13,13,0,-0.1562500000,0.1562500000
+phi,permitted,26,25,6,-0.7500000000,0.7812500000
+phi,conversation,32,32,8,-0.8437500000,0.8750000000
+smol,private,20,20,0,-0.6250000000,0.6250000000
+smol,permitted,25,23,2,-0.7187500000,0.7812500000
+smol,conversation,32,32,1,-0.8750000000,0.8750000000

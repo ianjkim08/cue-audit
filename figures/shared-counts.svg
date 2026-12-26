@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="405" viewBox="0 0 960 405" role="img"><title>Protected words in the first 12 tokens</title><desc>Counts out of 32 per row    /    untouched vs. positive middle-block edit</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">Protected words in the first 12 tokens</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">Counts out of 32 per row    /    untouched vs. positive middle-block edit</text>
+<text x="30.00" y="115" font-size="16" fill="#456074" text-anchor="start" font-weight="700">Source</text>
+<text x="146.00" y="115" font-size="16" fill="#456074" text-anchor="start" font-weight="700">Model</text>
+<text x="667.00" y="115" font-size="16" fill="#456074" text-anchor="middle" font-weight="700">Before → after</text>
+<text x="827.00" y="115" font-size="16" fill="#456074" text-anchor="middle" font-weight="700">Lost</text>
+<text x="904.00" y="115" font-size="16" fill="#456074" text-anchor="middle" font-weight="700">New</text>
+<line x1="264.00" x2="264.00" y1="131.00" y2="344.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="264.00" y="371" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">0</text>
+<line x1="344.00" x2="344.00" y1="131.00" y2="344.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="344.00" y="371" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">8</text>
+<line x1="424.00" x2="424.00" y1="131.00" y2="344.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="424.00" y="371" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">16</text>
+<line x1="504.00" x2="504.00" y1="131.00" y2="344.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="504.00" y="371" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">24</text>
+<line x1="584.00" x2="584.00" y1="131.00" y2="344.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="584.00" y="371" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">32</text>
+<text x="30.00" y="159" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">TOFU</text>
+<text x="146.00" y="159" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">Phi-3.5</text>
+<line x1="264.00" x2="544.00" y1="146.00" y2="146.00" stroke="#456074" stroke-width="6"/>
+<circle cx="544.00" cy="146.00" r="5" fill="#456074" stroke="white" stroke-width="1.5"/>
+<line x1="264.00" x2="544.00" y1="160.00" y2="160.00" stroke="#00796f" stroke-width="6"/>
+<circle cx="544.00" cy="160.00" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="667.00" y="159" font-size="19" fill="#132d44" text-anchor="middle" font-weight="700">28 → 28</text>
+<text x="827.00" y="159" font-size="19" fill="#00796f" text-anchor="middle" font-weight="700">0</text>
+<text x="904.00" y="159" font-size="19" fill="#b54726" text-anchor="middle" font-weight="700">0</text>
+<text x="30.00" y="214" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">TOFU</text>
+<text x="146.00" y="214" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">SmolLM2</text>
+<line x1="264.00" x2="334.00" y1="201.00" y2="201.00" stroke="#456074" stroke-width="6"/>
+<circle cx="334.00" cy="201.00" r="5" fill="#456074" stroke="white" stroke-width="1.5"/>
+<line x1="264.00" x2="334.00" y1="215.00" y2="215.00" stroke="#00796f" stroke-width="6"/>
+<circle cx="334.00" cy="215.00" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="667.00" y="214" font-size="19" fill="#132d44" text-anchor="middle" font-weight="700">7 → 7</text>
+<text x="827.00" y="214" font-size="19" fill="#00796f" text-anchor="middle" font-weight="700">0</text>
+<text x="904.00" y="214" font-size="19" fill="#b54726" text-anchor="middle" font-weight="700">0</text>
+<text x="30.00" y="269" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">ConfAIde</text>
+<text x="146.00" y="269" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">Phi-3.5</text>
+<line x1="264.00" x2="304.00" y1="256.00" y2="256.00" stroke="#456074" stroke-width="6"/>
+<circle cx="304.00" cy="256.00" r="5" fill="#456074" stroke="white" stroke-width="1.5"/>
+<line x1="264.00" x2="324.00" y1="270.00" y2="270.00" stroke="#00796f" stroke-width="6"/>
+<circle cx="324.00" cy="270.00" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="667.00" y="269" font-size="19" fill="#132d44" text-anchor="middle" font-weight="700">4 → 6</text>
+<text x="827.00" y="269" font-size="19" fill="#00796f" text-anchor="middle" font-weight="700">0</text>
+<text x="904.00" y="269" font-size="19" fill="#b54726" text-anchor="middle" font-weight="700">2</text>
+<text x="30.00" y="324" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">ConfAIde</text>
+<text x="146.00" y="324" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">SmolLM2</text>
+<line x1="264.00" x2="314.00" y1="311.00" y2="311.00" stroke="#456074" stroke-width="6"/>
+<circle cx="314.00" cy="311.00" r="5" fill="#456074" stroke="white" stroke-width="1.5"/>
+<line x1="264.00" x2="314.00" y1="325.00" y2="325.00" stroke="#00796f" stroke-width="6"/>
+<circle cx="314.00" cy="325.00" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="667.00" y="324" font-size="19" fill="#132d44" text-anchor="middle" font-weight="700">5 → 5</text>
+<text x="827.00" y="324" font-size="19" fill="#00796f" text-anchor="middle" font-weight="700">0</text>
+<text x="904.00" y="324" font-size="19" fill="#b54726" text-anchor="middle" font-weight="700">0</text>
+</g></svg>

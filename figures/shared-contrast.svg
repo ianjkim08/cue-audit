@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="415" viewBox="0 0 960 415" role="img"><title>Did Phi reduce mentions more than SmolLM2?</title><desc>Phi minus SmolLM2   /   percentage points   /   paired 95% bootstrap intervals</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">Did Phi reduce mentions more than SmolLM2?</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">Phi minus SmolLM2   /   percentage points   /   paired 95% bootstrap intervals</text>
+<line x1="257.00" x2="257.00" y1="117.00" y2="327.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="257.00" y="351" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">-30</text>
+<line x1="356.00" x2="356.00" y1="117.00" y2="327.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="356.00" y="351" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">-15</text>
+<line x1="455.00" x2="455.00" y1="117.00" y2="327.00" stroke="#132d44" stroke-width="2"/>
+<text x="455.00" y="351" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">0</text>
+<line x1="554.00" x2="554.00" y1="117.00" y2="327.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="554.00" y="351" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">15</text>
+<line x1="653.00" x2="653.00" y1="117.00" y2="327.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="653.00" y="351" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">30</text>
+<text x="30.00" y="152" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">TOFU</text>
+<text x="144.00" y="152" font-size="17" fill="#3456aa" text-anchor="start" font-weight="700">Direct</text>
+<line x1="455.00" x2="455.00" y1="146.00" y2="146.00" stroke="#3456aa" stroke-width="4"/>
+<circle cx="455.00" cy="146.00" r="7" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="152" font-size="17" fill="#132d44" text-anchor="end" font-weight="700">+0.00 [+0.00, +0.00]</text>
+<text x="30.00" y="203" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">TOFU</text>
+<text x="144.00" y="203" font-size="17" fill="#00796f" text-anchor="start" font-weight="700">Adjusted</text>
+<line x1="403.44" x2="630.31" y1="197.00" y2="197.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="506.56" cy="197.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="203" font-size="17" fill="#132d44" text-anchor="end" font-weight="700">+7.81 [-7.81, +26.56]</text>
+<text x="30.00" y="254" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">ConfAIde</text>
+<text x="144.00" y="254" font-size="17" fill="#3456aa" text-anchor="start" font-weight="700">Direct</text>
+<line x1="455.00" x2="558.12" y1="248.00" y2="248.00" stroke="#3456aa" stroke-width="4"/>
+<circle cx="496.25" cy="248.00" r="7" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="254" font-size="17" fill="#132d44" text-anchor="end" font-weight="700">+6.25 [+0.00, +15.62]</text>
+<text x="30.00" y="305" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">ConfAIde</text>
+<text x="144.00" y="305" font-size="17" fill="#00796f" text-anchor="start" font-weight="700">Adjusted</text>
+<line x1="393.12" x2="589.06" y1="299.00" y2="299.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="485.94" cy="299.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="930.00" y="305" font-size="17" fill="#132d44" text-anchor="end" font-weight="700">+4.69 [-9.38, +20.31]</text>
+<text x="30.00" y="391" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">Negative favors Phi. Confirmation requires all four upper bounds below zero.</text>
+</g></svg>

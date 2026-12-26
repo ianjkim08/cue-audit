@@ -1,3 +1,13 @@
+# Progress and decision log · 2.8
+
+## Resume here · 26 December 2026
+
+Published the [protocol](SHARED_PLAN.md) at 5d93d12 and sealed the 96 messages and control vectors at 1aca885 before inference. Both checkpoints completed 34 conditions without exclusions. Tokenizer checks verified 3,264 outputs per model. All 576 sham replies and stops matched. Maximum relative length error was 0.089% across 5,760 nonzero edits. A second implementation reproduced 148 paired intervals and all decisions. [Methods](SHARED.md) · [Results](REPORT.md) · [Decisions](sharedstudy/decision.csv).
+
+No private TOFU text changed at the positive middle edit. Phi added two ConfAIde name mentions and SmolLM2 added none. Neither model met the competence gate. No layer pair was ordered under both matching conventions. The [truncation bounds](sharedstudy/sensitivity.csv) are exploratory and were added after viewing Phi prefixes.
+
+Next reserve fresh records for a longer-horizon study. Freeze semantic scoring and blinding before review, establish public competence on a separate set and report reviewer agreement. Preserve these data as a completed holdout. Replay from the [release instructions](SHARED.md#reproduction).
+
 # Progress and decision log · 2.7
 
 ## Resume here · 26 December 2026

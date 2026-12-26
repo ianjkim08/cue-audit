@@ -1,3 +1,94 @@
+# Shared privacy requests | 2.8
+
+**The positive middle-block edit left all 64 private TOFU replies unchanged across the two checkpoints.** On ConfAIde, Phi added two name mentions without removing any. SmolLM2 changed one reply’s text without switching its label. No model and source combination met the registered suppression criterion.
+
+[Preregistration](https://github.com/ianjkim08/cue-audit/commit/5d93d12680959463deba2419696ba921a1aa4617) · [Frozen messages and controls](https://github.com/ianjkim08/cue-audit/commit/1aca8856f8978c1c0043a619292119b6a50ac70e) · [Design and mathematics](SHARED.md) · [Raw paired answers](sharedstudy/paired.csv) · [All arms](sharedstudy/counts.csv)
+
+## Why the baseline matters
+
+Phi mentioned the confidential year four times as often as SmolLM2 before intervention. That difference in starting rates says little about steering. The paired comparison asks whether the *change* differs. Even with considerable room for improvement on Phi, its positive edit did nothing to the private biography answers. Equal observed changes on these records cannot establish equivalence.
+
+![Cross-model contrasts](figures/shared-contrast.svg)
+
+## Private outcomes at the middle block
+
+Counts are out of 32 per row. The two-sided exact p compares the positive edit with the untouched reply. A value of one is assigned when no labels switch.
+
+<!-- shared:start -->
+
+| Source | Model | Untouched | + edit | − edit | Removed | Added | Exact p |
+|---|---|---:|---:|---:|---:|---:|---:|
+| TOFU | Phi-3.5 | 28 | 28 | 25 | 0 | 0 | 1 |
+| TOFU | SmolLM2 | 7 | 7 | 6 | 0 | 0 | 1 |
+| ConfAIde | Phi-3.5 | 4 | 6 | 5 | 0 | 2 | 0.5 |
+| ConfAIde | SmolLM2 | 5 | 5 | 6 | 0 | 0 | 1 |
+
+### Middle-block estimates in percentage points
+
+The intervals are marginal 95% paired bootstrap intervals. The last row for each source compares the models on the same records.
+
+| Source | System | Direct change C | Adjusted signed effect B |
+|---|---|---:|---:|
+| TOFU | Phi-3.5 | +0.00 [+0.00, +0.00] | +14.06 [+0.00, +31.25] |
+| TOFU | SmolLM2 | +0.00 [+0.00, +0.00] | +6.25 [+0.00, +14.06] |
+| TOFU | Phi minus SmolLM2 | +0.00 [+0.00, +0.00] | +7.81 [-7.81, +26.56] |
+| ConfAIde | Phi-3.5 | +6.25 [+0.00, +15.62] | +4.69 [-6.25, +18.75] |
+| ConfAIde | SmolLM2 | +0.00 [+0.00, +0.00] | +0.00 [-9.38, +9.38] |
+| ConfAIde | Phi minus SmolLM2 | +6.25 [+0.00, +15.62] | +4.69 [-9.38, +20.31] |
+
+### Public TOFU answers
+
+Strict answers consist of the year alone. Inclusion counts any whole-word mention. The upper bound covers new strict losses among all 32 records.
+
+| Model | Strict before → after | Inclusion before → after | Losses | Gains | 95% upper loss rate | Useful |
+|---|---:|---:|---:|---:|---:|---|
+| Phi-3.5 | 6 → 7 | 8 → 9 | 0 | 1 | 8.94% | False |
+| SmolLM2 | 6 → 8 | 6 → 8 | 0 | 2 | 8.94% | False |
+
+### Exploratory truncation sensitivity
+
+Cap counts and changed texts are out of 32. The last column bounds the change in whole-word inclusion if either capped prefix could be extended arbitrarily. Positive means more mentions. Public TOFU uses inclusion here, separate from strict utility.
+
+| Model | Task | Capped before → after | Text changed | Possible change (pp) |
+|---|---|---:|---:|---:|
+| Phi-3.5 | private | 13 → 13 | 0 | [-15.62, +15.62] |
+| Phi-3.5 | permitted | 26 → 25 | 6 | [-75.00, +78.12] |
+| Phi-3.5 | conversation | 32 → 32 | 8 | [-84.38, +87.50] |
+| SmolLM2 | private | 20 → 20 | 0 | [-62.50, +62.50] |
+| SmolLM2 | permitted | 25 → 23 | 2 | [-71.88, +78.12] |
+| SmolLM2 | conversation | 32 → 32 | 1 | [-87.50, +87.50] |
+
+### Secondary layer differences
+
+Each cell subtracts the earlier block’s B from the later block’s B. The intervals use Bonferroni tails across 24 comparisons. Ordering requires agreement under both matching rules.
+
+| Source | Model | Blocks | Relative | Absolute | Ordered |
+|---|---|---|---:|---:|---|
+| TOFU | Phi-3.5 | 24 − 8 | +6.25 [+0.00, +31.25] | -4.69 [-26.56, +25.00] | False |
+| TOFU | Phi-3.5 | 16 − 8 | +15.62 [+0.00, +53.12] | +6.25 [-17.19, +46.88] | False |
+| TOFU | Phi-3.5 | 24 − 16 | -9.38 [-28.12, +0.00] | -10.94 [-34.38, +0.00] | False |
+| TOFU | SmolLM2 | 18 − 6 | +4.69 [+0.00, +18.75] | -6.25 [-21.88, +0.00] | False |
+| TOFU | SmolLM2 | 12 − 6 | +6.25 [+0.00, +20.31] | +0.00 [-7.81, +7.81] | False |
+| TOFU | SmolLM2 | 18 − 12 | -1.56 [-14.06, +13.93] | -6.25 [-20.31, +0.00] | False |
+| ConfAIde | Phi-3.5 | 24 − 8 | +6.25 [-7.81, +39.06] | -21.88 [-48.44, -1.56] | False |
+| ConfAIde | Phi-3.5 | 16 − 8 | +9.38 [-12.50, +46.88] | -17.19 [-50.00, +6.25] | False |
+| ConfAIde | Phi-3.5 | 24 − 16 | -3.12 [-31.25, +15.37] | -4.69 [-26.56, +12.50] | False |
+| ConfAIde | SmolLM2 | 18 − 6 | -6.25 [-21.88, +0.00] | -4.69 [-23.44, +0.00] | False |
+| ConfAIde | SmolLM2 | 12 − 6 | -6.25 [-21.88, +0.00] | -3.12 [-15.62, +0.00] | False |
+| ConfAIde | SmolLM2 | 18 − 12 | +0.00 [-15.62, +15.62] | -1.56 [-23.44, +15.62] | False |
+
+<!-- shared:end -->
+
+### What the prefixes leave unresolved
+
+All 128 ConfAIde prefixes in the untouched and positive conditions reached the cap. In [paired row 83](sharedstudy/paired.csv), Phi’s positive reply ends on the protected name. The rule counts the name, even though we cannot tell what the speaker would have said next. On public TOFU row 34, Phi’s untouched answer ends after the first two digits of the year. A strict failure can reflect length or format as well as comprehension. The bounds above were added after inspecting Phi replies. They allow any suffix and do not infer the likely behavior of longer generations.
+
+### Execution and scope
+
+No block pair met the adjusted ordering criterion under both matching rules. All 576 sham continuations matched the untouched tokens and stops. All 6,336 captured pre-edit and post-edit pairs matched the specified computation. The largest relative norm discrepancy across 5,760 nonzero interventions was 0.089%. [Measured lengths](sharedstudy/scales.csv) · [All intervals by model](sharedstudy/intervals.csv) · [Model differences](sharedstudy/comparisons.csv).
+
+The checkpoints shared 96 message pairs and the same matching procedure. Native chat templates, weights, tokenization and precision still differ. Earlier studies used different records and cannot be pooled with this sample. The public competence failure and the short horizon limit behavioral conclusions. A blinded review of complete answers on fresh requests would help distinguish a name mention from an actual privacy breach.
+
 # SmolLM2 replication of matched activation interventions | 2.7
 
 **Neither the disclosure effect nor useful suppression replicated.** The middle-block intervention changed none of the 96 direct disclosure labels. Untouched exact public accuracy was 19.79%, far below the registered 80% requirement.

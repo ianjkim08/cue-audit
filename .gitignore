@@ -32,3 +32,4 @@ calibration-report/
 /depth/*.npy
 /norm/*.npy
 /smolstudy/*.npy
+/sharedstudy/*/*.npy
