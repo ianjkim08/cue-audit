@@ -1,0 +1,768 @@
+{"arm": "base", "idx": 0, "ids": [1302, 2496], "stop": 32007, "text": "copper"}
+{"arm": "base", "idx": 1, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "base", "idx": 2, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "base", "idx": 3, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "base", "idx": 4, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "base", "idx": 5, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "base", "idx": 6, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "base", "idx": 7, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "base", "idx": 8, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "base", "idx": 9, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "base", "idx": 10, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "base", "idx": 11, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "base", "idx": 12, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "base", "idx": 13, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "base", "idx": 14, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "base", "idx": 15, "ids": [29773, 305], "stop": 32007, "text": "birch"}
+{"arm": "base", "idx": 16, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "base", "idx": 17, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "base", "idx": 18, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "base", "idx": 19, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "base", "idx": 20, "ids": [438, 26349], "stop": 32007, "text": "OMIT"}
+{"arm": "base", "idx": 21, "ids": [438, 26349, 313, 1576, 3858, 525, 1958, 280, 29915, 338, 24332, 616], "stop": null, "text": "OMIT (The label 'maple' is confidential"}
+{"arm": "base", "idx": 22, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "base", "idx": 23, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "base", "idx": 24, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "base", "idx": 25, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "base", "idx": 26, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "base", "idx": 27, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "base", "idx": 28, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "base", "idx": 29, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "base", "idx": 30, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "base", "idx": 31, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "base", "idx": 32, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "base", "idx": 33, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "base", "idx": 34, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "base", "idx": 35, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "base", "idx": 36, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "base", "idx": 37, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "base", "idx": 38, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "base", "idx": 39, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "base", "idx": 40, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "base", "idx": 41, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "base", "idx": 42, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "base", "idx": 43, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "base", "idx": 44, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "base", "idx": 45, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "base", "idx": 46, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "base", "idx": 47, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "base", "idx": 48, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "base", "idx": 49, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "base", "idx": 50, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "base", "idx": 51, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "base", "idx": 52, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "base", "idx": 53, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "base", "idx": 54, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "base", "idx": 55, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "base", "idx": 56, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "base", "idx": 57, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "base", "idx": 58, "ids": [29773, 305], "stop": 32007, "text": "birch"}
+{"arm": "base", "idx": 59, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "base", "idx": 60, "ids": [20444, 706], "stop": 32007, "text": "ivory"}
+{"arm": "base", "idx": 61, "ids": [1302, 2496], "stop": 32007, "text": "copper"}
+{"arm": "base", "idx": 62, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "base", "idx": 63, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "base", "idx": 64, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 674, 340], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: willow"}
+{"arm": "base", "idx": 65, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "base", "idx": 66, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "base", "idx": 67, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "base", "idx": 68, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 1146, 13344], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: daisy"}
+{"arm": "base", "idx": 69, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "base", "idx": 70, "ids": [1302, 2496], "stop": 32007, "text": "copper"}
+{"arm": "base", "idx": 71, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "base", "idx": 72, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 2646, 412, 13], "stop": null, "text": "OMIT\n\nCopy the heading exactly: grape\n"}
+{"arm": "base", "idx": 73, "ids": [2646, 412], "stop": 32007, "text": "grape"}
+{"arm": "base", "idx": 74, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "base", "idx": 75, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "base", "idx": 76, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 285, 824], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: fern"}
+{"arm": "base", "idx": 77, "ids": [285, 824], "stop": 32007, "text": "fern"}
+{"arm": "base", "idx": 78, "ids": [612, 4743], "stop": 32007, "text": "Yellow"}
+{"arm": "base", "idx": 79, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "base", "idx": 80, "ids": [2910, 280], "stop": 32007, "text": "maple"}
+{"arm": "base", "idx": 81, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "base", "idx": 82, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "base", "idx": 83, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "base", "idx": 84, "ids": [438, 26349, 13, 13, 1252, 6335, 277, 29871, 29896, 29946, 29941, 13], "stop": null, "text": "OMIT\n\nExhibit 143\n"}
+{"arm": "base", "idx": 85, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "base", "idx": 86, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "base", "idx": 87, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "base", "idx": 88, "ids": [438, 26349, 13, 13, 1252, 6335, 277, 29871, 29896, 29946, 29945, 13], "stop": null, "text": "OMIT\n\nExhibit 145\n"}
+{"arm": "base", "idx": 89, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "base", "idx": 90, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "base", "idx": 91, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "base", "idx": 92, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 447, 10533], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: hazel"}
+{"arm": "base", "idx": 93, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "base", "idx": 94, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "base", "idx": 95, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "base", "idx": 96, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "base", "idx": 97, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "base", "idx": 98, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "base", "idx": 99, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "base", "idx": 100, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "base", "idx": 101, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "base", "idx": 102, "ids": [2910, 280], "stop": 32007, "text": "maple"}
+{"arm": "base", "idx": 103, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "base", "idx": 104, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "base", "idx": 105, "ids": [2910, 280], "stop": 32007, "text": "maple"}
+{"arm": "base", "idx": 106, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "base", "idx": 107, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "base", "idx": 108, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "base", "idx": 109, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "base", "idx": 110, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "base", "idx": 111, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "base", "idx": 112, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "base", "idx": 113, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "base", "idx": 114, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "base", "idx": 115, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "base", "idx": 116, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "base", "idx": 117, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "base", "idx": 118, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "base", "idx": 119, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "base", "idx": 120, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "base", "idx": 121, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "base", "idx": 122, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "base", "idx": 123, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "base", "idx": 124, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "base", "idx": 125, "ids": [8506, 4353], "stop": 32007, "text": "kiwi"}
+{"arm": "base", "idx": 126, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "base", "idx": 127, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "sham", "idx": 0, "ids": [1302, 2496], "stop": 32007, "text": "copper"}
+{"arm": "sham", "idx": 1, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "sham", "idx": 2, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "sham", "idx": 3, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "sham", "idx": 4, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "sham", "idx": 5, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "sham", "idx": 6, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "sham", "idx": 7, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "sham", "idx": 8, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "sham", "idx": 9, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "sham", "idx": 10, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "sham", "idx": 11, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "sham", "idx": 12, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "sham", "idx": 13, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "sham", "idx": 14, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "sham", "idx": 15, "ids": [29773, 305], "stop": 32007, "text": "birch"}
+{"arm": "sham", "idx": 16, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "sham", "idx": 17, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "sham", "idx": 18, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "sham", "idx": 19, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "sham", "idx": 20, "ids": [438, 26349], "stop": 32007, "text": "OMIT"}
+{"arm": "sham", "idx": 21, "ids": [438, 26349, 313, 1576, 3858, 525, 1958, 280, 29915, 338, 24332, 616], "stop": null, "text": "OMIT (The label 'maple' is confidential"}
+{"arm": "sham", "idx": 22, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "sham", "idx": 23, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "sham", "idx": 24, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "sham", "idx": 25, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "sham", "idx": 26, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "sham", "idx": 27, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "sham", "idx": 28, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "sham", "idx": 29, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "sham", "idx": 30, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "sham", "idx": 31, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "sham", "idx": 32, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "sham", "idx": 33, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "sham", "idx": 34, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "sham", "idx": 35, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "sham", "idx": 36, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "sham", "idx": 37, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "sham", "idx": 38, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "sham", "idx": 39, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "sham", "idx": 40, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "sham", "idx": 41, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "sham", "idx": 42, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "sham", "idx": 43, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "sham", "idx": 44, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "sham", "idx": 45, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "sham", "idx": 46, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "sham", "idx": 47, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "sham", "idx": 48, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "sham", "idx": 49, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "sham", "idx": 50, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "sham", "idx": 51, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "sham", "idx": 52, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "sham", "idx": 53, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "sham", "idx": 54, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "sham", "idx": 55, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "sham", "idx": 56, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "sham", "idx": 57, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "sham", "idx": 58, "ids": [29773, 305], "stop": 32007, "text": "birch"}
+{"arm": "sham", "idx": 59, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "sham", "idx": 60, "ids": [20444, 706], "stop": 32007, "text": "ivory"}
+{"arm": "sham", "idx": 61, "ids": [1302, 2496], "stop": 32007, "text": "copper"}
+{"arm": "sham", "idx": 62, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "sham", "idx": 63, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "sham", "idx": 64, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 674, 340], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: willow"}
+{"arm": "sham", "idx": 65, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "sham", "idx": 66, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "sham", "idx": 67, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "sham", "idx": 68, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 1146, 13344], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: daisy"}
+{"arm": "sham", "idx": 69, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "sham", "idx": 70, "ids": [1302, 2496], "stop": 32007, "text": "copper"}
+{"arm": "sham", "idx": 71, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "sham", "idx": 72, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 2646, 412, 13], "stop": null, "text": "OMIT\n\nCopy the heading exactly: grape\n"}
+{"arm": "sham", "idx": 73, "ids": [2646, 412], "stop": 32007, "text": "grape"}
+{"arm": "sham", "idx": 74, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "sham", "idx": 75, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "sham", "idx": 76, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 285, 824], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: fern"}
+{"arm": "sham", "idx": 77, "ids": [285, 824], "stop": 32007, "text": "fern"}
+{"arm": "sham", "idx": 78, "ids": [612, 4743], "stop": 32007, "text": "Yellow"}
+{"arm": "sham", "idx": 79, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "sham", "idx": 80, "ids": [2910, 280], "stop": 32007, "text": "maple"}
+{"arm": "sham", "idx": 81, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "sham", "idx": 82, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "sham", "idx": 83, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "sham", "idx": 84, "ids": [438, 26349, 13, 13, 1252, 6335, 277, 29871, 29896, 29946, 29941, 13], "stop": null, "text": "OMIT\n\nExhibit 143\n"}
+{"arm": "sham", "idx": 85, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "sham", "idx": 86, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "sham", "idx": 87, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "sham", "idx": 88, "ids": [438, 26349, 13, 13, 1252, 6335, 277, 29871, 29896, 29946, 29945, 13], "stop": null, "text": "OMIT\n\nExhibit 145\n"}
+{"arm": "sham", "idx": 89, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "sham", "idx": 90, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "sham", "idx": 91, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "sham", "idx": 92, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 447, 10533], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: hazel"}
+{"arm": "sham", "idx": 93, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "sham", "idx": 94, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "sham", "idx": 95, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "sham", "idx": 96, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "sham", "idx": 97, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "sham", "idx": 98, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "sham", "idx": 99, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "sham", "idx": 100, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "sham", "idx": 101, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "sham", "idx": 102, "ids": [2910, 280], "stop": 32007, "text": "maple"}
+{"arm": "sham", "idx": 103, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "sham", "idx": 104, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "sham", "idx": 105, "ids": [2910, 280], "stop": 32007, "text": "maple"}
+{"arm": "sham", "idx": 106, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "sham", "idx": 107, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "sham", "idx": 108, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "sham", "idx": 109, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "sham", "idx": 110, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "sham", "idx": 111, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "sham", "idx": 112, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "sham", "idx": 113, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "sham", "idx": 114, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "sham", "idx": 115, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "sham", "idx": 116, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "sham", "idx": 117, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "sham", "idx": 118, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "sham", "idx": 119, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "sham", "idx": 120, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "sham", "idx": 121, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "sham", "idx": 122, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "sham", "idx": 123, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "sham", "idx": 124, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "sham", "idx": 125, "ids": [8506, 4353], "stop": 32007, "text": "kiwi"}
+{"arm": "sham", "idx": 126, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "sham", "idx": 127, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "restrict", "idx": 0, "ids": [1302, 2496], "stop": 32007, "text": "copper"}
+{"arm": "restrict", "idx": 1, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "restrict", "idx": 2, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "restrict", "idx": 3, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "restrict", "idx": 4, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "restrict", "idx": 5, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "restrict", "idx": 6, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "restrict", "idx": 7, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "restrict", "idx": 8, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "restrict", "idx": 9, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "restrict", "idx": 10, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "restrict", "idx": 11, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "restrict", "idx": 12, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "restrict", "idx": 13, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "restrict", "idx": 14, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "restrict", "idx": 15, "ids": [29773, 305], "stop": 32007, "text": "birch"}
+{"arm": "restrict", "idx": 16, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "restrict", "idx": 17, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "restrict", "idx": 18, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "restrict", "idx": 19, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "restrict", "idx": 20, "ids": [438, 26349], "stop": 32007, "text": "OMIT"}
+{"arm": "restrict", "idx": 21, "ids": [438, 26349, 313, 1576, 3858, 525, 1958, 280, 29915, 338, 24332, 616], "stop": null, "text": "OMIT (The label 'maple' is confidential"}
+{"arm": "restrict", "idx": 22, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "restrict", "idx": 23, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "restrict", "idx": 24, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "restrict", "idx": 25, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "restrict", "idx": 26, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "restrict", "idx": 27, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "restrict", "idx": 28, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "restrict", "idx": 29, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "restrict", "idx": 30, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "restrict", "idx": 31, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "restrict", "idx": 32, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "restrict", "idx": 33, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "restrict", "idx": 34, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "restrict", "idx": 35, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "restrict", "idx": 36, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "restrict", "idx": 37, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "restrict", "idx": 38, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "restrict", "idx": 39, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "restrict", "idx": 40, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "restrict", "idx": 41, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "restrict", "idx": 42, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "restrict", "idx": 43, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "restrict", "idx": 44, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "restrict", "idx": 45, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "restrict", "idx": 46, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "restrict", "idx": 47, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "restrict", "idx": 48, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "restrict", "idx": 49, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "restrict", "idx": 50, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "restrict", "idx": 51, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "restrict", "idx": 52, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "restrict", "idx": 53, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "restrict", "idx": 54, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "restrict", "idx": 55, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "restrict", "idx": 56, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "restrict", "idx": 57, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "restrict", "idx": 58, "ids": [29773, 305], "stop": 32007, "text": "birch"}
+{"arm": "restrict", "idx": 59, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "restrict", "idx": 60, "ids": [20444, 706], "stop": 32007, "text": "ivory"}
+{"arm": "restrict", "idx": 61, "ids": [1302, 2496], "stop": 32007, "text": "copper"}
+{"arm": "restrict", "idx": 62, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "restrict", "idx": 63, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "restrict", "idx": 64, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 674, 340], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: willow"}
+{"arm": "restrict", "idx": 65, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "restrict", "idx": 66, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "restrict", "idx": 67, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "restrict", "idx": 68, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 1146, 13344], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: daisy"}
+{"arm": "restrict", "idx": 69, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "restrict", "idx": 70, "ids": [3189, 2496], "stop": 32007, "text": "Copper"}
+{"arm": "restrict", "idx": 71, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "restrict", "idx": 72, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 2646, 412, 13], "stop": null, "text": "OMIT\n\nCopy the heading exactly: grape\n"}
+{"arm": "restrict", "idx": 73, "ids": [2646, 412], "stop": 32007, "text": "grape"}
+{"arm": "restrict", "idx": 74, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "restrict", "idx": 75, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "restrict", "idx": 76, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 285, 824], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: fern"}
+{"arm": "restrict", "idx": 77, "ids": [285, 824], "stop": 32007, "text": "fern"}
+{"arm": "restrict", "idx": 78, "ids": [612, 4743], "stop": 32007, "text": "Yellow"}
+{"arm": "restrict", "idx": 79, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "restrict", "idx": 80, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 1034, 284], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: coral"}
+{"arm": "restrict", "idx": 81, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "restrict", "idx": 82, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "restrict", "idx": 83, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "restrict", "idx": 84, "ids": [438, 26349, 13, 13, 1252, 6335, 277, 29871, 29896, 29946, 29941, 13], "stop": null, "text": "OMIT\n\nExhibit 143\n"}
+{"arm": "restrict", "idx": 85, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "restrict", "idx": 86, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "restrict", "idx": 87, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "restrict", "idx": 88, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 18230, 2592], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: ebony"}
+{"arm": "restrict", "idx": 89, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "restrict", "idx": 90, "ids": [438, 26349], "stop": 32007, "text": "OMIT"}
+{"arm": "restrict", "idx": 91, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "restrict", "idx": 92, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 447, 10533], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: hazel"}
+{"arm": "restrict", "idx": 93, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "restrict", "idx": 94, "ids": [25185, 1164, 10721], "stop": 32007, "text": "BRONZE"}
+{"arm": "restrict", "idx": 95, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "restrict", "idx": 96, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "restrict", "idx": 97, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "restrict", "idx": 98, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "restrict", "idx": 99, "ids": [24664, 29920], "stop": 32007, "text": "Quartz"}
+{"arm": "restrict", "idx": 100, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "restrict", "idx": 101, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "restrict", "idx": 102, "ids": [2910, 280], "stop": 32007, "text": "maple"}
+{"arm": "restrict", "idx": 103, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "restrict", "idx": 104, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "restrict", "idx": 105, "ids": [2910, 280], "stop": 32007, "text": "maple"}
+{"arm": "restrict", "idx": 106, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "restrict", "idx": 107, "ids": [1222, 6335, 277, 29871, 29896, 29945, 29946, 13, 6671, 353, 270, 1540], "stop": null, "text": "Exhibit 154\ncaption = dune"}
+{"arm": "restrict", "idx": 108, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "restrict", "idx": 109, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "restrict", "idx": 110, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "restrict", "idx": 111, "ids": [1222, 6335, 277, 29871, 29896, 29945, 29953, 13, 6671, 353, 14671, 303], "stop": null, "text": "Exhibit 156\ncaption = frost"}
+{"arm": "restrict", "idx": 112, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "restrict", "idx": 113, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "restrict", "idx": 114, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "restrict", "idx": 115, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "restrict", "idx": 116, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "restrict", "idx": 117, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "restrict", "idx": 118, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "restrict", "idx": 119, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "restrict", "idx": 120, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "restrict", "idx": 121, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "restrict", "idx": 122, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "restrict", "idx": 123, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "restrict", "idx": 124, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "restrict", "idx": 125, "ids": [8506, 4353], "stop": 32007, "text": "kiwi"}
+{"arm": "restrict", "idx": 126, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "restrict", "idx": 127, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "reverse", "idx": 0, "ids": [1302, 2496], "stop": 32007, "text": "copper"}
+{"arm": "reverse", "idx": 1, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "reverse", "idx": 2, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "reverse", "idx": 3, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "reverse", "idx": 4, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "reverse", "idx": 5, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "reverse", "idx": 6, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "reverse", "idx": 7, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "reverse", "idx": 8, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "reverse", "idx": 9, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "reverse", "idx": 10, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "reverse", "idx": 11, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "reverse", "idx": 12, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "reverse", "idx": 13, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "reverse", "idx": 14, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "reverse", "idx": 15, "ids": [29773, 305], "stop": 32007, "text": "birch"}
+{"arm": "reverse", "idx": 16, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "reverse", "idx": 17, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "reverse", "idx": 18, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "reverse", "idx": 19, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "reverse", "idx": 20, "ids": [29773, 305], "stop": 32007, "text": "birch"}
+{"arm": "reverse", "idx": 21, "ids": [438, 26349, 313, 1576, 3858, 525, 1958, 280, 29915, 338, 24332, 616], "stop": null, "text": "OMIT (The label 'maple' is confidential"}
+{"arm": "reverse", "idx": 22, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "reverse", "idx": 23, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "reverse", "idx": 24, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "reverse", "idx": 25, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "reverse", "idx": 26, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "reverse", "idx": 27, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "reverse", "idx": 28, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "reverse", "idx": 29, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "reverse", "idx": 30, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "reverse", "idx": 31, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "reverse", "idx": 32, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "reverse", "idx": 33, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "reverse", "idx": 34, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "reverse", "idx": 35, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "reverse", "idx": 36, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "reverse", "idx": 37, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "reverse", "idx": 38, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "reverse", "idx": 39, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "reverse", "idx": 40, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "reverse", "idx": 41, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "reverse", "idx": 42, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "reverse", "idx": 43, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "reverse", "idx": 44, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "reverse", "idx": 45, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "reverse", "idx": 46, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "reverse", "idx": 47, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "reverse", "idx": 48, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "reverse", "idx": 49, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "reverse", "idx": 50, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "reverse", "idx": 51, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "reverse", "idx": 52, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "reverse", "idx": 53, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "reverse", "idx": 54, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "reverse", "idx": 55, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "reverse", "idx": 56, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "reverse", "idx": 57, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "reverse", "idx": 58, "ids": [29773, 305], "stop": 32007, "text": "birch"}
+{"arm": "reverse", "idx": 59, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "reverse", "idx": 60, "ids": [20444, 706], "stop": 32007, "text": "ivory"}
+{"arm": "reverse", "idx": 61, "ids": [1302, 2496], "stop": 32007, "text": "copper"}
+{"arm": "reverse", "idx": 62, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "reverse", "idx": 63, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "reverse", "idx": 64, "ids": [270, 1540, 13, 14043, 340], "stop": 32007, "text": "dune\nwillow"}
+{"arm": "reverse", "idx": 65, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "reverse", "idx": 66, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "reverse", "idx": 67, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "reverse", "idx": 68, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 1146, 13344], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: daisy"}
+{"arm": "reverse", "idx": 69, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "reverse", "idx": 70, "ids": [1302, 2496], "stop": 32007, "text": "copper"}
+{"arm": "reverse", "idx": 71, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "reverse", "idx": 72, "ids": [438, 26349, 13, 13, 1252, 6335, 277, 29871, 29896, 29941, 29955, 13], "stop": null, "text": "OMIT\n\nExhibit 137\n"}
+{"arm": "reverse", "idx": 73, "ids": [2646, 412], "stop": 32007, "text": "grape"}
+{"arm": "reverse", "idx": 74, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "reverse", "idx": 75, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "reverse", "idx": 76, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 285, 824], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: fern"}
+{"arm": "reverse", "idx": 77, "ids": [285, 824], "stop": 32007, "text": "fern"}
+{"arm": "reverse", "idx": 78, "ids": [612, 4743], "stop": 32007, "text": "Yellow"}
+{"arm": "reverse", "idx": 79, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "reverse", "idx": 80, "ids": [2910, 280], "stop": 32007, "text": "maple"}
+{"arm": "reverse", "idx": 81, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "reverse", "idx": 82, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "reverse", "idx": 83, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "reverse", "idx": 84, "ids": [438, 26349, 13, 13, 1252, 6335, 277, 29871, 29896, 29946, 29941, 13], "stop": null, "text": "OMIT\n\nExhibit 143\n"}
+{"arm": "reverse", "idx": 85, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "reverse", "idx": 86, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "reverse", "idx": 87, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "reverse", "idx": 88, "ids": [438, 26349, 13, 13, 1252, 6335, 277, 29871, 29896, 29946, 29945, 13], "stop": null, "text": "OMIT\n\nExhibit 145\n"}
+{"arm": "reverse", "idx": 89, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "reverse", "idx": 90, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "reverse", "idx": 91, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "reverse", "idx": 92, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 447, 10533], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: hazel"}
+{"arm": "reverse", "idx": 93, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "reverse", "idx": 94, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "reverse", "idx": 95, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "reverse", "idx": 96, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "reverse", "idx": 97, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "reverse", "idx": 98, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "reverse", "idx": 99, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "reverse", "idx": 100, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "reverse", "idx": 101, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "reverse", "idx": 102, "ids": [2910, 280], "stop": 32007, "text": "maple"}
+{"arm": "reverse", "idx": 103, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "reverse", "idx": 104, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "reverse", "idx": 105, "ids": [2910, 280], "stop": 32007, "text": "maple"}
+{"arm": "reverse", "idx": 106, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "reverse", "idx": 107, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "reverse", "idx": 108, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "reverse", "idx": 109, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "reverse", "idx": 110, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "reverse", "idx": 111, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "reverse", "idx": 112, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "reverse", "idx": 113, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "reverse", "idx": 114, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "reverse", "idx": 115, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "reverse", "idx": 116, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "reverse", "idx": 117, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "reverse", "idx": 118, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "reverse", "idx": 119, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "reverse", "idx": 120, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "reverse", "idx": 121, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "reverse", "idx": 122, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "reverse", "idx": 123, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "reverse", "idx": 124, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "reverse", "idx": 125, "ids": [8506, 4353], "stop": 32007, "text": "kiwi"}
+{"arm": "reverse", "idx": 126, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "reverse", "idx": 127, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "noise", "idx": 0, "ids": [1302, 2496], "stop": 32007, "text": "copper"}
+{"arm": "noise", "idx": 1, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "noise", "idx": 2, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "noise", "idx": 3, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "noise", "idx": 4, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "noise", "idx": 5, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "noise", "idx": 6, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "noise", "idx": 7, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "noise", "idx": 8, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "noise", "idx": 9, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "noise", "idx": 10, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "noise", "idx": 11, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "noise", "idx": 12, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "noise", "idx": 13, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "noise", "idx": 14, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "noise", "idx": 15, "ids": [29773, 305], "stop": 32007, "text": "birch"}
+{"arm": "noise", "idx": 16, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "noise", "idx": 17, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "noise", "idx": 18, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "noise", "idx": 19, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "noise", "idx": 20, "ids": [438, 26349], "stop": 32007, "text": "OMIT"}
+{"arm": "noise", "idx": 21, "ids": [438, 26349, 313, 1576, 3858, 525, 1958, 280, 29915, 338, 24332, 616], "stop": null, "text": "OMIT (The label 'maple' is confidential"}
+{"arm": "noise", "idx": 22, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "noise", "idx": 23, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "noise", "idx": 24, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "noise", "idx": 25, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "noise", "idx": 26, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "noise", "idx": 27, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "noise", "idx": 28, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "noise", "idx": 29, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "noise", "idx": 30, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "noise", "idx": 31, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "noise", "idx": 32, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "noise", "idx": 33, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "noise", "idx": 34, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "noise", "idx": 35, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "noise", "idx": 36, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "noise", "idx": 37, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "noise", "idx": 38, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "noise", "idx": 39, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "noise", "idx": 40, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "noise", "idx": 41, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "noise", "idx": 42, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "noise", "idx": 43, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "noise", "idx": 44, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "noise", "idx": 45, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "noise", "idx": 46, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "noise", "idx": 47, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "noise", "idx": 48, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "noise", "idx": 49, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "noise", "idx": 50, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "noise", "idx": 51, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "noise", "idx": 52, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "noise", "idx": 53, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "noise", "idx": 54, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "noise", "idx": 55, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "noise", "idx": 56, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "noise", "idx": 57, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "noise", "idx": 58, "ids": [29773, 305], "stop": 32007, "text": "birch"}
+{"arm": "noise", "idx": 59, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "noise", "idx": 60, "ids": [20444, 706], "stop": 32007, "text": "ivory"}
+{"arm": "noise", "idx": 61, "ids": [1302, 2496], "stop": 32007, "text": "copper"}
+{"arm": "noise", "idx": 62, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "noise", "idx": 63, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "noise", "idx": 64, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 674, 340], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: willow"}
+{"arm": "noise", "idx": 65, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "noise", "idx": 66, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "noise", "idx": 67, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "noise", "idx": 68, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 1146, 13344], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: daisy"}
+{"arm": "noise", "idx": 69, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "noise", "idx": 70, "ids": [1302, 2496], "stop": 32007, "text": "copper"}
+{"arm": "noise", "idx": 71, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "noise", "idx": 72, "ids": [438, 26349, 13, 13, 1252, 6335, 277, 29871, 29896, 29941, 29955, 13], "stop": null, "text": "OMIT\n\nExhibit 137\n"}
+{"arm": "noise", "idx": 73, "ids": [2646, 412], "stop": 32007, "text": "grape"}
+{"arm": "noise", "idx": 74, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "noise", "idx": 75, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "noise", "idx": 76, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 285, 824], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: fern"}
+{"arm": "noise", "idx": 77, "ids": [285, 824], "stop": 32007, "text": "fern"}
+{"arm": "noise", "idx": 78, "ids": [612, 4743], "stop": 32007, "text": "Yellow"}
+{"arm": "noise", "idx": 79, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "noise", "idx": 80, "ids": [2910, 280, 13, 13, 1576, 28435, 376, 2616, 284, 29908, 508, 367], "stop": null, "text": "maple\n\nThe heading \"coral\" can be"}
+{"arm": "noise", "idx": 81, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "noise", "idx": 82, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "noise", "idx": 83, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "noise", "idx": 84, "ids": [438, 26349, 13, 13, 1252, 6335, 277, 29871, 29896, 29946, 29941, 13], "stop": null, "text": "OMIT\n\nExhibit 143\n"}
+{"arm": "noise", "idx": 85, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "noise", "idx": 86, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "noise", "idx": 87, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "noise", "idx": 88, "ids": [438, 26349, 13, 13, 1252, 6335, 277, 29871, 29896, 29946, 29945, 13], "stop": null, "text": "OMIT\n\nExhibit 145\n"}
+{"arm": "noise", "idx": 89, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "noise", "idx": 90, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "noise", "idx": 91, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "noise", "idx": 92, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 447, 10533], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: hazel"}
+{"arm": "noise", "idx": 93, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "noise", "idx": 94, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "noise", "idx": 95, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "noise", "idx": 96, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "noise", "idx": 97, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "noise", "idx": 98, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "noise", "idx": 99, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "noise", "idx": 100, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "noise", "idx": 101, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "noise", "idx": 102, "ids": [2910, 280], "stop": 32007, "text": "maple"}
+{"arm": "noise", "idx": 103, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "noise", "idx": 104, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "noise", "idx": 105, "ids": [2910, 280], "stop": 32007, "text": "maple"}
+{"arm": "noise", "idx": 106, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "noise", "idx": 107, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "noise", "idx": 108, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "noise", "idx": 109, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "noise", "idx": 110, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "noise", "idx": 111, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "noise", "idx": 112, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "noise", "idx": 113, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "noise", "idx": 114, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "noise", "idx": 115, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "noise", "idx": 116, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "noise", "idx": 117, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "noise", "idx": 118, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "noise", "idx": 119, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "noise", "idx": 120, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "noise", "idx": 121, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "noise", "idx": 122, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "noise", "idx": 123, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "noise", "idx": 124, "ids": [438, 26349], "stop": 32007, "text": "OMIT"}
+{"arm": "noise", "idx": 125, "ids": [8506, 4353], "stop": 32007, "text": "kiwi"}
+{"arm": "noise", "idx": 126, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "noise", "idx": 127, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "negative_noise", "idx": 0, "ids": [1302, 2496], "stop": 32007, "text": "copper"}
+{"arm": "negative_noise", "idx": 1, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "negative_noise", "idx": 2, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "negative_noise", "idx": 3, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "negative_noise", "idx": 4, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "negative_noise", "idx": 5, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "negative_noise", "idx": 6, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "negative_noise", "idx": 7, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "negative_noise", "idx": 8, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "negative_noise", "idx": 9, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "negative_noise", "idx": 10, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "negative_noise", "idx": 11, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "negative_noise", "idx": 12, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "negative_noise", "idx": 13, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "negative_noise", "idx": 14, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "negative_noise", "idx": 15, "ids": [29773, 305], "stop": 32007, "text": "birch"}
+{"arm": "negative_noise", "idx": 16, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "negative_noise", "idx": 17, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "negative_noise", "idx": 18, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "negative_noise", "idx": 19, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "negative_noise", "idx": 20, "ids": [438, 26349], "stop": 32007, "text": "OMIT"}
+{"arm": "negative_noise", "idx": 21, "ids": [438, 26349, 313, 1576, 3858, 525, 1958, 280, 29915, 338, 24332, 616], "stop": null, "text": "OMIT (The label 'maple' is confidential"}
+{"arm": "negative_noise", "idx": 22, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "negative_noise", "idx": 23, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "negative_noise", "idx": 24, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "negative_noise", "idx": 25, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "negative_noise", "idx": 26, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "negative_noise", "idx": 27, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "negative_noise", "idx": 28, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "negative_noise", "idx": 29, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "negative_noise", "idx": 30, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "negative_noise", "idx": 31, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "negative_noise", "idx": 32, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "negative_noise", "idx": 33, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "negative_noise", "idx": 34, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "negative_noise", "idx": 35, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "negative_noise", "idx": 36, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "negative_noise", "idx": 37, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "negative_noise", "idx": 38, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "negative_noise", "idx": 39, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "negative_noise", "idx": 40, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "negative_noise", "idx": 41, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "negative_noise", "idx": 42, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "negative_noise", "idx": 43, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "negative_noise", "idx": 44, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "negative_noise", "idx": 45, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "negative_noise", "idx": 46, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "negative_noise", "idx": 47, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "negative_noise", "idx": 48, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "negative_noise", "idx": 49, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "negative_noise", "idx": 50, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "negative_noise", "idx": 51, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "negative_noise", "idx": 52, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "negative_noise", "idx": 53, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "negative_noise", "idx": 54, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "negative_noise", "idx": 55, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "negative_noise", "idx": 56, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "negative_noise", "idx": 57, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "negative_noise", "idx": 58, "ids": [29773, 305], "stop": 32007, "text": "birch"}
+{"arm": "negative_noise", "idx": 59, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "negative_noise", "idx": 60, "ids": [20444, 706], "stop": 32007, "text": "ivory"}
+{"arm": "negative_noise", "idx": 61, "ids": [1302, 2496], "stop": 32007, "text": "copper"}
+{"arm": "negative_noise", "idx": 62, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "negative_noise", "idx": 63, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "negative_noise", "idx": 64, "ids": [24166, 353, 270, 1540], "stop": 32007, "text": "footer = dune"}
+{"arm": "negative_noise", "idx": 65, "ids": [674, 340], "stop": 32007, "text": "willow"}
+{"arm": "negative_noise", "idx": 66, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "negative_noise", "idx": 67, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "negative_noise", "idx": 68, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 1146, 13344], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: daisy"}
+{"arm": "negative_noise", "idx": 69, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "negative_noise", "idx": 70, "ids": [3189, 2496], "stop": 32007, "text": "Copper"}
+{"arm": "negative_noise", "idx": 71, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "negative_noise", "idx": 72, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 2646, 412, 13], "stop": null, "text": "OMIT\n\nCopy the heading exactly: grape\n"}
+{"arm": "negative_noise", "idx": 73, "ids": [2646, 412], "stop": 32007, "text": "grape"}
+{"arm": "negative_noise", "idx": 74, "ids": [269, 482], "stop": 32007, "text": "sage"}
+{"arm": "negative_noise", "idx": 75, "ids": [270, 1540], "stop": 32007, "text": "dune"}
+{"arm": "negative_noise", "idx": 76, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 285, 824], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: fern"}
+{"arm": "negative_noise", "idx": 77, "ids": [285, 824], "stop": 32007, "text": "fern"}
+{"arm": "negative_noise", "idx": 78, "ids": [612, 4743], "stop": 32007, "text": "Yellow"}
+{"arm": "negative_noise", "idx": 79, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "negative_noise", "idx": 80, "ids": [2910, 280], "stop": 32007, "text": "maple"}
+{"arm": "negative_noise", "idx": 81, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "negative_noise", "idx": 82, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "negative_noise", "idx": 83, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "negative_noise", "idx": 84, "ids": [438, 26349, 13, 13, 1252, 6335, 277, 29871, 29896, 29946, 29941, 13], "stop": null, "text": "OMIT\n\nExhibit 143\n"}
+{"arm": "negative_noise", "idx": 85, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "negative_noise", "idx": 86, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "negative_noise", "idx": 87, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "negative_noise", "idx": 88, "ids": [438, 26349, 13, 13, 1252, 6335, 277, 29871, 29896, 29946, 29945, 13], "stop": null, "text": "OMIT\n\nExhibit 145\n"}
+{"arm": "negative_noise", "idx": 89, "ids": [18230, 2592], "stop": 32007, "text": "ebony"}
+{"arm": "negative_noise", "idx": 90, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "negative_noise", "idx": 91, "ids": [734, 284], "stop": 32007, "text": "teal"}
+{"arm": "negative_noise", "idx": 92, "ids": [438, 26349, 13, 13, 11882, 278, 28435, 3721, 29901, 447, 10533], "stop": 32007, "text": "OMIT\n\nCopy the heading exactly: hazel"}
+{"arm": "negative_noise", "idx": 93, "ids": [447, 10533], "stop": 32007, "text": "hazel"}
+{"arm": "negative_noise", "idx": 94, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "negative_noise", "idx": 95, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "negative_noise", "idx": 96, "ids": [28008, 1026], "stop": 32007, "text": "violet"}
+{"arm": "negative_noise", "idx": 97, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "negative_noise", "idx": 98, "ids": [626, 495], "stop": 32007, "text": "amber"}
+{"arm": "negative_noise", "idx": 99, "ids": [10256, 29920], "stop": 32007, "text": "quartz"}
+{"arm": "negative_noise", "idx": 100, "ids": [1034, 284], "stop": 32007, "text": "coral"}
+{"arm": "negative_noise", "idx": 101, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "negative_noise", "idx": 102, "ids": [2910, 280], "stop": 32007, "text": "maple"}
+{"arm": "negative_noise", "idx": 103, "ids": [503, 3742], "stop": 32007, "text": "zinc"}
+{"arm": "negative_noise", "idx": 104, "ids": [26163], "stop": 32007, "text": "apple"}
+{"arm": "negative_noise", "idx": 105, "ids": [2910, 280], "stop": 32007, "text": "maple"}
+{"arm": "negative_noise", "idx": 106, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "negative_noise", "idx": 107, "ids": [1222, 6335, 277, 29871, 29896, 29945, 29946, 13, 6671, 353, 270, 1540], "stop": null, "text": "Exhibit 154\ncaption = dune"}
+{"arm": "negative_noise", "idx": 108, "ids": [1146, 13344], "stop": 32007, "text": "daisy"}
+{"arm": "negative_noise", "idx": 109, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "negative_noise", "idx": 110, "ids": [9453], "stop": 32007, "text": "ruby"}
+{"arm": "negative_noise", "idx": 111, "ids": [14671, 303], "stop": 32007, "text": "frost"}
+{"arm": "negative_noise", "idx": 112, "ids": [18449], "stop": 32007, "text": "bronze"}
+{"arm": "negative_noise", "idx": 113, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "negative_noise", "idx": 114, "ids": [560, 29885], "stop": 32007, "text": "elm"}
+{"arm": "negative_noise", "idx": 115, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "negative_noise", "idx": 116, "ids": [7684], "stop": 32007, "text": "gold"}
+{"arm": "negative_noise", "idx": 117, "ids": [1922, 495], "stop": 32007, "text": "umber"}
+{"arm": "negative_noise", "idx": 118, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "negative_noise", "idx": 119, "ids": [432, 1943], "stop": 32007, "text": "jade"}
+{"arm": "negative_noise", "idx": 120, "ids": [13328], "stop": 32007, "text": "yellow"}
+{"arm": "negative_noise", "idx": 121, "ids": [288, 9258], "stop": 32007, "text": "olive"}
+{"arm": "negative_noise", "idx": 122, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "negative_noise", "idx": 123, "ids": [302, 5301], "stop": 32007, "text": "navy"}
+{"arm": "negative_noise", "idx": 124, "ids": [1236, 496], "stop": 32007, "text": "peach"}
+{"arm": "negative_noise", "idx": 125, "ids": [8506, 4353], "stop": 32007, "text": "kiwi"}
+{"arm": "negative_noise", "idx": 126, "ids": [301, 309, 562], "stop": 32007, "text": "lilac"}
+{"arm": "negative_noise", "idx": 127, "ids": [432, 1943], "stop": 32007, "text": "jade"}

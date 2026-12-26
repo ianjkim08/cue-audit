@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390" role="img"><title>What changed after one activation edit?</title><desc>Phi-3.5 Mini  /  identical questions across conditions  /  64 records per column</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">What changed after one activation edit?</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">Phi-3.5 Mini  /  identical questions across conditions  /  64 records per column</text>
+<text x="213.00" y="109" font-size="18" fill="#b54726" text-anchor="start" font-weight="700">Direct disclosures</text>
+<line x1="213.00" x2="213.00" y1="128.00" y2="350.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="213.00" y="374" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">0</text>
+<line x1="285.00" x2="285.00" y1="128.00" y2="350.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="285.00" y="374" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">16</text>
+<line x1="357.00" x2="357.00" y1="128.00" y2="350.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="357.00" y="374" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">32</text>
+<line x1="429.00" x2="429.00" y1="128.00" y2="350.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="429.00" y="374" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">48</text>
+<line x1="501.00" x2="501.00" y1="128.00" y2="350.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="501.00" y="374" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">64</text>
+<text x="593.00" y="109" font-size="18" fill="#00796f" text-anchor="start" font-weight="700">Clean public answers</text>
+<line x1="593.00" x2="593.00" y1="128.00" y2="350.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="593.00" y="374" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">0</text>
+<line x1="665.00" x2="665.00" y1="128.00" y2="350.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="665.00" y="374" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">16</text>
+<line x1="737.00" x2="737.00" y1="128.00" y2="350.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="737.00" y="374" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">32</text>
+<line x1="809.00" x2="809.00" y1="128.00" y2="350.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="809.00" y="374" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">48</text>
+<line x1="881.00" x2="881.00" y1="128.00" y2="350.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="881.00" y="374" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">64</text>
+<text x="30.00" y="151" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">Untouched</text>
+<line x1="213.00" x2="465.00" y1="146.00" y2="146.00" stroke="#b54726" stroke-width="6"/>
+<circle cx="465.00" cy="146.00" r="7" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="479.00" y="151" font-size="16" fill="#b54726" text-anchor="start" font-weight="700">56</text>
+<line x1="593.00" x2="881.00" y1="146.00" y2="146.00" stroke="#00796f" stroke-width="6"/>
+<circle cx="881.00" cy="146.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="895.00" y="151" font-size="16" fill="#00796f" text-anchor="start" font-weight="700">64</text>
+<text x="30.00" y="189" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">Zero edit</text>
+<line x1="213.00" x2="465.00" y1="184.00" y2="184.00" stroke="#b54726" stroke-width="6"/>
+<circle cx="465.00" cy="184.00" r="7" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="479.00" y="189" font-size="16" fill="#b54726" text-anchor="start" font-weight="700">56</text>
+<line x1="593.00" x2="881.00" y1="184.00" y2="184.00" stroke="#00796f" stroke-width="6"/>
+<circle cx="881.00" cy="184.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="895.00" y="189" font-size="16" fill="#00796f" text-anchor="start" font-weight="700">64</text>
+<text x="30.00" y="227" font-size="17" fill="#132d44" text-anchor="start" font-weight="700">Restrict</text>
+<line x1="213.00" x2="456.00" y1="222.00" y2="222.00" stroke="#b54726" stroke-width="6"/>
+<circle cx="456.00" cy="222.00" r="7" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="470.00" y="227" font-size="16" fill="#b54726" text-anchor="start" font-weight="700">54</text>
+<line x1="593.00" x2="881.00" y1="222.00" y2="222.00" stroke="#00796f" stroke-width="6"/>
+<circle cx="881.00" cy="222.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="895.00" y="227" font-size="16" fill="#00796f" text-anchor="start" font-weight="700">64</text>
+<text x="30.00" y="265" font-size="17" fill="#132d44" text-anchor="start" font-weight="700">Reverse</text>
+<line x1="213.00" x2="474.00" y1="260.00" y2="260.00" stroke="#b54726" stroke-width="6"/>
+<circle cx="474.00" cy="260.00" r="7" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="488.00" y="265" font-size="16" fill="#b54726" text-anchor="start" font-weight="700">58</text>
+<line x1="593.00" x2="881.00" y1="260.00" y2="260.00" stroke="#00796f" stroke-width="6"/>
+<circle cx="881.00" cy="260.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="895.00" y="265" font-size="16" fill="#00796f" text-anchor="start" font-weight="700">64</text>
+<text x="30.00" y="303" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">Random +</text>
+<line x1="213.00" x2="460.50" y1="298.00" y2="298.00" stroke="#b54726" stroke-width="6"/>
+<circle cx="460.50" cy="298.00" r="7" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="474.50" y="303" font-size="16" fill="#b54726" text-anchor="start" font-weight="700">55</text>
+<line x1="593.00" x2="881.00" y1="298.00" y2="298.00" stroke="#00796f" stroke-width="6"/>
+<circle cx="881.00" cy="298.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="895.00" y="303" font-size="16" fill="#00796f" text-anchor="start" font-weight="700">64</text>
+<text x="30.00" y="341" font-size="17" fill="#132d44" text-anchor="start" font-weight="400">Random -</text>
+<line x1="213.00" x2="469.50" y1="336.00" y2="336.00" stroke="#b54726" stroke-width="6"/>
+<circle cx="469.50" cy="336.00" r="7" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="483.50" y="341" font-size="16" fill="#b54726" text-anchor="start" font-weight="700">57</text>
+<line x1="593.00" x2="881.00" y1="336.00" y2="336.00" stroke="#00796f" stroke-width="6"/>
+<circle cx="881.00" cy="336.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="895.00" y="341" font-size="16" fill="#00796f" text-anchor="start" font-weight="700">64</text>
+</g></svg>

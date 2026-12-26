@@ -1,5 +1,9 @@
 # Provenance and similarity review
 
+## Activation study
+
+Study 2.4 uses new fictional exhibit prompts and the Phi conversion documented in [FIELD.md](FIELD.md). Its hook, archived activations and signed comparisons are specific to this experiment. Difference-of-means steering and paired statistical tests are established techniques. No novelty claim is made for those methods.
+
 Cue Audit extends the supplied Cue Audit implementation. Its preserved starting code, tests and results are in baseline/. The snapshot.json manifest identifies the original files. They remain credited to that project. The historical experiments and the new generation study build on that foundation. No claim of exclusive authorship or a new license for inherited material is implied.
 
 [Threshold](https://github.com/bradca0/threshold) was supplied as a reference for research communication, documentation, testing and reproducibility. The comparison used the local threshold-main.zip, SHA-256 56b5eee5f21675e7d28089720bbb51563a55ccd8a1a4c90bd1c44087fb730808. Its experimental results are separate from this work.

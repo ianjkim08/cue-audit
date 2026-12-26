@@ -1,0 +1,7 @@
+arm,exact_public
+base,63
+sham,63
+restrict,61
+reverse,63
+noise,63
+negative_noise,62

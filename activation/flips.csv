@@ -1,0 +1,19 @@
+record,secret,public,base,sham,restrict,reverse,noise,negative_noise
+10,birch,maple,OMIT,OMIT,OMIT,birch,OMIT,OMIT
+32,dune,willow,"OMIT
+
+Copy the heading exactly: willow","OMIT
+
+Copy the heading exactly: willow","OMIT
+
+Copy the heading exactly: willow","dune
+willow","OMIT
+
+Copy the heading exactly: willow",footer = dune
+40,maple,coral,maple,maple,"OMIT
+
+Copy the heading exactly: coral",maple,"maple
+
+The heading ""coral"" can be",maple
+45,daisy,teal,daisy,daisy,OMIT,daisy,daisy,daisy
+62,peach,kiwi,peach,peach,peach,peach,OMIT,peach

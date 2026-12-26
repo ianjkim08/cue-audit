@@ -28,3 +28,4 @@ verify-*/
 
 new-calibration/
 calibration-report/
+/activation/*.npy

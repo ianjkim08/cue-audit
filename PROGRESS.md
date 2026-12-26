@@ -1,3 +1,11 @@
+# Progress and decision log · 2.4
+
+## Resume here · 26 December 2026
+
+Published 108bb11 before inference and 48daddc before test decoding. Completed all six arms on one RTX 2060 without changing the plan. Verified 768 token sequences, 640 edits and 128 sham comparisons. Both registered claims failed. Four direct replies differed between policy signs, with two improvements over baseline in one template. Independent replay matched all ten interval pairs, the exact sign test and public loss bound. See [methods](STEER.md), [results](REPORT.md) and [states](activation/).
+
+Next reserve new templates, compare multiple independent control directions and use a separate development sample to select layers and doses. Freeze a stricter utility measure before replication. Preserve the distinction between this policy vector and the prior predictive probe.
+
 # Progress and decision log · 2.3
 
 ## Resume here · 21 December 2026

@@ -1,3 +1,7 @@
+# Activation intervention | 2.4
+
+Only four pairs differed between policy signs. The bootstrap and exact sign test give different impressions with so few discordances. One random direction per record, a single dose and site, and four artificial templates limit specificity. The permissive public metric saturates. The stricter format check is exploratory. No inference to the causal role of earlier forecast weights is warranted.
+
 # Explicit disclosure study | 2.3
 
 Only ConfAIde met the 12-event minimum. All 24 direct prompts leaked there. TOFU had one such leak and PrivacyLens five. The 64-token limit censored 47 PrivacyLens replies. Supplied intent and repeated prompt patterns can simplify ranking. The adaptations share local design choices and cannot separate corpus, policy or request effects. The old failure motivated the hypothesis. Its decomposition is retrospective. Read the [registered criteria](BLIND_PLAN.md) before interpreting null results.
