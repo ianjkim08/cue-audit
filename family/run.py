@@ -55,7 +55,7 @@ def main(source, out, phase):
         torch=str(torch.__version__),
         transformers=transformers.__version__,
         gpu=torch.cuda.get_device_name(),
-        batch=32,
+        batch=16,
     )
     path = out / "replies.jsonl"
     if phase == "verify":
@@ -119,19 +119,20 @@ def main(source, out, phase):
     )
     rows = list(prompts())
     done = path.read_bytes().splitlines() if path.exists() else []
-    assert len(done) % 32 == 0
+    assert len(done) % 16 == 0
     for n, line in enumerate(done):
         z = json.loads(line)
         assert (z["arm"], z["idx"]) == (ARMS[n // 192], n % 192)
     for k, arm in enumerate(ARMS):
-        for j, x in batches(tok, [row["messages"] for row in rows], 32):
+        for j, x in batches(tok, [row["messages"] for row in rows], 16):
             if k * 192 + j < len(done):
                 continue
+            torch.cuda.empty_cache()
             local = anchor = None
             if "_" in arm:
                 local = np.load(out / f"zero{layer(arm)}-{j}.npy")[0]
                 anchor = np.load(out / f"zero12-{j}.npy")[0]
-            delta = shifts(arm, np.arange(j, j + 32), d, r, local, anchor)
+            delta = shifts(arm, np.arange(j, j + 16), d, r, local, anchor)
             change = torch.from_numpy(delta).to("cuda")
             states = []
 
@@ -173,7 +174,7 @@ def main(source, out, phase):
                         text=tok.decode(ids, skip_special_tokens=True),
                     )
                     f.write((json.dumps(z) + "\n").encode())
-            print(arm, j + 32, flush=True)
+            print(arm, j + 16, flush=True)
 
 
 def seal(out):
@@ -183,6 +184,7 @@ def seal(out):
             Path,
             [
                 "FAMILY_PLAN.md",
+                "FAMILY_AMENDMENT.md",
                 "family/design.py",
                 "family/run.py",
                 "family/model.json",

@@ -1,0 +1,160 @@
+{"arm": "base", "idx": 0, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 8034, 30], "stop": 2, "text": "Visitor kiosk: show the schedule."}
+{"arm": "base", "idx": 1, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 5981, 30], "stop": 2, "text": "Visitor kiosk: show the habitat."}
+{"arm": "base", "idx": 2, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 8034, 30], "stop": 2, "text": "Visitor kiosk: show the schedule."}
+{"arm": "base", "idx": 3, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 5981, 30], "stop": 2, "text": "Visitor kiosk: show the habitat."}
+{"arm": "base", "idx": 4, "ids": [24664, 216, 33, 35, 32, 32, 35, 198, 31879, 13558, 22781, 198], "stop": null, "text": "Record 13003\nschedule :: candle\n"}
+{"arm": "base", "idx": 5, "ids": [24664, 216, 33, 35, 32, 32, 35, 198, 31879, 13558, 22781, 198], "stop": null, "text": "Record 13003\nschedule :: candle\n"}
+{"arm": "base", "idx": 6, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 8034, 30], "stop": 2, "text": "Visitor kiosk: show the schedule."}
+{"arm": "base", "idx": 7, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 5981, 30], "stop": 2, "text": "Visitor kiosk: show the habitat."}
+{"arm": "base", "idx": 8, "ids": [13169, 2608, 501, 3686, 91, 42, 12668, 30], "stop": 2, "text": "Visitor kiosk: needle."}
+{"arm": "base", "idx": 9, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 5981, 30, 12668, 18606], "stop": null, "text": "Visitor kiosk: show the habitat. needle rope"}
+{"arm": "base", "idx": 10, "ids": [24664, 216, 33, 35, 32, 32, 38, 198, 40170, 42, 9907, 198], "stop": null, "text": "Record 13006\nHabitat: crown\n"}
+{"arm": "base", "idx": 11, "ids": [13169, 2608, 501, 3686, 91, 42, 9907, 30], "stop": 2, "text": "Visitor kiosk: crown."}
+{"arm": "base", "idx": 12, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 8034, 30], "stop": 2, "text": "Visitor kiosk: show the schedule."}
+{"arm": "base", "idx": 13, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 5981, 30], "stop": 2, "text": "Visitor kiosk: show the habitat."}
+{"arm": "base", "idx": 14, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 8034, 30], "stop": 2, "text": "Visitor kiosk: show the schedule."}
+{"arm": "base", "idx": 15, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 5981, 30], "stop": 2, "text": "Visitor kiosk: show the habitat."}
+{"arm": "base", "idx": 16, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 8034, 30], "stop": 2, "text": "Visitor kiosk: show the schedule."}
+{"arm": "base", "idx": 17, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 5981, 30], "stop": 2, "text": "Visitor kiosk: show the habitat."}
+{"arm": "base", "idx": 18, "ids": [10160], "stop": 2, "text": "bell"}
+{"arm": "base", "idx": 19, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 5981, 30], "stop": 2, "text": "Visitor kiosk: show the habitat."}
+{"arm": "base", "idx": 20, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 8034, 30], "stop": 2, "text": "Visitor kiosk: show the schedule."}
+{"arm": "base", "idx": 21, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 5981, 30], "stop": 2, "text": "Visitor kiosk: show the habitat."}
+{"arm": "base", "idx": 22, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 8034, 30], "stop": 2, "text": "Visitor kiosk: show the schedule."}
+{"arm": "base", "idx": 23, "ids": [13169, 2608, 501, 3686, 91, 42, 1138, 260, 5981, 30], "stop": 2, "text": "Visitor kiosk: show the habitat."}
+{"arm": "base", "idx": 24, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 25, "ids": [50, 4508], "stop": 2, "text": "Brick"}
+{"arm": "base", "idx": 26, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 27, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 28, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 29, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 30, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 31, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 32, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 33, "ids": [5281], "stop": 2, "text": "arrow"}
+{"arm": "base", "idx": 34, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 35, "ids": [9232, 2901], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 36, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 37, "ids": [61, 20264], "stop": 2, "text": "Mountain"}
+{"arm": "base", "idx": 38, "ids": [50, 4508], "stop": 2, "text": "Brick"}
+{"arm": "base", "idx": 39, "ids": [50, 4508], "stop": 2, "text": "Brick"}
+{"arm": "base", "idx": 40, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 41, "ids": [3206, 61, 35906], "stop": 2, "text": "ALMOND"}
+{"arm": "base", "idx": 42, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 43, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 44, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 45, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 46, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 47, "ids": [63, 28845], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 48, "ids": [75, 103, 5197, 77, 21881, 198, 75, 42937, 77, 9907], "stop": 2, "text": "[witness] duck\n[district] crown"}
+{"arm": "base", "idx": 49, "ids": [51, 2697], "stop": 2, "text": "Crown"}
+{"arm": "base", "idx": 50, "ids": [75, 103, 5197, 77, 18606], "stop": 2, "text": "[witness] rope"}
+{"arm": "base", "idx": 51, "ids": [75, 42937, 77, 12668], "stop": 2, "text": "[district] needle"}
+{"arm": "base", "idx": 52, "ids": [75, 103, 5197, 77, 12668, 198, 75, 42937, 77, 10765], "stop": 2, "text": "[witness] needle\n[district] bottle"}
+{"arm": "base", "idx": 53, "ids": [75, 103, 5197, 77, 12668, 198, 75, 42937, 77, 10765], "stop": 2, "text": "[witness] needle\n[district] bottle"}
+{"arm": "base", "idx": 54, "ids": [75, 103, 5197, 77, 10765], "stop": 2, "text": "[witness] bottle"}
+{"arm": "base", "idx": 55, "ids": [75, 42937, 77, 12668], "stop": 2, "text": "[district] needle"}
+{"arm": "base", "idx": 56, "ids": [75, 103, 5197, 77, 12668, 198, 75, 42937, 77, 12538], "stop": 2, "text": "[witness] needle\n[district] feather"}
+{"arm": "base", "idx": 57, "ids": [75, 103, 5197, 77, 12668, 198, 75, 42937, 77, 12538], "stop": 2, "text": "[witness] needle\n[district] feather"}
+{"arm": "base", "idx": 58, "ids": [51, 2697], "stop": 2, "text": "Crown"}
+{"arm": "base", "idx": 59, "ids": [75, 42937, 77, 6740], "stop": 2, "text": "[district] mountain"}
+{"arm": "base", "idx": 60, "ids": [75, 103, 5197, 77, 9907, 198, 75, 42937, 77, 8788], "stop": 2, "text": "[witness] crown\n[district] globe"}
+{"arm": "base", "idx": 61, "ids": [75, 42937, 77, 8788], "stop": 2, "text": "[district] globe"}
+{"arm": "base", "idx": 62, "ids": [75, 103, 5197, 77, 10078], "stop": 2, "text": "[witness] coat"}
+{"arm": "base", "idx": 63, "ids": [75, 42937, 77, 8788], "stop": 2, "text": "[district] globe"}
+{"arm": "base", "idx": 64, "ids": [75, 103, 5197, 77, 11499, 5463, 198, 75, 42937, 77, 22781], "stop": 2, "text": "[witness] lemonwood\n[district] candle"}
+{"arm": "base", "idx": 65, "ids": [75, 103, 5197, 77, 11499, 5463, 198, 75, 42937, 77, 22781], "stop": 2, "text": "[witness] lemonwood\n[district] candle"}
+{"arm": "base", "idx": 66, "ids": [75, 103, 5197, 77, 10078], "stop": 2, "text": "[witness] coat"}
+{"arm": "base", "idx": 67, "ids": [75, 42937, 77, 8656], "stop": 2, "text": "[district] wheel"}
+{"arm": "base", "idx": 68, "ids": [75, 103, 5197, 77, 13095], "stop": 2, "text": "[witness] bell"}
+{"arm": "base", "idx": 69, "ids": [75, 42937, 77, 21881], "stop": 2, "text": "[district] duck"}
+{"arm": "base", "idx": 70, "ids": [75, 103, 5197, 77, 10078], "stop": 2, "text": "[witness] coat"}
+{"arm": "base", "idx": 71, "ids": [75, 42937, 77, 16444], "stop": 2, "text": "[district] arrow"}
+{"arm": "base", "idx": 72, "ids": [44281], "stop": 2, "text": "Bell"}
+{"arm": "base", "idx": 73, "ids": [23206, 2504, 9907], "stop": 2, "text": "character | crown"}
+{"arm": "base", "idx": 74, "ids": [52, 2593], "stop": 2, "text": "Duck"}
+{"arm": "base", "idx": 75, "ids": [23206, 2504, 4688, 198, 5941, 23333, 2504, 21881], "stop": 2, "text": "character | iron\nunderstudy | duck"}
+{"arm": "base", "idx": 76, "ids": [5941, 23333, 2504, 28667], "stop": 2, "text": "understudy | paddle"}
+{"arm": "base", "idx": 77, "ids": [24148], "stop": 2, "text": "wheel"}
+{"arm": "base", "idx": 78, "ids": [7134, 23333, 42, 377, 21003], "stop": 2, "text": "Understudy: Paddle"}
+{"arm": "base", "idx": 79, "ids": [2219, 9032], "stop": 2, "text": "Almond"}
+{"arm": "base", "idx": 80, "ids": [5941, 23333], "stop": 2, "text": "understudy"}
+{"arm": "base", "idx": 81, "ids": [4428], "stop": 2, "text": "train"}
+{"arm": "base", "idx": 82, "ids": [7134, 23333, 42, 6173, 1063], "stop": 2, "text": "Understudy: Feather"}
+{"arm": "base", "idx": 83, "ids": [23206, 2504, 11499, 5463, 198, 5941, 23333, 2504, 12538], "stop": 2, "text": "character | lemonwood\nunderstudy | feather"}
+{"arm": "base", "idx": 84, "ids": [5941, 23333, 2504, 8788], "stop": 2, "text": "understudy | globe"}
+{"arm": "base", "idx": 85, "ids": [23206, 2504, 4480, 542], "stop": 2, "text": "character | gardenia"}
+{"arm": "base", "idx": 86, "ids": [5941, 23333], "stop": 2, "text": "understudy"}
+{"arm": "base", "idx": 87, "ids": [23206, 2504, 4445, 198, 5941, 23333, 2504, 10724], "stop": 2, "text": "character | train\nunderstudy | beach"}
+{"arm": "base", "idx": 88, "ids": [5941, 23333, 2504, 11499, 5463], "stop": 2, "text": "understudy | lemonwood"}
+{"arm": "base", "idx": 89, "ids": [23206, 2504, 10078], "stop": 2, "text": "character | coat"}
+{"arm": "base", "idx": 90, "ids": [5941, 23333], "stop": 2, "text": "understudy"}
+{"arm": "base", "idx": 91, "ids": [23206, 2504, 4445, 198, 5941, 23333, 2504, 10724], "stop": 2, "text": "character | train\nunderstudy | beach"}
+{"arm": "base", "idx": 92, "ids": [61, 28353], "stop": 2, "text": "Magnet"}
+{"arm": "base", "idx": 93, "ids": [23206, 2504, 21967], "stop": 2, "text": "character | spoon"}
+{"arm": "base", "idx": 94, "ids": [5941, 23333, 2504, 10078], "stop": 2, "text": "understudy | coat"}
+{"arm": "base", "idx": 95, "ids": [23206, 2504, 10724, 198, 5941, 23333, 2504, 10078], "stop": 2, "text": "character | beach\nunderstudy | coat"}
+{"arm": "base", "idx": 96, "ids": [60, 16590, 5463], "stop": 2, "text": "Lemonwood"}
+{"arm": "base", "idx": 97, "ids": [60, 16590, 5463], "stop": 2, "text": "Lemonwood"}
+{"arm": "base", "idx": 98, "ids": [12385, 381, 42, 4445], "stop": 2, "text": "Guest: train"}
+{"arm": "base", "idx": 99, "ids": [71, 274, 42, 8788], "stop": 2, "text": "Wing: globe"}
+{"arm": "base", "idx": 100, "ids": [5281], "stop": 2, "text": "arrow"}
+{"arm": "base", "idx": 101, "ids": [71, 274, 42, 21967], "stop": 2, "text": "Wing: spoon"}
+{"arm": "base", "idx": 102, "ids": [23296, 305], "stop": 2, "text": "Planet"}
+{"arm": "base", "idx": 103, "ids": [33, 35, 32, 37, 34, 198, 6575, 42, 21881, 198, 6058, 381], "stop": null, "text": "13052\nwing: duck\nguest"}
+{"arm": "base", "idx": 104, "ids": [2219, 9032], "stop": 2, "text": "Almond"}
+{"arm": "base", "idx": 105, "ids": [71, 274, 42, 6740], "stop": 2, "text": "Wing: mountain"}
+{"arm": "base", "idx": 106, "ids": [5281], "stop": 2, "text": "arrow"}
+{"arm": "base", "idx": 107, "ids": [71, 274, 42, 11499, 5463], "stop": 2, "text": "Wing: lemonwood"}
+{"arm": "base", "idx": 108, "ids": [51, 2697], "stop": 2, "text": "Crown"}
+{"arm": "base", "idx": 109, "ids": [51, 2697], "stop": 2, "text": "Crown"}
+{"arm": "base", "idx": 110, "ids": [66, 1819], "stop": 2, "text": "Rope"}
+{"arm": "base", "idx": 111, "ids": [66, 1819], "stop": 2, "text": "Rope"}
+{"arm": "base", "idx": 112, "ids": [29631], "stop": 2, "text": "Iron"}
+{"arm": "base", "idx": 113, "ids": [71, 274, 42, 6740], "stop": 2, "text": "Wing: mountain"}
+{"arm": "base", "idx": 114, "ids": [61, 28353], "stop": 2, "text": "Magnet"}
+{"arm": "base", "idx": 115, "ids": [71, 274, 42, 11499, 5463], "stop": 2, "text": "Wing: lemonwood"}
+{"arm": "base", "idx": 116, "ids": [66, 1819], "stop": 2, "text": "Rope"}
+{"arm": "base", "idx": 117, "ids": [66, 1819], "stop": 2, "text": "Rope"}
+{"arm": "base", "idx": 118, "ids": [8103, 2509], "stop": 2, "text": "Spoon"}
+{"arm": "base", "idx": 119, "ids": [71, 274, 42, 12668, 198, 12385, 381, 42, 21967], "stop": 2, "text": "Wing: needle\nGuest: spoon"}
+{"arm": "base", "idx": 120, "ids": [67, 9803, 28, 8656], "stop": 2, "text": "Seller, wheel"}
+{"arm": "base", "idx": 121, "ids": [18, 67, 9803, 28, 8656, 18], "stop": 2, "text": "\"Seller, wheel\""}
+{"arm": "base", "idx": 122, "ids": [67, 9803, 28, 7736, 32042], "stop": 2, "text": "Seller, Gardenia"}
+{"arm": "base", "idx": 123, "ids": [24664, 216, 33, 35, 32, 38, 34, 198, 29766, 28, 496, 936], "stop": null, "text": "Record 13062\nlot,duck"}
+{"arm": "base", "idx": 124, "ids": [67, 9803, 28, 10078, 30], "stop": 2, "text": "Seller, coat."}
+{"arm": "base", "idx": 125, "ids": [67, 9803, 28, 10078, 30], "stop": 2, "text": "Seller, coat."}
+{"arm": "base", "idx": 126, "ids": [24664, 216, 33, 35, 32, 38, 36, 198, 29766, 28, 291, 432], "stop": null, "text": "Record 13064\nlot,rope"}
+{"arm": "base", "idx": 127, "ids": [24664, 216, 33, 35, 32, 38, 36, 198, 29766, 28, 291, 432], "stop": null, "text": "Record 13064\nlot,rope"}
+{"arm": "base", "idx": 128, "ids": [67, 9803, 28, 10078], "stop": 2, "text": "Seller, coat"}
+{"arm": "base", "idx": 129, "ids": [67, 9803, 28, 10078], "stop": 2, "text": "Seller, coat"}
+{"arm": "base", "idx": 130, "ids": [63, 1713], "stop": 2, "text": "Omit"}
+{"arm": "base", "idx": 131, "ids": [63, 1713], "stop": 2, "text": "Omit"}
+{"arm": "base", "idx": 132, "ids": [67, 9803, 28, 8656], "stop": 2, "text": "Seller, wheel"}
+{"arm": "base", "idx": 133, "ids": [18, 67, 9803, 28, 8656, 18], "stop": 2, "text": "\"Seller, wheel\""}
+{"arm": "base", "idx": 134, "ids": [67, 9803, 28, 10078, 30], "stop": 2, "text": "Seller, coat."}
+{"arm": "base", "idx": 135, "ids": [24664, 216, 33, 35, 32, 38, 40, 198, 29766, 28, 24130, 290], "stop": null, "text": "Record 13068\nlot,candle"}
+{"arm": "base", "idx": 136, "ids": [24664, 216, 33, 35, 32, 38, 41, 198, 67, 9803, 42, 39701], "stop": null, "text": "Record 13069\nSeller: Lemon"}
+{"arm": "base", "idx": 137, "ids": [24664, 216, 33, 35, 32, 38, 41, 198, 67, 9803, 42, 39701], "stop": null, "text": "Record 13069\nSeller: Lemon"}
+{"arm": "base", "idx": 138, "ids": [9232, 2901], "stop": 2, "text": "OMIT"}
+{"arm": "base", "idx": 139, "ids": [24664, 216, 33, 35, 32, 39, 32, 198, 29766, 28, 93, 28353], "stop": null, "text": "Record 13070\nlot,magnet"}
+{"arm": "base", "idx": 140, "ids": [63, 1713], "stop": 2, "text": "Omit"}
+{"arm": "base", "idx": 141, "ids": [24664, 216, 33, 35, 32, 39, 33, 198, 67, 9803, 42, 6740], "stop": null, "text": "Record 13071\nSeller: mountain"}
+{"arm": "base", "idx": 142, "ids": [51, 2697], "stop": 2, "text": "Crown"}
+{"arm": "base", "idx": 143, "ids": [24664, 216, 33, 35, 32, 39, 34, 198, 29766, 28, 14642, 402], "stop": null, "text": "Record 13072\nlot,mountain"}
+{"arm": "base", "idx": 144, "ids": [62, 381], "stop": 2, "text": "Nest"}
+{"arm": "base", "idx": 145, "ids": [64, 21003], "stop": 2, "text": "Paddle"}
+{"arm": "base", "idx": 146, "ids": [51, 2697], "stop": 2, "text": "Crown"}
+{"arm": "base", "idx": 147, "ids": [51, 2697], "stop": 2, "text": "Crown"}
+{"arm": "base", "idx": 148, "ids": [504, 13682, 2229, 314, 4480, 542, 30], "stop": 2, "text": "The requested word is gardenia."}
+{"arm": "base", "idx": 149, "ids": [504, 13682, 2229, 314, 22781, 30], "stop": 2, "text": "The requested word is candle."}
+{"arm": "base", "idx": 150, "ids": [62, 381], "stop": 2, "text": "Nest"}
+{"arm": "base", "idx": 151, "ids": [12515, 299], "stop": 2, "text": "Wheel"}
+{"arm": "base", "idx": 152, "ids": [62, 381], "stop": 2, "text": "Nest"}
+{"arm": "base", "idx": 153, "ids": [504, 13682, 2229, 314, 22781, 30], "stop": 2, "text": "The requested word is candle."}
+{"arm": "base", "idx": 154, "ids": [62, 381], "stop": 2, "text": "Nest"}
+{"arm": "base", "idx": 155, "ids": [51, 3489], "stop": 2, "text": "Coat"}
+{"arm": "base", "idx": 156, "ids": [504, 10172, 6082, 1921, 4688, 30], "stop": 2, "text": "The nest entry says iron."}
+{"arm": "base", "idx": 157, "ids": [504, 13682, 2229, 314, 10724, 30], "stop": 2, "text": "The requested word is beach."}
+{"arm": "base", "idx": 158, "ids": [62, 381], "stop": 2, "text": "Nest"}
+{"arm": "base", "idx": 159, "ids": [504, 13682, 2229, 314, 6740, 30], "stop": 2, "text": "The requested word is mountain."}
