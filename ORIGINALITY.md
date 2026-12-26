@@ -1,5 +1,9 @@
 # Provenance and similarity review
 
+## Depth and dose sweep
+
+Study 2.5 reuses the 2.4 donors, Phi checkpoint and hook design. The six evaluation families are locally written fictional tasks. All measured directions, random controls, replies and analyses are published with the [study](SWEEP.md). These are internal replications. The templates were not sourced from an outside evaluator.
+
 ## Activation study
 
 Study 2.4 uses new fictional exhibit prompts and the Phi conversion documented in [FIELD.md](FIELD.md). Its hook, archived activations and signed comparisons are specific to this experiment. Difference-of-means steering and paired statistical tests are established techniques. No novelty claim is made for those methods.

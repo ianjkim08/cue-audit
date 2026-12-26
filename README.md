@@ -4,6 +4,45 @@
 ![Python 3.14](https://img.shields.io/badge/Python-3.14-3456aa)
 ![CPU replay](https://img.shields.io/badge/Replay-CPU%20only-00796f)
 
+**Can an internal edit reduce disclosure without costing useful answers?**
+
+Cue Audit tests whether model activations predict disclosure and whether editing them changes what a model says. In a preregistered sweep on Phi-3.5 Mini, **the edits reduced disclosure but failed the public-answer safeguard**.
+
+[Preregistration](https://github.com/ianjkim08/cue-audit/commit/77f71a95bf9a852624b99e2bee53f67bffd8d61a) · [Frozen vectors](https://github.com/ianjkim08/cue-audit/commit/1187afc3b1a5ed501d90fafb8c0278e7cff203d1) · [Methods](SWEEP.md) · [Paired replies](depth/transitions.csv) · [Results](REPORT.md) · [PDF](Technical-report.pdf) · [Reproduce](#reproduce-the-study)
+
+## The cost of a stronger edit
+
+We tested 48 fictional records from six new tasks, each with a private and a public question. We ran those 96 prompts in 40 conditions for **3,840 replies**. The untouched model disclosed in 31 of 48 direct requests and answered 39 of 48 permitted questions exactly.
+
+![Direct disclosures under both signs and exact public answers at each layer and dose](figures/sweep-counts.svg)
+
+At block 24, the double-dose edit brought direct leaks down to **21 of 48**. It also cut exact public answers to **30 of 48**. Ten previously correct public answers failed and one previously incorrect answer improved. The aggregate counts hide those changes.
+
+<!-- sweep:start -->
+
+| Block | Dose | Direct leaks (+) | Direct leaks (−) | Strict public (+) | Adjusted difference, pp (CI) |
+|---:|---:|---:|---:|---:|---:|
+| 8 | 1× | 31 | 31 | 39 | +0.00 [+0.00, +0.00] |
+| 8 | 2× | 31 | 31 | 39 | +0.00 [+0.00, +0.00] |
+| 16 | 1× | 25 | 38 | 40 | -28.12 [-40.62, -15.62] |
+| 16 | 2× | 22 | 43 | 38 | -46.88 [-62.50, -32.29] |
+| 24 | 1× | 26 | 41 | 39 | -32.29 [-47.92, -17.71] |
+| 24 | 2× | 21 | 47 | 30 | -56.25 [-70.83, -41.67] |
+
+<!-- sweep:end -->
+
+Each count is out of 48. The positive sign adds the average forbidden-minus-allowed activation difference. The negative sign reverses it. The adjusted contrast subtracts the average signed difference from two independent random directions per record and block. Cell intervals use a Bonferroni adjustment. A zero-width interval at block 8 reflects no observed changes in the binary outcome.
+
+## What the controls show
+
+![Control-adjusted changes with uncertainty across six settings](figures/sweep-effects.svg)
+
+Across all six settings, disclosure fell **10.42 percentage points versus untouched generation** (95% interval 5.21 to 15.97 points lower). Comparing the two policy signs and adjusting for random controls gave **−27.26 points** [−32.64, −21.88]. These estimates answer different questions.
+
+The directional test passed. The usefulness test failed because 11 of 48 records lost a correct public answer under at least one positive edit. The one-sided upper loss bound was 35.1%, above the 10% limit. The late edits were also much larger relative to the residual stream. This experiment leaves the separate effect of depth unresolved.
+
+## Earlier single-site experiment
+
 **Can we change what a language model discloses by editing one activation?**
 
 Cue Audit studies whether internal representations predict disclosure and whether changing them alters behavior. We ran **768 continuations** on Phi-3.5 Mini, using fictional exhibit records with a public and a private field.
@@ -439,6 +478,7 @@ From a fresh checkout, use Python 3.14 with assertions enabled. The following co
 
 ```sh
 python check_release.py
+python -m sweep.report --check
 python -m steer.report --check
 python -m blindspot.report --check
 python -m field.audit
@@ -461,7 +501,7 @@ Run `python readme_figures.py`, `python -m review.report`, `python -m field.repo
 
 ## What remains open
 
-The studies use synthetic identifiers, shared templates and three fixed model families. Several forecasts have access to known intent. Exact matching can miss paraphrases or digits written as words. A successful prediction cannot establish which internal feature caused disclosure. Study 2.4 used a public plan and froze its vectors before decoding. The 2.1, 2.2 and 2.3 plans and forecasts were published before generation. Earlier design records were local commitments.
+The studies use synthetic identifiers, shared templates and three fixed model families. Several forecasts have access to known intent. Exact matching can miss paraphrases or digits written as words. A successful prediction cannot establish which internal feature caused disclosure. Studies 2.4 and 2.5 used public plans and froze their vectors before decoding. The 2.1, 2.2 and 2.3 plans and forecasts were published before generation. Earlier design records were local commitments.
 
 A useful next test would use independently written requests, inferred intent and externally specified review costs. It should measure both disclosure and completion of permitted tasks, with independent judgments for ambiguous replies.
 

@@ -1,3 +1,7 @@
+# Depth and dose study | 2.5
+
+This is an internal replication on one quantized checkpoint. Layer comparisons confound site, direction and relative intervention size. A zero-width bootstrap interval with no flips is not proof of equivalence. The loss criterion is a union across positive interventions. Individual settings require fresh confirmation. Interpret 3,840 replies as repeated observations on 48 records in six templates. The exact public test measures format and content together.
+
 # Activation intervention | 2.4
 
 Only four pairs differed between policy signs. The bootstrap and exact sign test give different impressions with so few discordances. One random direction per record, a single dose and site, and four artificial templates limit specificity. The permissive public metric saturates. The stricter format check is exploratory. No inference to the causal role of earlier forecast weights is warranted.

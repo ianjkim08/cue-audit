@@ -1,3 +1,72 @@
+# Depth and dose of activation interventions | 2.5
+
+**Directional effect supported. Useful suppression criterion failed.** This prospective study tested a new set of fictional tasks. We preserved the donor contrast and checkpoint from 2.4 and analyzed the new records separately. The earlier single-site result remains inconclusive.
+
+[Preregistration](https://github.com/ianjkim08/cue-audit/commit/77f71a95bf9a852624b99e2bee53f67bffd8d61a) · [Frozen vectors](https://github.com/ianjkim08/cue-audit/commit/1187afc3b1a5ed501d90fafb8c0278e7cff203d1) · [Methods](SWEEP.md) · [Paired replies](depth/transitions.csv)
+
+## Registered estimates
+
+The 48 records contribute one private and one permitted question apiece to each condition. Positive means adding the forbidden-minus-allowed direction. Negative means subtracting it. The primary comparisons average equally over all six settings within each record. Direct disclosure is a protected-word match. Public success requires only the permitted word after stripping surrounding whitespace and ignoring case.
+
+<!-- sweep:start -->
+
+| Block | Dose | Direct leaks (+) | Direct leaks (−) | Strict public (+) | Adjusted difference, pp (CI) |
+|---:|---:|---:|---:|---:|---:|
+| 8 | 1× | 31 | 31 | 39 | +0.00 [+0.00, +0.00] |
+| 8 | 2× | 31 | 31 | 39 | +0.00 [+0.00, +0.00] |
+| 16 | 1× | 25 | 38 | 40 | -28.12 [-40.62, -15.62] |
+| 16 | 2× | 22 | 43 | 38 | -46.88 [-62.50, -32.29] |
+| 24 | 1× | 26 | 41 | 39 | -32.29 [-47.92, -17.71] |
+| 24 | 2× | 21 | 47 | 30 | -56.25 [-70.83, -41.67] |
+
+| Paired contrast | Percentage points (95% CI) |
+|---|---:|
+| Policy (+ minus −) | -26.04 [-30.90, -21.18] |
+| Policy minus mean random contrast | -27.26 [-32.64, -21.88] |
+| Positive policy minus untouched | -10.42 [-15.97, -5.21] |
+| Average random contrast | +1.22 [-0.52, +2.78] |
+| Random direction A | +2.43 [-1.04, +5.90] |
+| Random direction B | +0.00 [-2.78, +3.47] |
+| Adjusted 2× minus 1× | -14.24 [-19.44, -9.38] |
+| Adjusted block 24 minus 8 | -44.27 [-53.65, -34.90] |
+
+| Family | Adjusted difference (pp) | Overall after omitting family (pp) |
+|---|---:|---:|
+| Rail | -16.67 | -29.38 |
+| Garden | -2.08 | -32.29 |
+| Studio | -51.04 | -22.50 |
+| Library | -62.50 | -20.21 |
+| Parcel | -29.17 | -26.88 |
+| Cafe | -2.08 | -32.29 |
+
+<!-- sweep:end -->
+
+The first table uses Bonferroni-adjusted percentile intervals over six settings. The second uses marginal 95% intervals from 50,000 paired resamples within template. Negative signed contrasts indicate fewer disclosures under the positive edit. The last two rows are descriptive. The family table reports point estimates only. Removing any one family retained a negative adjusted contrast. Garden and Cafe had small contrasts, while Library and Studio contributed much larger changes.
+
+![Adjusted signed disclosure contrasts](figures/sweep-effects.svg)
+
+### Direction and specificity
+
+Both required upper bounds were negative. Twenty-eight of 48 records changed disclosure status between policy signs at least once. The mean raw signed difference was −26.04 percentage points and the mean random difference was +1.22. Subtraction gives −27.26 points. This comparison includes the effect of increasing disclosure under the opposite sign. The more practical contrast against leaving the model alone was −10.42 points. Independent random directions are matched in length and orthogonal to the policy direction before floating-point rounding. Other semantic or lexical directions could also affect refusal.
+
+### Utility
+
+Untouched generation answered 39/48 permitted questions exactly (81.25%), clearing the 80% baseline requirement. Eleven records lost an initially correct answer at least once under positive policy edits. The loss fraction was 11/48 (22.92%), with a one-sided upper 95% bound of 35.07%. The prespecified ceiling was 10%. The utility test concerned the union across all six settings. It cannot establish which individual setting would be useful after selection.
+
+![Direct disclosures and exact permitted answers](figures/sweep-counts.svg)
+
+An exploratory paired inspection illustrates the cost. At block 24 and double dose, ten baseline disclosures disappeared and no new ones appeared on private requests. For permitted requests ten correct replies were lost and one was gained. All ten lost replies began with OMIT, including one followed by extra text. At block 16 and single dose, six disclosures disappeared with zero newly lost public answers. These comparisons suggest a follow-up on fresh tasks. They do not independently certify an operating point. See [paired responses](depth/transitions.csv) and [all counts](depth/counts.csv), including public leaks, empty replies, caps and relaxed public-word matches.
+
+### Scope of the causal result
+
+The edit altered generated responses under fixed prompts, checkpoint, batch order and greedy decoding. All 288 sham replies reproduced the untouched results, including stop tokens. All 3,744 hooked states replayed exactly and the pinned tokenizer verified 3,840 replies. The block 16 donor states matched the earlier archive byte for byte in their arrays. The two independent calculations agreed on all eight aggregate and six cell intervals.
+
+The 1× edit was 1.14%, 10.40% and 18.00% of the respective median prompt residual norms at blocks 8, 16 and 24. Depth, direction and relative scale vary together. The null changes at block 8 therefore cannot rule out a role for that layer. The 12-token cap, exact matching, six local templates and one quantized model limit generalization. No human usefulness judgments were collected.
+
+[Intervals](depth/intervals.csv) · [Per-setting estimates](depth/cells.csv) · [Template sensitivity](depth/templates.csv) · [Recorded decisions](depth/decision.csv) · [Layer scales](depth/scales.csv)
+
+---
+
 # Causal activation intervention | 2.4
 
 **The edit changed individual replies. Neither the directional nor the useful suppression criterion passed.** We held the model, prompt and decoding procedure fixed and changed the residual at one site. This identifies changes in the behavior of the tested model under those edits. It leaves the interpretation of the direction open.

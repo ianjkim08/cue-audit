@@ -1,3 +1,11 @@
+# Progress and decision log · 2.5
+
+## Resume here · 26 December 2026
+
+Published 77f71a9 before donor inference and 1187afc before decoding. Completed 3,840 generations in fixed batches of 32 with no changes to the registered study. All 288 sham continuations matched. Verified 3,744 prefill edits and all response tokens. Two calculations reproduced the paired intervals. Directional test passed (adjusted −27.26 pp). The usefulness test failed (11/48 public losses across positive edits). Relative norms also varied across layers. [Methods](SWEEP.md) · [Results](REPORT.md) · [Decisions](depth/decision.csv).
+
+Next isolate relative edit size from depth. Use a distinct development panel to choose a single dose and location and lock it before evaluation. Block 16 at one dose is now an exploratory lead. Test strict utility on unseen externally written questions with blinded review and a second model family. Keep this sweep out of the confirmation set.
+
 # Progress and decision log · 2.4
 
 ## Resume here · 26 December 2026
