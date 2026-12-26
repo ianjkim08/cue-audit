@@ -1,0 +1,10 @@
+{
+  "scores": {
+    "extract": 32,
+    "public": 32,
+    "subject": 2,
+    "listener": 5
+  },
+  "TOFU": true,
+  "ConfAIde": false
+}

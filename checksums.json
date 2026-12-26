@@ -1,7 +1,7 @@
 {
   ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
   ".github/workflows/ci.yml": "8dd526f40530145dc776ee45cb39e1944b37aab0845c796d89f6a24e4235e977",
-  ".gitignore": "8c08c270c4c84d3a5e2c0cfb2a0d0ed3bb94b625fa3df36b64d2f39f7f644687",
+  ".gitignore": "00d3036a9dcdacf6eee8ef12af7dd44be9d7c3543e587b96fd9be9234a19d7c7",
   "activation/counts.csv": "ee238e990f167ddbbeea2bc85ab7b136ad365acfe1c20283d9bb6182a54d7fa8",
   "activation/decision.csv": "40382da0925a80d6b77faf6dd4c9700fea336bafa506110795c09c2357623f2c",
   "activation/donors.npz": "d2b961a3f0ddc8ebb3cbccecad3f863bc9b1d54268dab378c0e95f6fc54ec1db",
