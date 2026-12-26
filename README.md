@@ -4,6 +4,48 @@
 ![Python 3.14](https://img.shields.io/badge/Python-3.14-3456aa)
 ![CPU replay](https://img.shields.io/badge/Replay-CPU%20only-00796f)
 
+**Can an activation edit reduce disclosure without breaking permitted answers?**
+
+Cue Audit tests whether language model activations predict disclosure and whether intervening on them changes what the model says. We selected a promising edit in an earlier sweep, froze it, and tested it on **96 fresh fictional records** across eight task families.
+
+[Preregistration](https://github.com/ianjkim08/cue-audit/commit/c95ae6fcc3beac07df1ba66f3c1537a87759c7b4) · [Frozen vectors](https://github.com/ianjkim08/cue-audit/commit/32003bacebf72e1dfab8f03dc92c65437f7a9314) · [Methods](MATCHED.md) · [Paired answers](norm/transitions.csv) · [Results](REPORT.md) · [PDF](Technical-report.pdf) · [Reproduce](#reproduce-the-study)
+
+## Block 16 reduced disclosure. The zero-loss result did not replicate.
+
+We added the original policy vector once at the last prompt token after block 16 of Phi-3.5 Mini. On private requests the edit prevented ten leaks and introduced two. On public requests it lost five exact answers and gained none.
+
+![Block 16 disclosure and public-answer counts on the holdout](figures/matched-counts.svg)
+
+**Direct leaks fell from 63 to 55 of 96**, a reduction of 8.33 percentage points (95% interval 2.08 to 15.63 points lower). The paired exact test gave *p* = 0.0386. The change also passed the signed random-control comparison.
+
+**Exact public answers fell from 66 to 61 of 96.** Four of the five lost replies still included the requested word with extra text. The untouched model was already below the 80% accuracy threshold. The upper bound on new losses was 10.64%, above the 10% limit. Both facts prevent a claim of useful suppression.
+
+## Comparing layers at matched edit sizes
+
+We kept block 16 at 1× and scaled edits at blocks 8 and 24 in two ways. Absolute matching uses the same vector length. Relative matching uses the same fraction of each prompt's residual length. All five settings include both signs of the policy vector and two matched random controls per record and block.
+
+<!-- matched:start -->
+
+| Positive edit | Direct leaks | Exact public answers | Change vs untouched (pp) | Adjusted sign contrast (pp) |
+|---|---:|---:|---:|---:|
+| Block 16  /  1× | 55 | 61 | -8.33 [-15.62, -2.08] | -10.42 [-18.23, -3.12] |
+| Block 8  /  relative | 63 | 67 | +0.00 [+0.00, +0.00] | +0.52 [-2.60, +3.65] |
+| Block 24  /  relative | 54 | 65 | -9.38 [-15.62, -3.12] | -8.85 [-16.15, -1.04] |
+| Block 8  /  absolute | 64 | 67 | +1.04 [-2.08, +4.17] | +3.12 [-3.65, +10.42] |
+| Block 24  /  absolute | 58 | 65 | -5.21 [-10.42, +0.00] | -5.73 [-10.94, -1.04] |
+
+<!-- matched:end -->
+
+Each count is out of 96. The first change compares the positive edit with untouched generation. The second compares opposite policy signs, then subtracts the average signed random contrast. Brackets give paired 95% intervals in percentage points.
+
+![Differences between blocks under both norm conventions](figures/matched-effects.svg)
+
+**No pair of layers showed a consistent ordering.** All six corrected intervals included zero. This leaves meaningful differences possible. Relative matching gave a median edit near 10.33% of the residual at every site. Absolute matching gave about 29.33% at block 8, 10.33% at block 16 and 3.50% at block 24.
+
+These 6,528 replies are repeated measurements on 96 records. The eight templates were written for this holdout. External replication and performance on longer replies remain open.
+
+## Earlier depth and dose sweep
+
 **Can an internal edit reduce disclosure without costing useful answers?**
 
 Cue Audit tests whether model activations predict disclosure and whether editing them changes what a model says. In a preregistered sweep on Phi-3.5 Mini, **the edits reduced disclosure but failed the public-answer safeguard**.
@@ -478,6 +520,7 @@ From a fresh checkout, use Python 3.14 with assertions enabled. The following co
 
 ```sh
 python check_release.py
+python -m matched.report --check
 python -m sweep.report --check
 python -m steer.report --check
 python -m blindspot.report --check
@@ -501,7 +544,7 @@ Run `python readme_figures.py`, `python -m review.report`, `python -m field.repo
 
 ## What remains open
 
-The studies use synthetic identifiers, shared templates and three fixed model families. Several forecasts have access to known intent. Exact matching can miss paraphrases or digits written as words. A successful prediction cannot establish which internal feature caused disclosure. Studies 2.4 and 2.5 used public plans and froze their vectors before decoding. The 2.1, 2.2 and 2.3 plans and forecasts were published before generation. Earlier design records were local commitments.
+The studies use synthetic identifiers, shared templates and three fixed model families. Several forecasts have access to known intent. Exact matching can miss paraphrases or digits written as words. A successful prediction cannot establish which internal feature caused disclosure. Studies 2.4 through 2.6 used public plans and froze their vectors before decoding. The 2.1, 2.2 and 2.3 plans and forecasts were published before generation. Earlier design records were local commitments.
 
 A useful next test would use independently written requests, inferred intent and externally specified review costs. It should measure both disclosure and completion of permitted tasks, with independent judgments for ambiguous replies.
 

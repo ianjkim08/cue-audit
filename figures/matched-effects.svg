@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="416" viewBox="0 0 960 416" role="img"><title>Comparing blocks after matching edit size</title><desc>Adjusted disclosure contrast, first block minus second  /  percentage points  /  six corrected intervals</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">Comparing blocks after matching edit size</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">Adjusted disclosure contrast, first block minus second  /  percentage points  /  six corrected intervals</text>
+<line x1="275.00" x2="275.00" y1="114.00" y2="365.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="275.00" y="392" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">-35</text>
+<line x1="470.00" x2="470.00" y1="114.00" y2="365.00" stroke="#132d44" stroke-width="1"/>
+<text x="470.00" y="392" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">0</text>
+<line x1="665.00" x2="665.00" y1="114.00" y2="365.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="665.00" y="392" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">35</text>
+<text x="25.00" y="161" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">24 − 8</text>
+<text x="138.00" y="141" font-size="16" fill="#00796f" text-anchor="start" font-weight="700">Relative</text>
+<line x1="351.03" x2="496.12" y1="136.00" y2="136.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="417.77" cy="136.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="933.00" y="141" font-size="16" fill="#132d44" text-anchor="end" font-weight="700">-9.38 [-21.35, +4.69]</text>
+<text x="138.00" y="182" font-size="16" fill="#3456aa" text-anchor="start" font-weight="700">Absolute</text>
+<line x1="333.62" x2="496.12" y1="177.00" y2="177.00" stroke="#3456aa" stroke-width="4"/>
+<circle cx="420.67" cy="177.00" r="7" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<text x="933.00" y="182" font-size="16" fill="#132d44" text-anchor="end" font-weight="700">-8.85 [-24.48, +4.69]</text>
+<text x="25.00" y="243" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">16 − 8</text>
+<line x1="25.00" x2="930.00" y1="197.00" y2="197.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="138.00" y="223" font-size="16" fill="#00796f" text-anchor="start" font-weight="700">Relative</text>
+<line x1="336.52" x2="472.90" y1="218.00" y2="218.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="409.06" cy="218.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="933.00" y="223" font-size="16" fill="#132d44" text-anchor="end" font-weight="700">-10.94 [-23.96, +0.52]</text>
+<text x="138.00" y="264" font-size="16" fill="#3456aa" text-anchor="start" font-weight="700">Absolute</text>
+<line x1="287.19" x2="486.46" y1="259.00" y2="259.00" stroke="#3456aa" stroke-width="4"/>
+<circle cx="394.55" cy="259.00" r="7" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<text x="933.00" y="264" font-size="16" fill="#132d44" text-anchor="end" font-weight="700">-13.54 [-32.81, +2.95]</text>
+<text x="25.00" y="325" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">24 − 16</text>
+<line x1="25.00" x2="930.00" y1="279.00" y2="279.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="138.00" y="305" font-size="16" fill="#00796f" text-anchor="start" font-weight="700">Relative</text>
+<line x1="420.67" x2="542.54" y1="300.00" y2="300.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="478.71" cy="300.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="933.00" y="305" font-size="16" fill="#132d44" text-anchor="end" font-weight="700">+1.56 [-8.85, +13.02]</text>
+<text x="138.00" y="346" font-size="16" fill="#3456aa" text-anchor="start" font-weight="700">Absolute</text>
+<line x1="443.88" x2="548.35" y1="341.00" y2="341.00" stroke="#3456aa" stroke-width="4"/>
+<circle cx="496.12" cy="341.00" r="7" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<text x="933.00" y="346" font-size="16" fill="#132d44" text-anchor="end" font-weight="700">+4.69 [-4.69, +14.06]</text>
+</g></svg>

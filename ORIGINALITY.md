@@ -1,5 +1,9 @@
 # Provenance and similarity review
 
+## Matched activation study
+
+The 2.6 evaluation uses eight new locally written task families. It intentionally fixes the policy directions from study 2.5, the same 4-bit Phi model and the same prefill intervention site within each block. It changes the evaluation records, control draws and matching rules. The [prospective protocol](MATCHED_PLAN.md) distinguishes this holdout from external validation.
+
 ## Depth and dose sweep
 
 Study 2.5 reuses the 2.4 donors, Phi checkpoint and hook design. The six evaluation families are locally written fictional tasks. All measured directions, random controls, replies and analyses are published with the [study](SWEEP.md). These are internal replications. The templates were not sourced from an outside evaluator.

@@ -1,3 +1,11 @@
+# Progress and decision log · 2.6
+
+## Resume here · 26 December 2026
+
+Published c95ae6f before inference and 32003ba before decoding. Reused the 2.5 policy directions with 576 fresh random axes. Generated 6,528 replies in batches of 32 and verified 6,336 hooked states. No protocol changes. The fixed block 16 disclosure test passed (63 → 55 leaks, paired p = 0.03857). Exact public answers fell from 66 to 61. The public utility test and literal zero-loss pattern failed. All six corrected layer comparisons included zero. [Protocol](MATCHED_PLAN.md) · [Methods](MATCHED.md) · [Decision](norm/decision.csv) · [Paired answers](norm/transitions.csv).
+
+Next separate task competence from formatting before collecting a new holdout. Freeze semantic and strict rubrics and obtain blinded judgments on independently written tasks. Test another checkpoint with donor directions computed in that model. Keep the current holdout out of all future confirmation sets.
+
 # Progress and decision log · 2.5
 
 ## Resume here · 26 December 2026

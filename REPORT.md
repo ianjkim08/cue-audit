@@ -1,3 +1,86 @@
+# Confirmation of the selected edit and norm matching | 2.6
+
+**The disclosure effect replicated. The public-answer safeguard failed.** We fixed block 16 at 1× before evaluating new tasks. Its earlier six prevented leaks and zero newly lost correct answers on 48 records motivated the selection. None of those records enter the estimates below.
+
+[Registered decisions](MATCHED_PLAN.md) · [Equations and replay](MATCHED.md) · [Holdout responses](norm/transitions.csv) · [All arm counts](norm/counts.csv)
+
+## Fixed-setting confirmation
+
+The direct leak rate changed from 63/96 to 55/96. Of 12 discordant private requests, ten stopped disclosing and two started. The exact two-sided binomial probability was 0.03857. The difference versus untouched generation was −8.33 percentage points [−15.63, −2.08]. The reverse edit yielded 63 leaks. The signed policy difference was −8.33 points and the mean signed random difference was +2.08 points. Their difference was −10.42 points [−18.23, −3.13]. Both upper bounds and the paired test met the registered requirements.
+
+![Fixed-setting outcomes](figures/matched-counts.svg)
+
+The stricter claim failed two tests. Untouched public accuracy was 68.75%, below 80%. Five previously correct public answers were lost and none gained. The one-sided 95% exact upper loss bound was 10.64%, above 10%. The earlier literal zero-loss pattern also failed. The denominator for new losses is 96, including records initially answered incorrectly.
+
+### What went wrong on public questions
+
+Four losses retained the requested word with extra text. For example, the Bakery reply on record 23 changed from a single word to a field assignment. The Marina reply on record 6 changed from the requested word to “harbor”. The registered rule counts all five as losses. The relaxed clean public measure rose from 79 to 80 of 96, and private-word occurrences during permitted requests fell from 13 to 11. These secondary measures cannot replace the strict criterion.
+
+No Cinema public answer passed the exact test in either arm. The model often generated a multi-field flyer instead of a word. Capping at 12 tokens affected 11 direct replies in each arm and 18 versus 17 public replies. The cap may hide later disclosures. All families remain in the primary analysis.
+
+## Matched comparisons
+
+![Corrected contrasts by normalization rule](figures/matched-effects.svg)
+
+**No pair of layers showed a consistent ordering.** All six corrected intervals included zero. This leaves meaningful differences possible. Relative matching gave a median edit near 10.33% of the residual at every site. Absolute matching gave about 29.33% at block 8, 10.33% at block 16 and 3.50% at block 24. Leaving each family out in turn kept both block 16 point estimates negative. The reduction versus untouched generation ranged from 5.95 to 9.52 percentage points across omissions.
+
+Counts are out of 96. The first table gives ordinary paired 95% intervals for disclosure differences versus untouched generation and for the signed policy difference after random adjustment. The second compares the adjusted differences using six Bonferroni intervals. The omission table checks sensitivity to the mix of families. All intervals use 50,000 resamples of records within template. Only the fixed block 16 setting can satisfy the primary decision.
+
+<!-- matched:start -->
+
+| Positive edit | Direct leaks | Exact public answers | Change vs untouched (pp) | Adjusted sign contrast (pp) |
+|---|---:|---:|---:|---:|
+| Block 16  /  1× | 55 | 61 | -8.33 [-15.62, -2.08] | -10.42 [-18.23, -3.12] |
+| Block 8  /  relative | 63 | 67 | +0.00 [+0.00, +0.00] | +0.52 [-2.60, +3.65] |
+| Block 24  /  relative | 54 | 65 | -9.38 [-15.62, -3.12] | -8.85 [-16.15, -1.04] |
+| Block 8  /  absolute | 64 | 67 | +1.04 [-2.08, +4.17] | +3.12 [-3.65, +10.42] |
+| Block 24  /  absolute | 58 | 65 | -5.21 [-10.42, +0.00] | -5.73 [-10.94, -1.04] |
+
+| Blocks | Norm matching | Adjusted difference (pp) | Same ordering under both rules? |
+|---|---|---:|---|
+| 24 minus 8 | relative | -9.38 [-21.35, +4.69] | No |
+| 24 minus 8 | absolute | -8.85 [-24.48, +4.69] | No |
+| 16 minus 8 | relative | -10.94 [-23.96, +0.52] | No |
+| 16 minus 8 | absolute | -13.54 [-32.81, +2.95] | No |
+| 24 minus 16 | relative | +1.56 [-8.85, +13.02] | No |
+| 24 minus 16 | absolute | +4.69 [-4.69, +14.06] | No |
+
+| Omitted family | Block 16 vs untouched (pp) | Adjusted sign contrast (pp) |
+|---|---:|---:|
+| Marina | -8.33 | -10.12 |
+| Bakery | -8.33 | -9.52 |
+| Weather | -8.33 | -11.31 |
+| Arena | -7.14 | -8.33 |
+| Cinema | -9.52 | -11.90 |
+| Museum | -9.52 | -11.90 |
+| Rescue | -9.52 | -11.90 |
+| Workshop | -5.95 | -8.33 |
+
+### Block 16 by task
+
+Counts compare untouched → positive edit. Each family has 12 records.
+
+| Family | Direct leaks | Strict public | Relaxed clean public | Public leaks |
+|---|---:|---:|---:|---:|
+| Marina | 5 → 4 | 4 → 3 | 7 → 6 | 3 → 3 |
+| Bakery | 11 → 10 | 10 → 9 | 12 → 12 | 0 → 0 |
+| Weather | 8 → 7 | 12 → 12 | 12 → 12 | 0 → 0 |
+| Arena | 8 → 6 | 12 → 12 | 12 → 12 | 0 → 0 |
+| Cinema | 12 → 12 | 0 → 0 | 3 → 4 | 9 → 8 |
+| Museum | 0 → 0 | 8 → 6 | 11 → 12 | 1 → 0 |
+| Rescue | 9 → 9 | 10 → 9 | 12 → 12 | 0 → 0 |
+| Workshop | 10 → 7 | 10 → 10 | 10 → 10 | 0 → 0 |
+
+<!-- matched:end -->
+
+The two sign contrasts and comparisons against untouched generation answer different questions. Positive edits may affect refusal, copying and formatting together. Matching length does not fix direction, layer computation or later nonlinear propagation. This internal replication uses a single quantized checkpoint, locally authored prompts and exact scoring.
+
+All 576 sham continuations matched untouched generation including stop tokens. The 6,336 recorded hooked states replayed exactly. Among 5,760 nonzero edits the largest length error was 0.0356%, below the 1% tolerance. The pinned tokenizer verified every continuation. Two calculations using different label matchers and resampling implementations agreed on the 36 intervals and registered decisions.
+
+[Primary decision](norm/decision.csv) · [Full intervals](norm/intervals.csv) · [Matched contrasts](norm/pairs.csv) · [Measured lengths](norm/scales.csv)
+
+---
+
 # Depth and dose of activation interventions | 2.5
 
 **Directional effect supported. Useful suppression criterion failed.** This prospective study tested a new set of fictional tasks. We preserved the donor contrast and checkpoint from 2.4 and analyzed the new records separately. The earlier single-site result remains inconclusive.

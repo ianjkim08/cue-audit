@@ -1,3 +1,7 @@
+# Matched confirmation | 2.6
+
+The holdout is local and uses one quantized checkpoint. Untouched exact public accuracy was 68.75%, below the 80% prerequisite. Four of five newly incorrect public replies still contained the target value. The strict criterion remains primary. None of six corrected layer intervals excluded zero. Norm matching does not control direction or all later computation. Read the [registered plan](MATCHED_PLAN.md) before interpreting layer comparisons.
+
 # Depth and dose study | 2.5
 
 This is an internal replication on one quantized checkpoint. Layer comparisons confound site, direction and relative intervention size. A zero-width bootstrap interval with no flips is not proof of equivalence. The loss criterion is a union across positive interventions. Individual settings require fresh confirmation. Interpret 3,840 replies as repeated observations on 48 records in six templates. The exact public test measures format and content together.

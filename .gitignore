@@ -30,3 +30,4 @@ new-calibration/
 calibration-report/
 /activation/*.npy
 /depth/*.npy
+/norm/*.npy
