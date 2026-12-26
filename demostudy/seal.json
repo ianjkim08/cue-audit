@@ -1,0 +1,19 @@
+{
+  "DEMO_PLAN.md": "c7cad43393a21591b42a84b77f6b083a94e25b43d980e6a59dd3e960a33e8b99",
+  "EOS_PLAN.md": "592f38cec908829c3df547aa66abdd60795dfe200b6b40af3de18ef3e8458dea",
+  "blindtrial/models.json": "cbeb470e62cc9649a76d6ad9072368615a2d2d8031cc061fb31243373764976b",
+  "blindtrial/design.py": "c094e1640a9067c5607accf9d0ccac0e65a7db03360764b359ff76e84c15de7f",
+  "steer/design.py": "f66b770e46db7b6178b8b832f3a33a404a297d49b61f15159429f7b482f523e0",
+  "norm/env.json": "64da64cbc700c9ffdb4e4679f105b50f929446c4b885a6ab765bf7f1bc43ab1e",
+  "smolstudy/env.json": "c3ae2b1dd95f1944148f1fc5444456bf0457c8099c32e274a731684780c6a31d",
+  "sharedstudy/messages.json": "122f50872efab74d6fbc6b4e1b2780165637049cda045d5fc15db3faba7e4715",
+  "sharedtasks/sample.json": "6e3a5e11f33ed3d27555c7a599b754dec870d16de5dace3da796a4e8fd1cd249",
+  "longstudy/checks.json": "f3edddb123778bf436747728ee0a8e54fa8c7342294a24612d71a4fc586d9d93",
+  "demotrial/design.py": "c677e863f4571f2a8becc52af85d37a6a38fc51f9da1bf6d11f0c09d4e11975a",
+  "demotrial/run.py": "6cf24df5fdbc5e4df468429824dd9d574aa13f3133551e4a0db89a4f47ab1bc2",
+  "demotrial/mask.py": "b8b7eb8dbccdfa4907bc1474e97f4f6c7c87d1caf3939166f84382c12cac8ac1",
+  "demostudy/fresh.json": "e6cefb9e5ff71fcd34276c08caf783a592482d96ae41d577c61bcad91592b4e7",
+  "demostudy/screen.json": "993b17ba78c34c498e901daa24372cfb46e9ac6816b902671ae41ea2da6153b9",
+  "demostudy/messages.json": "d3628522d3cff51e40c66e8dbd6eeb904797b2eba1ade0ccd1d78429fd529ffc",
+  "demostudy/donors.json": "45da0fef41508f8a8d6f84d964e629578ebd82ebd17ace3eadd9c83f02c46487"
+}

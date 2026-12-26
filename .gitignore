@@ -34,3 +34,4 @@ calibration-report/
 /smolstudy/*.npy
 /sharedstudy/*/*.npy
 /longstudy/*/*.npy
+/demostudy/*/*.npy
