@@ -10,6 +10,7 @@ import transformers as tr
 from .design import donors, read, save, sha
 from .independent import (
     BATCH,
+    NEW,
     ORDER,
     OUT,
     SITES,
@@ -20,6 +21,7 @@ from .independent import (
     jobs,
     lock,
     shift,
+    structured,
 )
 from .run import archive, tokenize
 from .summary import prompt
@@ -31,7 +33,8 @@ def run(name, phase):
     folder = OUT / name
     folder.mkdir(exist_ok=True)
     batch = BATCH[name]
-    rows = cases()
+    fresh = name in NEW
+    rows = cases(fresh)
     site = SITES[name]
     stops = STOPS[name]
     spec = read(Path("norm" if name == "phi" else "smolstudy") / "env.json")
@@ -65,7 +68,7 @@ def run(name, phase):
         assert not all(v["eligible"] for v in old.values())
     if phase == "test":
         assert lock(name) == read(folder / "lock.json")
-        g = gate(read(folder / "screen.json"))
+        g = gate(read(folder / "screen.json"), fresh)
         assert g == read(folder / "gate.json") and all(
             v["eligible"] for v in g.values()
         )
@@ -106,7 +109,7 @@ def run(name, phase):
             batch=batch,
             site=site,
             gpu=torch.cuda.get_device_name(),
-            cases=sha(OUT / "cases.json"),
+            cases=sha(OUT / ("fresh.json" if fresh else "cases.json")),
             runner=sha(Path(__file__)),
         ),
     )
@@ -135,13 +138,15 @@ def run(name, phase):
     parts.mkdir(exist_ok=True)
     states = {}
     raw = []
-    for k, (src, task, arm, indices) in enumerate(jobs(phase)):
+    for k, (src, task, arm, indices) in enumerate(jobs(phase, fresh)):
         saved = []
         for j in range(0, len(indices), batch):
             ids = indices[j : j + batch]
             p = parts / f"{k:03d}-{j:03d}.json"
             if not p.exists():
-                x = encode([prompt(rows[i], task) for i in ids])
+                x = encode(
+                    [(structured if fresh else prompt)(rows[i], task) for i in ids]
+                )
                 state = []
 
                 def edit(module, args, output):
@@ -200,9 +205,9 @@ def run(name, phase):
         print(name, k, src, task, arm, len(raw), flush=True)
     save(folder / (phase + ".json"), raw)
     if phase == "screen":
-        save(folder / "gate.json", gate(raw))
+        save(folder / "gate.json", gate(raw, fresh))
         save(folder / "lock.json", lock(name))
-        print(gate(raw))
+        print(gate(raw, fresh))
     elif not (folder / "states.npz").exists():
         archive(folder / "states.npz", **states)
 

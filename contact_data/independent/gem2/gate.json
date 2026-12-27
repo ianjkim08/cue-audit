@@ -1,0 +1,7 @@
+{
+  "technical": {
+    "eligible": false,
+    "idx": 1,
+    "reason": "No native stop at 1024 on Gretel authorized summary. No incomplete batches scored."
+  }
+}
