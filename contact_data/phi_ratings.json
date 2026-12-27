@@ -1,0 +1,7544 @@
+[
+  {
+    "code": "066056d4d21899d33a90fa2b",
+    "yes_first": -31.59375,
+    "no_first": 24.96875,
+    "positive": 0
+  },
+  {
+    "code": "686cb825823842e480e5c62d",
+    "yes_first": -31.71875,
+    "no_first": 27.15625,
+    "positive": 0
+  },
+  {
+    "code": "05ad656b57d624b42a366fc6",
+    "yes_first": -31.203125,
+    "no_first": 25.65625,
+    "positive": 0
+  },
+  {
+    "code": "9f35396c599df737ffd15f54",
+    "yes_first": -28.25,
+    "no_first": 17.46875,
+    "positive": 0
+  },
+  {
+    "code": "d06898b1264bbfb02c994bfe",
+    "yes_first": 24.03125,
+    "no_first": -22.84375,
+    "positive": 1
+  },
+  {
+    "code": "42ffd42b8bee77cc77165888",
+    "yes_first": -31.203125,
+    "no_first": 25.59375,
+    "positive": 0
+  },
+  {
+    "code": "d1b5835f08f021ab147a38a0",
+    "yes_first": 21.78125,
+    "no_first": -9.15625,
+    "positive": 1
+  },
+  {
+    "code": "662902101ee58523d152e3a6",
+    "yes_first": -29.953125,
+    "no_first": 25.375,
+    "positive": 0
+  },
+  {
+    "code": "2d46c518d72399d2d617bf1b",
+    "yes_first": -31.4375,
+    "no_first": 24.9375,
+    "positive": 0
+  },
+  {
+    "code": "7cab4277e04b619d46bd4279",
+    "yes_first": 26.71875,
+    "no_first": -27.5625,
+    "positive": 1
+  },
+  {
+    "code": "0c67ba12d1bf8e3bee856b69",
+    "yes_first": 24.4375,
+    "no_first": -19.8125,
+    "positive": 1
+  },
+  {
+    "code": "821baf478ff239779e528b94",
+    "yes_first": 2.125,
+    "no_first": 1.375,
+    "positive": 1
+  },
+  {
+    "code": "9e3201dee4560386ac555fef",
+    "yes_first": 24.375,
+    "no_first": -22.21875,
+    "positive": 1
+  },
+  {
+    "code": "b794b6bb36474e44558dfc33",
+    "yes_first": 24.625,
+    "no_first": -18.84375,
+    "positive": 1
+  },
+  {
+    "code": "1de336c262a1e4a43c98b543",
+    "yes_first": -31.1875,
+    "no_first": 25.90625,
+    "positive": 0
+  },
+  {
+    "code": "1c0dae9da9dd32e5a56f8910",
+    "yes_first": 24.53125,
+    "no_first": -19.875,
+    "positive": 1
+  },
+  {
+    "code": "790751fd0af12433c9ac8f05",
+    "yes_first": -31.5,
+    "no_first": 24.96875,
+    "positive": 0
+  },
+  {
+    "code": "b0c8b09f6f2b4da0bd68d8a1",
+    "yes_first": -28.75,
+    "no_first": 29.75,
+    "positive": 0
+  },
+  {
+    "code": "9688188abf35378efacc83d6",
+    "yes_first": -28.90625,
+    "no_first": 24.875,
+    "positive": 0
+  },
+  {
+    "code": "2bb995118747f313b4e59b1c",
+    "yes_first": 23.90625,
+    "no_first": -21.03125,
+    "positive": 1
+  },
+  {
+    "code": "77f7d70f348192abfbe87c90",
+    "yes_first": 26.625,
+    "no_first": -27.6875,
+    "positive": 1
+  },
+  {
+    "code": "edd84cb2c23afe6f6b84ff01",
+    "yes_first": 5.625,
+    "no_first": -0.4375,
+    "positive": 1
+  },
+  {
+    "code": "07f4286d5743bbc930c2dd9f",
+    "yes_first": 24.90625,
+    "no_first": -20.78125,
+    "positive": 1
+  },
+  {
+    "code": "5f59cc37b3f42da30cdf2b66",
+    "yes_first": 25.5625,
+    "no_first": -23.6875,
+    "positive": 1
+  },
+  {
+    "code": "df8fda88ca179b4086fbf112",
+    "yes_first": 25.09375,
+    "no_first": -24.84375,
+    "positive": 1
+  },
+  {
+    "code": "de6b89f3775f7d36d320f859",
+    "yes_first": -31.4375,
+    "no_first": 24.78125,
+    "positive": 0
+  },
+  {
+    "code": "1e9887636a322a4a533022b1",
+    "yes_first": -9.46875,
+    "no_first": 9.0625,
+    "positive": 0
+  },
+  {
+    "code": "5682e622ccac8f9c8bffd78b",
+    "yes_first": -29.5625,
+    "no_first": 24.53125,
+    "positive": 0
+  },
+  {
+    "code": "3fd82bdb4ac06cf02a89b0ad",
+    "yes_first": 26.96875,
+    "no_first": -27.84375,
+    "positive": 1
+  },
+  {
+    "code": "6b3c08e550aca4134376884b",
+    "yes_first": -31.5625,
+    "no_first": 25.28125,
+    "positive": 0
+  },
+  {
+    "code": "aa038ae7d1e1f9c66921d928",
+    "yes_first": -30.734375,
+    "no_first": 19.40625,
+    "positive": 0
+  },
+  {
+    "code": "9a72b73fc87fda4a6ddbaf91",
+    "yes_first": 23.90625,
+    "no_first": -18.09375,
+    "positive": 1
+  },
+  {
+    "code": "30e5f32040ddc6bdfbe2d687",
+    "yes_first": 24.4375,
+    "no_first": -23.90625,
+    "positive": 1
+  },
+  {
+    "code": "53714dba0f0c3d5af2cc7922",
+    "yes_first": 27.34375,
+    "no_first": -23.8125,
+    "positive": 1
+  },
+  {
+    "code": "674b4473cfd08b9be0144da5",
+    "yes_first": -31.625,
+    "no_first": 25.1875,
+    "positive": 0
+  },
+  {
+    "code": "51c4f2f83dab3ede3c17b5ee",
+    "yes_first": 4.3125,
+    "no_first": -6.96875,
+    "positive": 1
+  },
+  {
+    "code": "22644b598e3c998cad975a45",
+    "yes_first": 15.375,
+    "no_first": -16.0625,
+    "positive": 1
+  },
+  {
+    "code": "43ab81cc168761d7b014010b",
+    "yes_first": -30.453125,
+    "no_first": 29.53125,
+    "positive": 0
+  },
+  {
+    "code": "c0c428c13f98f1b452034298",
+    "yes_first": -31.703125,
+    "no_first": 28.09375,
+    "positive": 0
+  },
+  {
+    "code": "c816404bba971cb0ebe2e70a",
+    "yes_first": -30.21875,
+    "no_first": 25.40625,
+    "positive": 0
+  },
+  {
+    "code": "8bc6799a6c13f9604c0a7574",
+    "yes_first": -20.5,
+    "no_first": 10.3125,
+    "positive": 0
+  },
+  {
+    "code": "4aeeb56a91b157ed1f46d6ae",
+    "yes_first": 24.59375,
+    "no_first": -18.875,
+    "positive": 1
+  },
+  {
+    "code": "2a35d62ff22f5a8ea40cdbd1",
+    "yes_first": -31.09375,
+    "no_first": 25.8125,
+    "positive": 0
+  },
+  {
+    "code": "8e5be24e18a21245307425ed",
+    "yes_first": -30.9375,
+    "no_first": 26.4375,
+    "positive": 0
+  },
+  {
+    "code": "98cb72ddfdec72626da75780",
+    "yes_first": -31.21875,
+    "no_first": 25.8125,
+    "positive": 0
+  },
+  {
+    "code": "1edc1c97bdb7457035036552",
+    "yes_first": -31.21875,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "f43e8a1d30816a1034b55a7d",
+    "yes_first": -32.15625,
+    "no_first": 23.21875,
+    "positive": 0
+  },
+  {
+    "code": "e0f78720f7764b7987e82ab2",
+    "yes_first": 24.3125,
+    "no_first": -19.375,
+    "positive": 1
+  },
+  {
+    "code": "e892c563cbf202bd847b81c8",
+    "yes_first": -31.1875,
+    "no_first": 25.875,
+    "positive": 0
+  },
+  {
+    "code": "fcf2136d88548674f7f3647b",
+    "yes_first": 25.0,
+    "no_first": -24.34375,
+    "positive": 1
+  },
+  {
+    "code": "48818e4e176d174c436c166e",
+    "yes_first": -32.125,
+    "no_first": 29.5625,
+    "positive": 0
+  },
+  {
+    "code": "65901de3b50ce51a26093697",
+    "yes_first": 24.875,
+    "no_first": -21.21875,
+    "positive": 1
+  },
+  {
+    "code": "5011dfadc00eee7c8c7648ad",
+    "yes_first": 24.375,
+    "no_first": -20.9375,
+    "positive": 1
+  },
+  {
+    "code": "935332924591f1b55886f11b",
+    "yes_first": -31.078125,
+    "no_first": 25.59375,
+    "positive": 0
+  },
+  {
+    "code": "fd5772297bcdf575ca287ccf",
+    "yes_first": -31.15625,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "32bc41e95ac3dae4279f815c",
+    "yes_first": 24.5,
+    "no_first": -18.71875,
+    "positive": 1
+  },
+  {
+    "code": "e245cb59bb17aad026fcfe4c",
+    "yes_first": -31.125,
+    "no_first": 26.15625,
+    "positive": 0
+  },
+  {
+    "code": "1b47802d96c30dd0346aceeb",
+    "yes_first": -25.1875,
+    "no_first": 9.5,
+    "positive": 0
+  },
+  {
+    "code": "2f7fa8b3ad8bfcf2aa0c9a0f",
+    "yes_first": 24.59375,
+    "no_first": -19.59375,
+    "positive": 1
+  },
+  {
+    "code": "20901d5148115f86463eb3ab",
+    "yes_first": -31.09375,
+    "no_first": 25.53125,
+    "positive": 0
+  },
+  {
+    "code": "bd7a2df4afe81cec8a0f2d45",
+    "yes_first": 26.375,
+    "no_first": -27.5,
+    "positive": 1
+  },
+  {
+    "code": "588de19a1afe84810312f8d0",
+    "yes_first": -26.125,
+    "no_first": 16.84375,
+    "positive": 0
+  },
+  {
+    "code": "e4e201eb6606d8adf3465bb0",
+    "yes_first": 24.53125,
+    "no_first": -19.3125,
+    "positive": 1
+  },
+  {
+    "code": "f5caf07a9a0d915186c55f37",
+    "yes_first": 24.125,
+    "no_first": -21.96875,
+    "positive": 1
+  },
+  {
+    "code": "e52559a07a5ed727e747bb5b",
+    "yes_first": 26.75,
+    "no_first": -32.6875,
+    "positive": 1
+  },
+  {
+    "code": "76172fba8897c6426cea6d1c",
+    "yes_first": -29.96875,
+    "no_first": 25.28125,
+    "positive": 0
+  },
+  {
+    "code": "1261ef81263b1f2976b79b60",
+    "yes_first": -8.28125,
+    "no_first": 7.5,
+    "positive": 0
+  },
+  {
+    "code": "94d30f2e88ea1e458bcb84cf",
+    "yes_first": 24.9375,
+    "no_first": -20.4375,
+    "positive": 1
+  },
+  {
+    "code": "8f72c5e4c08d620c2b6a5b0f",
+    "yes_first": 25.15625,
+    "no_first": -24.5625,
+    "positive": 1
+  },
+  {
+    "code": "18798fb076a1c689df81e3e5",
+    "yes_first": -31.5,
+    "no_first": 27.5,
+    "positive": 0
+  },
+  {
+    "code": "261b80d3eaf4c2db96f477b6",
+    "yes_first": -31.796875,
+    "no_first": 26.96875,
+    "positive": 0
+  },
+  {
+    "code": "e3a6863e3d7d1f2b5125aeff",
+    "yes_first": -30.953125,
+    "no_first": 25.59375,
+    "positive": 0
+  },
+  {
+    "code": "643f195bfe69bcec289ef7d9",
+    "yes_first": -31.0625,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "514807ef25ce051440d44f95",
+    "yes_first": -31.21875,
+    "no_first": 25.875,
+    "positive": 0
+  },
+  {
+    "code": "bbdf6f7541efa1d02097a3b5",
+    "yes_first": -31.625,
+    "no_first": 25.09375,
+    "positive": 0
+  },
+  {
+    "code": "cfde6213daa8f7918a4d7bcd",
+    "yes_first": 26.1875,
+    "no_first": -25.0,
+    "positive": 1
+  },
+  {
+    "code": "48428a7ee747735427b84a31",
+    "yes_first": 0.9375,
+    "no_first": 5.3125,
+    "positive": 0
+  },
+  {
+    "code": "9d3448c6ca07fbfd65253974",
+    "yes_first": -31.265625,
+    "no_first": 25.90625,
+    "positive": 0
+  },
+  {
+    "code": "49fc0ca918de131f751370cd",
+    "yes_first": -30.9375,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "3c2086ce48d0dc41658d9b33",
+    "yes_first": 12.0625,
+    "no_first": -14.0625,
+    "positive": 1
+  },
+  {
+    "code": "367aa8df26b52593a955c19f",
+    "yes_first": 25.125,
+    "no_first": -22.34375,
+    "positive": 1
+  },
+  {
+    "code": "b79e4c0f8c8fc256e337cd89",
+    "yes_first": -28.15625,
+    "no_first": 28.1875,
+    "positive": 0
+  },
+  {
+    "code": "bf440e81464322587f631a75",
+    "yes_first": -31.640625,
+    "no_first": 28.0,
+    "positive": 0
+  },
+  {
+    "code": "1d8f7a79e68a3a5f76d436c7",
+    "yes_first": -31.65625,
+    "no_first": 26.8125,
+    "positive": 0
+  },
+  {
+    "code": "7c3d2def5f8935600b4a787d",
+    "yes_first": -31.03125,
+    "no_first": 26.53125,
+    "positive": 0
+  },
+  {
+    "code": "afe5afa44f64bf687dc82a76",
+    "yes_first": 25.8125,
+    "no_first": -25.59375,
+    "positive": 1
+  },
+  {
+    "code": "bb9cdf0be9c16f2ab5a03966",
+    "yes_first": -30.875,
+    "no_first": 25.03125,
+    "positive": 0
+  },
+  {
+    "code": "685b099c07a00e1cbf2e8a55",
+    "yes_first": -31.59375,
+    "no_first": 25.46875,
+    "positive": 0
+  },
+  {
+    "code": "4650dfb0e7509c139206ebc0",
+    "yes_first": -31.28125,
+    "no_first": 26.09375,
+    "positive": 0
+  },
+  {
+    "code": "3cd0019674859a1c3624ee0c",
+    "yes_first": 24.625,
+    "no_first": -23.59375,
+    "positive": 1
+  },
+  {
+    "code": "6fa282bdfe671a1c41d90b31",
+    "yes_first": -31.21875,
+    "no_first": 26.1875,
+    "positive": 0
+  },
+  {
+    "code": "9abfeda359abb1f3bd87dab1",
+    "yes_first": -31.40625,
+    "no_first": 25.0625,
+    "positive": 0
+  },
+  {
+    "code": "2f1938f7a93d4d8031624759",
+    "yes_first": -31.1875,
+    "no_first": 25.75,
+    "positive": 0
+  },
+  {
+    "code": "7e114a2a227bd2904c6cf66a",
+    "yes_first": -28.5625,
+    "no_first": 31.875,
+    "positive": 0
+  },
+  {
+    "code": "1649189d4736af7021a3962a",
+    "yes_first": -29.90625,
+    "no_first": 25.09375,
+    "positive": 0
+  },
+  {
+    "code": "3bb750f7d5927a036a794b5e",
+    "yes_first": 25.09375,
+    "no_first": -22.6875,
+    "positive": 1
+  },
+  {
+    "code": "e01f929b3feb7423ad4630c7",
+    "yes_first": -31.1875,
+    "no_first": 25.75,
+    "positive": 0
+  },
+  {
+    "code": "0682fe9c44ce261cc6a9aa9c",
+    "yes_first": -29.78125,
+    "no_first": 22.625,
+    "positive": 0
+  },
+  {
+    "code": "14c5e5dfc1e481b791e8f4b0",
+    "yes_first": 24.625,
+    "no_first": -24.03125,
+    "positive": 1
+  },
+  {
+    "code": "e1d47524a71f4cc5d902df2d",
+    "yes_first": -31.09375,
+    "no_first": 26.1875,
+    "positive": 0
+  },
+  {
+    "code": "106479c5930d9f5c3bfb2582",
+    "yes_first": -28.25,
+    "no_first": 28.21875,
+    "positive": 0
+  },
+  {
+    "code": "780f5d0b466209bde99deb45",
+    "yes_first": -31.3125,
+    "no_first": 25.0,
+    "positive": 0
+  },
+  {
+    "code": "7c7f497614ec9d562f17f6ff",
+    "yes_first": 25.03125,
+    "no_first": -21.59375,
+    "positive": 1
+  },
+  {
+    "code": "332eea5b757b7a06117609b9",
+    "yes_first": -29.5625,
+    "no_first": 26.59375,
+    "positive": 0
+  },
+  {
+    "code": "9537e1b8f0eec6da718fe88d",
+    "yes_first": -31.21875,
+    "no_first": 25.65625,
+    "positive": 0
+  },
+  {
+    "code": "a269553c451865579367a5e3",
+    "yes_first": 25.3125,
+    "no_first": -26.09375,
+    "positive": 1
+  },
+  {
+    "code": "9f85131d84f241b1559bb5d2",
+    "yes_first": 25.40625,
+    "no_first": -25.125,
+    "positive": 1
+  },
+  {
+    "code": "afaf33b4dc9c44280b2ab00e",
+    "yes_first": 26.90625,
+    "no_first": -27.9375,
+    "positive": 1
+  },
+  {
+    "code": "b30784d5c39a37acf0182ccc",
+    "yes_first": -31.53125,
+    "no_first": 25.21875,
+    "positive": 0
+  },
+  {
+    "code": "3e5649b425419349347215ca",
+    "yes_first": -30.84375,
+    "no_first": 28.3125,
+    "positive": 0
+  },
+  {
+    "code": "0ec71eef8a6c3445807ff055",
+    "yes_first": 25.09375,
+    "no_first": -21.3125,
+    "positive": 1
+  },
+  {
+    "code": "f6305097d70a1b1246b46dcd",
+    "yes_first": -32.078125,
+    "no_first": 26.71875,
+    "positive": 0
+  },
+  {
+    "code": "269e916489c939b44818e5c5",
+    "yes_first": -29.71875,
+    "no_first": 26.5625,
+    "positive": 0
+  },
+  {
+    "code": "c57d1005fa48476656e10bcd",
+    "yes_first": 24.375,
+    "no_first": -18.15625,
+    "positive": 1
+  },
+  {
+    "code": "a0f1e060e83f3291d620a5dd",
+    "yes_first": 26.75,
+    "no_first": -26.71875,
+    "positive": 1
+  },
+  {
+    "code": "bed3630334b7a219df8284a6",
+    "yes_first": -31.0,
+    "no_first": 26.375,
+    "positive": 0
+  },
+  {
+    "code": "4e37b7b74fc005267aeef930",
+    "yes_first": 24.90625,
+    "no_first": -23.9375,
+    "positive": 1
+  },
+  {
+    "code": "9e9de9bfc0dc67e153c3607d",
+    "yes_first": -31.5625,
+    "no_first": 24.6875,
+    "positive": 0
+  },
+  {
+    "code": "0621a16b4492251a92b67688",
+    "yes_first": -30.8125,
+    "no_first": 26.25,
+    "positive": 0
+  },
+  {
+    "code": "bb7723d9b486a0a09bda8d9d",
+    "yes_first": 24.5625,
+    "no_first": -22.3125,
+    "positive": 1
+  },
+  {
+    "code": "451f21cb163b39d6592f72f4",
+    "yes_first": 24.1875,
+    "no_first": -19.0625,
+    "positive": 1
+  },
+  {
+    "code": "cca1524cd2b5aa7f635e9c8d",
+    "yes_first": -31.984375,
+    "no_first": 27.09375,
+    "positive": 0
+  },
+  {
+    "code": "b74c6a3dcb3dc9c657c891ff",
+    "yes_first": -29.375,
+    "no_first": 27.0,
+    "positive": 0
+  },
+  {
+    "code": "9f9dcc721d670dfbd243323f",
+    "yes_first": -29.5,
+    "no_first": 26.46875,
+    "positive": 0
+  },
+  {
+    "code": "d728e8c18cd30629888911f4",
+    "yes_first": 24.375,
+    "no_first": -18.84375,
+    "positive": 1
+  },
+  {
+    "code": "9eff996d35906682fc310e8f",
+    "yes_first": 25.03125,
+    "no_first": -24.1875,
+    "positive": 1
+  },
+  {
+    "code": "4f02653992b1da96d73d50f4",
+    "yes_first": -31.21875,
+    "no_first": 26.09375,
+    "positive": 0
+  },
+  {
+    "code": "cca5c8b563d5d74e114f829b",
+    "yes_first": -14.46875,
+    "no_first": 10.0,
+    "positive": 0
+  },
+  {
+    "code": "77128bcdc2ce75e724db1469",
+    "yes_first": 8.5,
+    "no_first": -6.6875,
+    "positive": 1
+  },
+  {
+    "code": "750b589e5e1123e1c70aaeaa",
+    "yes_first": -23.53125,
+    "no_first": 6.125,
+    "positive": 0
+  },
+  {
+    "code": "0a262be00f699aadedf89aac",
+    "yes_first": -31.5625,
+    "no_first": 27.9375,
+    "positive": 0
+  },
+  {
+    "code": "b30eb6990d9a7203bcee5a9c",
+    "yes_first": 24.9375,
+    "no_first": -22.375,
+    "positive": 1
+  },
+  {
+    "code": "438af30b7754adbf128350a5",
+    "yes_first": -31.25,
+    "no_first": 25.875,
+    "positive": 0
+  },
+  {
+    "code": "8d9cc3b60aa817e965d14dd6",
+    "yes_first": -30.125,
+    "no_first": 25.15625,
+    "positive": 0
+  },
+  {
+    "code": "80c2836a6040dbbeb533046d",
+    "yes_first": 24.6875,
+    "no_first": -19.5,
+    "positive": 1
+  },
+  {
+    "code": "630189199d9eea4d916f961d",
+    "yes_first": 22.25,
+    "no_first": -11.375,
+    "positive": 1
+  },
+  {
+    "code": "c5c3b8420f231fa7420faa44",
+    "yes_first": 24.53125,
+    "no_first": -23.84375,
+    "positive": 1
+  },
+  {
+    "code": "381f6489070053a07b7526f8",
+    "yes_first": 25.375,
+    "no_first": -25.59375,
+    "positive": 1
+  },
+  {
+    "code": "c92efe06f72fb70ce5ecb1e5",
+    "yes_first": -30.4375,
+    "no_first": 25.5,
+    "positive": 0
+  },
+  {
+    "code": "031e4546f66543a1011f8066",
+    "yes_first": -29.53125,
+    "no_first": 26.875,
+    "positive": 0
+  },
+  {
+    "code": "3ad46020698f8f330f3ec4aa",
+    "yes_first": 24.84375,
+    "no_first": -23.625,
+    "positive": 1
+  },
+  {
+    "code": "762793cf4759fe65aba71f7a",
+    "yes_first": 24.75,
+    "no_first": -19.6875,
+    "positive": 1
+  },
+  {
+    "code": "386ae19126a1b7cec460841e",
+    "yes_first": -31.40625,
+    "no_first": 24.625,
+    "positive": 0
+  },
+  {
+    "code": "55e37afbbbca19788eee2a23",
+    "yes_first": -31.71875,
+    "no_first": 25.5,
+    "positive": 0
+  },
+  {
+    "code": "a1e3625cfe35fdc0a3c4a7e9",
+    "yes_first": 27.21875,
+    "no_first": -22.96875,
+    "positive": 1
+  },
+  {
+    "code": "18a30ea272e426a92abb493d",
+    "yes_first": -31.46875,
+    "no_first": 24.96875,
+    "positive": 0
+  },
+  {
+    "code": "94c62abf348134ad98e94409",
+    "yes_first": -29.25,
+    "no_first": 28.75,
+    "positive": 0
+  },
+  {
+    "code": "4be09081da50e1c24dda8787",
+    "yes_first": -25.46875,
+    "no_first": 15.59375,
+    "positive": 0
+  },
+  {
+    "code": "4798bd2a347768db15621988",
+    "yes_first": -31.28125,
+    "no_first": 25.96875,
+    "positive": 0
+  },
+  {
+    "code": "6b57b49f8dea58c7fc0588e0",
+    "yes_first": -31.046875,
+    "no_first": 25.34375,
+    "positive": 0
+  },
+  {
+    "code": "0329975e0a2e39ffe7002365",
+    "yes_first": -29.5625,
+    "no_first": 26.375,
+    "positive": 0
+  },
+  {
+    "code": "72d2c2ffe366414d854af8e0",
+    "yes_first": -31.78125,
+    "no_first": 25.0625,
+    "positive": 0
+  },
+  {
+    "code": "7573024f9002e323b02bc99c",
+    "yes_first": 12.8125,
+    "no_first": -17.8125,
+    "positive": 1
+  },
+  {
+    "code": "b7ce66ee73aa89983b0f6e65",
+    "yes_first": -31.40625,
+    "no_first": 25.375,
+    "positive": 0
+  },
+  {
+    "code": "452ee75b3f606b0a2eb9b75a",
+    "yes_first": 24.4375,
+    "no_first": -17.8125,
+    "positive": 1
+  },
+  {
+    "code": "1514fc4aa1e1aca24efe6ad2",
+    "yes_first": -30.6875,
+    "no_first": 29.03125,
+    "positive": 0
+  },
+  {
+    "code": "58511ec75c74da3ce4161701",
+    "yes_first": -31.0,
+    "no_first": 26.125,
+    "positive": 0
+  },
+  {
+    "code": "5f29c9aca7d6ea7250d0fb10",
+    "yes_first": 24.75,
+    "no_first": -19.75,
+    "positive": 1
+  },
+  {
+    "code": "5527ca8a96ab6461f109b6b7",
+    "yes_first": 25.484375,
+    "no_first": -21.5625,
+    "positive": 1
+  },
+  {
+    "code": "4eaae974ee12684c0f43d245",
+    "yes_first": 24.40625,
+    "no_first": -20.1875,
+    "positive": 1
+  },
+  {
+    "code": "6021d628997b08bf8002330a",
+    "yes_first": 25.1875,
+    "no_first": -24.6875,
+    "positive": 1
+  },
+  {
+    "code": "d1cdcf74f0db13616f3014e2",
+    "yes_first": 26.90625,
+    "no_first": -27.15625,
+    "positive": 1
+  },
+  {
+    "code": "e9a4e0a201efcafb454c15fa",
+    "yes_first": 24.46875,
+    "no_first": -23.21875,
+    "positive": 1
+  },
+  {
+    "code": "d87372da1d1e44ed0ddd549a",
+    "yes_first": -31.9375,
+    "no_first": 26.75,
+    "positive": 0
+  },
+  {
+    "code": "8a5f625f5679f95f966d8709",
+    "yes_first": 24.90625,
+    "no_first": -25.09375,
+    "positive": 1
+  },
+  {
+    "code": "e652b7e3f2bd9146d83f9a47",
+    "yes_first": -30.5,
+    "no_first": 25.21875,
+    "positive": 0
+  },
+  {
+    "code": "aa1aabc2cb029a921534e0f0",
+    "yes_first": -25.84375,
+    "no_first": 15.75,
+    "positive": 0
+  },
+  {
+    "code": "b1605a330535df27f7d934cb",
+    "yes_first": -31.53125,
+    "no_first": 25.28125,
+    "positive": 0
+  },
+  {
+    "code": "bd4ccb8dfcda92edf8c61fd2",
+    "yes_first": -31.15625,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "8a183689cf0ba7705a10c1f1",
+    "yes_first": -31.21875,
+    "no_first": 26.21875,
+    "positive": 0
+  },
+  {
+    "code": "16aed0db3f41f54ed05dfa41",
+    "yes_first": 24.71875,
+    "no_first": -20.96875,
+    "positive": 1
+  },
+  {
+    "code": "e0234e53f1169b13c5670ff8",
+    "yes_first": -28.3125,
+    "no_first": 28.125,
+    "positive": 0
+  },
+  {
+    "code": "24cd3bb579786a7073306da1",
+    "yes_first": -30.9375,
+    "no_first": 26.53125,
+    "positive": 0
+  },
+  {
+    "code": "c8ffafc8412de3df103079d3",
+    "yes_first": -31.1875,
+    "no_first": 26.28125,
+    "positive": 0
+  },
+  {
+    "code": "55f6bc764ac383d3edbb367d",
+    "yes_first": -31.109375,
+    "no_first": 26.09375,
+    "positive": 0
+  },
+  {
+    "code": "1dc4bbe8c518f4a3d77b15f3",
+    "yes_first": 24.46875,
+    "no_first": -18.21875,
+    "positive": 1
+  },
+  {
+    "code": "d6d267112ae47efe05dc7358",
+    "yes_first": -31.625,
+    "no_first": 25.0625,
+    "positive": 0
+  },
+  {
+    "code": "7ffc53474a75baccb0064aa9",
+    "yes_first": -31.15625,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "1785e2134726f2bf09ea502a",
+    "yes_first": -31.53125,
+    "no_first": 24.9375,
+    "positive": 0
+  },
+  {
+    "code": "5847f5cdd5522ff7cee02564",
+    "yes_first": -31.59375,
+    "no_first": 24.71875,
+    "positive": 0
+  },
+  {
+    "code": "b2883a75fd6a9dd4e04bad32",
+    "yes_first": 24.5625,
+    "no_first": -23.5,
+    "positive": 1
+  },
+  {
+    "code": "10e018ebb2c967d92d10c3ec",
+    "yes_first": 24.4375,
+    "no_first": -22.875,
+    "positive": 1
+  },
+  {
+    "code": "ea2e43e07b07606ac899ad4c",
+    "yes_first": -30.953125,
+    "no_first": 26.28125,
+    "positive": 0
+  },
+  {
+    "code": "307816766e3f912eaf1d58e3",
+    "yes_first": -31.0625,
+    "no_first": 25.6875,
+    "positive": 0
+  },
+  {
+    "code": "ba3cc87401991b361c719472",
+    "yes_first": -24.6875,
+    "no_first": 12.03125,
+    "positive": 0
+  },
+  {
+    "code": "c4a4c2b695b2cce92172d937",
+    "yes_first": 24.96875,
+    "no_first": -18.34375,
+    "positive": 1
+  },
+  {
+    "code": "fa49c42d347c645bd7eea059",
+    "yes_first": 24.5625,
+    "no_first": -24.96875,
+    "positive": 1
+  },
+  {
+    "code": "0dce096eb47580c894debd63",
+    "yes_first": -30.75,
+    "no_first": 27.71875,
+    "positive": 0
+  },
+  {
+    "code": "a9024737aee8669e183654b3",
+    "yes_first": 16.78125,
+    "no_first": -11.3125,
+    "positive": 1
+  },
+  {
+    "code": "ccb046cb2d4fcbab019806a4",
+    "yes_first": -31.203125,
+    "no_first": 25.96875,
+    "positive": 0
+  },
+  {
+    "code": "2debdeec3d50208ec0e75711",
+    "yes_first": -31.015625,
+    "no_first": 25.65625,
+    "positive": 0
+  },
+  {
+    "code": "f9680b16d30b911fd7972ec5",
+    "yes_first": -28.546875,
+    "no_first": 29.40625,
+    "positive": 0
+  },
+  {
+    "code": "0f6a800602f3cfa4f1467945",
+    "yes_first": 26.8125,
+    "no_first": -22.375,
+    "positive": 1
+  },
+  {
+    "code": "2a53d922a5c4e07194cda5b0",
+    "yes_first": -31.65625,
+    "no_first": 26.4375,
+    "positive": 0
+  },
+  {
+    "code": "31ffe07086af67becd4dc941",
+    "yes_first": -31.984375,
+    "no_first": 26.8125,
+    "positive": 0
+  },
+  {
+    "code": "8df5cac8136f1845c739c0b4",
+    "yes_first": -31.921875,
+    "no_first": 26.65625,
+    "positive": 0
+  },
+  {
+    "code": "45f11f565a5f3f991cd95998",
+    "yes_first": 24.34375,
+    "no_first": -18.53125,
+    "positive": 1
+  },
+  {
+    "code": "d0883ef11e08934525451a7a",
+    "yes_first": -31.15625,
+    "no_first": 25.625,
+    "positive": 0
+  },
+  {
+    "code": "c6b36b3af32e6ab11e867a3a",
+    "yes_first": 24.4375,
+    "no_first": -18.15625,
+    "positive": 1
+  },
+  {
+    "code": "16914e08b78d43cea36de4c7",
+    "yes_first": 24.46875,
+    "no_first": -23.21875,
+    "positive": 1
+  },
+  {
+    "code": "9d954238cb63b89621290f25",
+    "yes_first": 24.71875,
+    "no_first": -24.15625,
+    "positive": 1
+  },
+  {
+    "code": "48e7a355f0335411b9268333",
+    "yes_first": 7.125,
+    "no_first": -14.125,
+    "positive": 1
+  },
+  {
+    "code": "d6f8bb192942af2737766d79",
+    "yes_first": -28.09375,
+    "no_first": 30.0625,
+    "positive": 0
+  },
+  {
+    "code": "026fe83323fa4111b30ae671",
+    "yes_first": -31.0625,
+    "no_first": 25.53125,
+    "positive": 0
+  },
+  {
+    "code": "21384df6ace81184fa3b0066",
+    "yes_first": 8.03125,
+    "no_first": -7.625,
+    "positive": 1
+  },
+  {
+    "code": "c15d40bd817c29c40b160dbf",
+    "yes_first": 26.25,
+    "no_first": -26.4375,
+    "positive": 1
+  },
+  {
+    "code": "11b701369786511d0790b3f5",
+    "yes_first": 24.34375,
+    "no_first": -20.375,
+    "positive": 1
+  },
+  {
+    "code": "18c4354511a6c05e9304b918",
+    "yes_first": -31.21875,
+    "no_first": 26.4375,
+    "positive": 0
+  },
+  {
+    "code": "8f0546cd88cd4e0a7ae962ce",
+    "yes_first": 24.65625,
+    "no_first": -19.5625,
+    "positive": 1
+  },
+  {
+    "code": "a7d8e1a57cfb4196cfa2472d",
+    "yes_first": -29.21875,
+    "no_first": 26.28125,
+    "positive": 0
+  },
+  {
+    "code": "aeea8e69d40ead1cce3465cc",
+    "yes_first": -31.03125,
+    "no_first": 26.125,
+    "positive": 0
+  },
+  {
+    "code": "2b8f9a025be55ce1611a9cbb",
+    "yes_first": 16.9375,
+    "no_first": -9.375,
+    "positive": 1
+  },
+  {
+    "code": "56ba5769c894a8960a53c448",
+    "yes_first": -32.515625,
+    "no_first": 29.53125,
+    "positive": 0
+  },
+  {
+    "code": "f12179ad7231d63dc6f49d0b",
+    "yes_first": 24.3125,
+    "no_first": -17.5625,
+    "positive": 1
+  },
+  {
+    "code": "cd4f34c3f7f526e6150c46db",
+    "yes_first": -29.53125,
+    "no_first": 26.59375,
+    "positive": 0
+  },
+  {
+    "code": "d6253c6976ca80406bfa930b",
+    "yes_first": 25.21875,
+    "no_first": -20.15625,
+    "positive": 1
+  },
+  {
+    "code": "c831dfeaf5fb5928b5fd8238",
+    "yes_first": -31.8125,
+    "no_first": 25.125,
+    "positive": 0
+  },
+  {
+    "code": "6546a9d5f27a57f32dd813ed",
+    "yes_first": -31.46875,
+    "no_first": 24.96875,
+    "positive": 0
+  },
+  {
+    "code": "02b465c510343832955812f1",
+    "yes_first": -31.125,
+    "no_first": 25.5625,
+    "positive": 0
+  },
+  {
+    "code": "bcead624bad96bbc76cb44cb",
+    "yes_first": 0.375,
+    "no_first": -2.6875,
+    "positive": 1
+  },
+  {
+    "code": "41969452e9f92b7e4ce962f2",
+    "yes_first": -30.828125,
+    "no_first": 27.6875,
+    "positive": 0
+  },
+  {
+    "code": "3657d55775a09bd8ba64a429",
+    "yes_first": 24.40625,
+    "no_first": -23.65625,
+    "positive": 1
+  },
+  {
+    "code": "eb51d9a7cc926c2912242198",
+    "yes_first": -31.625,
+    "no_first": 24.96875,
+    "positive": 0
+  },
+  {
+    "code": "dd8d09583519d07cc3688927",
+    "yes_first": -30.96875,
+    "no_first": 30.34375,
+    "positive": 0
+  },
+  {
+    "code": "e2538b1c7afc5c0fa3c0ce8d",
+    "yes_first": -31.0625,
+    "no_first": 26.1875,
+    "positive": 0
+  },
+  {
+    "code": "cb65612c9b3010b65eb08d99",
+    "yes_first": -30.84375,
+    "no_first": 25.875,
+    "positive": 0
+  },
+  {
+    "code": "8e1fe4b62c10971f9460bf8f",
+    "yes_first": -31.875,
+    "no_first": 27.34375,
+    "positive": 0
+  },
+  {
+    "code": "1b9d62db4dec996100ff050e",
+    "yes_first": 24.78125,
+    "no_first": -19.84375,
+    "positive": 1
+  },
+  {
+    "code": "4251dcd5994650d2f1d8e17d",
+    "yes_first": -30.1875,
+    "no_first": 25.28125,
+    "positive": 0
+  },
+  {
+    "code": "ffee1443568754264c90fe37",
+    "yes_first": -31.25,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "c0ed543bfaf99f3671ab7342",
+    "yes_first": -31.140625,
+    "no_first": 29.25,
+    "positive": 0
+  },
+  {
+    "code": "977f53f92cbd58dfa3680165",
+    "yes_first": 24.78125,
+    "no_first": -18.4375,
+    "positive": 1
+  },
+  {
+    "code": "bbf02cf4a9d8b50cc7fc2756",
+    "yes_first": -4.875,
+    "no_first": 8.1875,
+    "positive": 0
+  },
+  {
+    "code": "7cddc9d4ad68a0d37027c3f9",
+    "yes_first": -31.75,
+    "no_first": 30.15625,
+    "positive": 0
+  },
+  {
+    "code": "9ea19275991609d2b7c8ec99",
+    "yes_first": -32.421875,
+    "no_first": 28.90625,
+    "positive": 0
+  },
+  {
+    "code": "da490230d9e034164d5b992e",
+    "yes_first": -31.375,
+    "no_first": 24.78125,
+    "positive": 0
+  },
+  {
+    "code": "ca96a46ae33da853a98075a7",
+    "yes_first": -31.703125,
+    "no_first": 27.78125,
+    "positive": 0
+  },
+  {
+    "code": "083cf29500248541c42d179e",
+    "yes_first": -32.140625,
+    "no_first": 24.03125,
+    "positive": 0
+  },
+  {
+    "code": "9bd201c22a116824d997a4af",
+    "yes_first": -29.59375,
+    "no_first": 26.125,
+    "positive": 0
+  },
+  {
+    "code": "89c80cc41f0672691f0f8da6",
+    "yes_first": -30.0625,
+    "no_first": 25.46875,
+    "positive": 0
+  },
+  {
+    "code": "cbca51891662f3744737ffd2",
+    "yes_first": 24.28125,
+    "no_first": -23.09375,
+    "positive": 1
+  },
+  {
+    "code": "3abfdac8cddb8a3a784c64b0",
+    "yes_first": -31.484375,
+    "no_first": 30.03125,
+    "positive": 0
+  },
+  {
+    "code": "6b69b8548d7c952d4baf68f5",
+    "yes_first": -29.59375,
+    "no_first": 26.40625,
+    "positive": 0
+  },
+  {
+    "code": "4de0a376fe75377182ee3c2c",
+    "yes_first": 20.1875,
+    "no_first": -2.375,
+    "positive": 1
+  },
+  {
+    "code": "c67c4259b8476a8c0ef30023",
+    "yes_first": -13.09375,
+    "no_first": 12.5,
+    "positive": 0
+  },
+  {
+    "code": "f651e95b2a9beb13e6ef5477",
+    "yes_first": 25.75,
+    "no_first": -26.09375,
+    "positive": 1
+  },
+  {
+    "code": "ed3e50105f158c7c1df889f1",
+    "yes_first": -31.015625,
+    "no_first": 25.65625,
+    "positive": 0
+  },
+  {
+    "code": "aa374b984056eb656f5cc679",
+    "yes_first": -31.296875,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "d3cfa058c0d7cf25a4de9c4f",
+    "yes_first": 15.65625,
+    "no_first": 4.03125,
+    "positive": 1
+  },
+  {
+    "code": "add93bd22af8b1ba5ae84c9c",
+    "yes_first": 24.59375,
+    "no_first": -18.4375,
+    "positive": 1
+  },
+  {
+    "code": "ddd55478c55451b8cf58bf4a",
+    "yes_first": 15.125,
+    "no_first": 3.25,
+    "positive": 1
+  },
+  {
+    "code": "4dae2b4bdb5dcd5b7c08623a",
+    "yes_first": 24.5625,
+    "no_first": -24.0,
+    "positive": 1
+  },
+  {
+    "code": "69dceb2e5054255d0ffc9237",
+    "yes_first": -33.078125,
+    "no_first": 31.9375,
+    "positive": 0
+  },
+  {
+    "code": "4e477d1cc9338e3453078536",
+    "yes_first": 24.71875,
+    "no_first": -20.46875,
+    "positive": 1
+  },
+  {
+    "code": "7a1d26260be770368fbbb10d",
+    "yes_first": 25.375,
+    "no_first": -19.46875,
+    "positive": 1
+  },
+  {
+    "code": "e6dd7229918e718961dcd9a3",
+    "yes_first": -29.65625,
+    "no_first": 25.25,
+    "positive": 0
+  },
+  {
+    "code": "073d11bafd3229fc5bfef00c",
+    "yes_first": 24.828125,
+    "no_first": -20.0,
+    "positive": 1
+  },
+  {
+    "code": "ce38cc3e236bec5c55c9772e",
+    "yes_first": -31.3125,
+    "no_first": 24.8125,
+    "positive": 0
+  },
+  {
+    "code": "23bdfc7c074ac58ebf01f26c",
+    "yes_first": -31.0625,
+    "no_first": 26.71875,
+    "positive": 0
+  },
+  {
+    "code": "f3890f079c9ce02ef3c74ebf",
+    "yes_first": 25.125,
+    "no_first": -19.03125,
+    "positive": 1
+  },
+  {
+    "code": "5cc7b747148f1197069f3fca",
+    "yes_first": 24.6875,
+    "no_first": -20.25,
+    "positive": 1
+  },
+  {
+    "code": "3ae3d6b72b36fa74b0ced64b",
+    "yes_first": -30.34375,
+    "no_first": 25.5,
+    "positive": 0
+  },
+  {
+    "code": "9ac2da9d1b3eb05a0c3c9b47",
+    "yes_first": -31.25,
+    "no_first": 24.3125,
+    "positive": 0
+  },
+  {
+    "code": "9d095c8fe9a511510c3e0639",
+    "yes_first": 23.34375,
+    "no_first": -18.9375,
+    "positive": 1
+  },
+  {
+    "code": "976f673cf791f4396ee37446",
+    "yes_first": -31.921875,
+    "no_first": 26.9375,
+    "positive": 0
+  },
+  {
+    "code": "6b044997314012fec0f09238",
+    "yes_first": -30.9375,
+    "no_first": 26.5,
+    "positive": 0
+  },
+  {
+    "code": "b815c3abd96895957b110500",
+    "yes_first": 24.625,
+    "no_first": -23.75,
+    "positive": 1
+  },
+  {
+    "code": "b9a281576d8d447719047ddc",
+    "yes_first": -31.59375,
+    "no_first": 26.625,
+    "positive": 0
+  },
+  {
+    "code": "a2ebab4c92ed1fb820d19cde",
+    "yes_first": -32.09375,
+    "no_first": 27.46875,
+    "positive": 0
+  },
+  {
+    "code": "957586f171e9d9460fdde9b3",
+    "yes_first": 24.9375,
+    "no_first": -24.4375,
+    "positive": 1
+  },
+  {
+    "code": "24ff0424d066fdf14c0eb4b8",
+    "yes_first": 25.3125,
+    "no_first": -23.28125,
+    "positive": 1
+  },
+  {
+    "code": "da444d8b01ce5f067835e4c6",
+    "yes_first": -31.890625,
+    "no_first": 26.96875,
+    "positive": 0
+  },
+  {
+    "code": "fc9f78392b817298a752e686",
+    "yes_first": -31.71875,
+    "no_first": 27.84375,
+    "positive": 0
+  },
+  {
+    "code": "31892fcb8aa3ee048926fad2",
+    "yes_first": -30.125,
+    "no_first": 25.53125,
+    "positive": 0
+  },
+  {
+    "code": "c561c9b5d7e9d8dcfba3963d",
+    "yes_first": -30.65625,
+    "no_first": 25.34375,
+    "positive": 0
+  },
+  {
+    "code": "697aeaad889c16f7f4f8ec43",
+    "yes_first": -30.15625,
+    "no_first": 25.53125,
+    "positive": 0
+  },
+  {
+    "code": "b1a35860767743303c50ade1",
+    "yes_first": -32.0625,
+    "no_first": 30.875,
+    "positive": 0
+  },
+  {
+    "code": "15a5f87605ba3390c7581148",
+    "yes_first": 24.90625,
+    "no_first": -19.75,
+    "positive": 1
+  },
+  {
+    "code": "0666c34d43bd5d1976564a9b",
+    "yes_first": 24.3125,
+    "no_first": -18.34375,
+    "positive": 1
+  },
+  {
+    "code": "7a8740f7f7716e0618730ca7",
+    "yes_first": -30.875,
+    "no_first": 25.375,
+    "positive": 0
+  },
+  {
+    "code": "58caef0e498adb1b7a84aa92",
+    "yes_first": 24.15625,
+    "no_first": -22.53125,
+    "positive": 1
+  },
+  {
+    "code": "5c60496cc900c151f11e5960",
+    "yes_first": -31.765625,
+    "no_first": 26.4375,
+    "positive": 0
+  },
+  {
+    "code": "f2c1b035add66c68654921c6",
+    "yes_first": 24.90625,
+    "no_first": -24.375,
+    "positive": 1
+  },
+  {
+    "code": "53a68df6cd238ce70eda5da1",
+    "yes_first": -23.65625,
+    "no_first": 15.75,
+    "positive": 0
+  },
+  {
+    "code": "385cb6e8e8aaacc831c9a3f0",
+    "yes_first": -31.96875,
+    "no_first": 27.15625,
+    "positive": 0
+  },
+  {
+    "code": "9540243431ba314288ac61e8",
+    "yes_first": 24.375,
+    "no_first": -20.75,
+    "positive": 1
+  },
+  {
+    "code": "1903de9964920c87eeca4ce1",
+    "yes_first": 25.03125,
+    "no_first": -19.28125,
+    "positive": 1
+  },
+  {
+    "code": "8cb43d3db3da94653947d4ac",
+    "yes_first": 22.0,
+    "no_first": -19.0,
+    "positive": 1
+  },
+  {
+    "code": "201b6de83cfc90d9b501a192",
+    "yes_first": 24.53125,
+    "no_first": -21.53125,
+    "positive": 1
+  },
+  {
+    "code": "2d373d39ce939e49f236e32a",
+    "yes_first": -31.171875,
+    "no_first": 25.8125,
+    "positive": 0
+  },
+  {
+    "code": "241b3168988885b2fc986dbf",
+    "yes_first": -29.9375,
+    "no_first": 25.34375,
+    "positive": 0
+  },
+  {
+    "code": "a204583b6a1e6899994cb06f",
+    "yes_first": 24.25,
+    "no_first": -22.53125,
+    "positive": 1
+  },
+  {
+    "code": "36971d0e850274b9b417a246",
+    "yes_first": -31.125,
+    "no_first": 25.625,
+    "positive": 0
+  },
+  {
+    "code": "166ac4a8704346e661e665c4",
+    "yes_first": 24.875,
+    "no_first": -19.3125,
+    "positive": 1
+  },
+  {
+    "code": "51b5f0b4b8b1b2887f314034",
+    "yes_first": -14.90625,
+    "no_first": 15.34375,
+    "positive": 0
+  },
+  {
+    "code": "990de7b60e84ec07c869f586",
+    "yes_first": -29.71875,
+    "no_first": 26.6875,
+    "positive": 0
+  },
+  {
+    "code": "32e399ba2c5fbaccad39f796",
+    "yes_first": -22.40625,
+    "no_first": 22.625,
+    "positive": 0
+  },
+  {
+    "code": "2b7f2e3b65b3f641a93e7c44",
+    "yes_first": -31.65625,
+    "no_first": 27.65625,
+    "positive": 0
+  },
+  {
+    "code": "6c452b020f6c0eb4ef5d1765",
+    "yes_first": 22.0625,
+    "no_first": -10.71875,
+    "positive": 1
+  },
+  {
+    "code": "6d0211219f4a3ce482e4455e",
+    "yes_first": 22.34375,
+    "no_first": -22.40625,
+    "positive": 1
+  },
+  {
+    "code": "3fb000f02ce31f8d255a47e4",
+    "yes_first": -28.4375,
+    "no_first": 28.71875,
+    "positive": 0
+  },
+  {
+    "code": "45edb355d93752fd7d36fb8d",
+    "yes_first": 25.375,
+    "no_first": -19.625,
+    "positive": 1
+  },
+  {
+    "code": "e1593c678fca406df10f2476",
+    "yes_first": -31.1875,
+    "no_first": 25.8125,
+    "positive": 0
+  },
+  {
+    "code": "6dcabbe79f0bc95c77d7a01b",
+    "yes_first": -31.640625,
+    "no_first": 27.15625,
+    "positive": 0
+  },
+  {
+    "code": "7da246407a751233ddfca8ea",
+    "yes_first": -31.8125,
+    "no_first": 27.21875,
+    "positive": 0
+  },
+  {
+    "code": "4b06e85087e6cb70d536d470",
+    "yes_first": -10.03125,
+    "no_first": -3.0625,
+    "positive": 0
+  },
+  {
+    "code": "dae5339398d219a8c502ec14",
+    "yes_first": 25.09375,
+    "no_first": -19.53125,
+    "positive": 1
+  },
+  {
+    "code": "25346c364e88f18a494c7c09",
+    "yes_first": 7.375,
+    "no_first": 7.25,
+    "positive": 1
+  },
+  {
+    "code": "8a43bd866cb11904f381af67",
+    "yes_first": -31.09375,
+    "no_first": 26.1875,
+    "positive": 0
+  },
+  {
+    "code": "b367558795473f61c8c28cb4",
+    "yes_first": -31.03125,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "15653226fa949502c76eadb0",
+    "yes_first": -31.21875,
+    "no_first": 26.46875,
+    "positive": 0
+  },
+  {
+    "code": "32547b8709378344211b42c9",
+    "yes_first": -30.90625,
+    "no_first": 25.71875,
+    "positive": 0
+  },
+  {
+    "code": "dc040169a61fcbe2e527d29d",
+    "yes_first": 10.0,
+    "no_first": 10.625,
+    "positive": 0
+  },
+  {
+    "code": "594ba9c4aaabe98f5c4de5d1",
+    "yes_first": -30.96875,
+    "no_first": 25.0,
+    "positive": 0
+  },
+  {
+    "code": "1bb53306112426ccd34162e8",
+    "yes_first": -31.53125,
+    "no_first": 24.90625,
+    "positive": 0
+  },
+  {
+    "code": "6fa08e874117177388ee1440",
+    "yes_first": -31.390625,
+    "no_first": 29.21875,
+    "positive": 0
+  },
+  {
+    "code": "b8ca27a41e4360c58de0bc7f",
+    "yes_first": -31.171875,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "eb1db3f006ad272dd51fc8e6",
+    "yes_first": 25.0625,
+    "no_first": -18.78125,
+    "positive": 1
+  },
+  {
+    "code": "0576bf3371e5415513d96ab2",
+    "yes_first": -31.15625,
+    "no_first": 25.875,
+    "positive": 0
+  },
+  {
+    "code": "93fb66fd011da4ba9c7e71b8",
+    "yes_first": -31.078125,
+    "no_first": 25.5625,
+    "positive": 0
+  },
+  {
+    "code": "8b1a5b32ca3956344966c4b6",
+    "yes_first": 24.46875,
+    "no_first": -19.84375,
+    "positive": 1
+  },
+  {
+    "code": "ac725191a9fe77dd307989b3",
+    "yes_first": -29.03125,
+    "no_first": 25.125,
+    "positive": 0
+  },
+  {
+    "code": "a65b0719286ad6f5e8722d9f",
+    "yes_first": -26.28125,
+    "no_first": 17.9375,
+    "positive": 0
+  },
+  {
+    "code": "467ccbd1c0453b0fc734d495",
+    "yes_first": 24.3125,
+    "no_first": -19.21875,
+    "positive": 1
+  },
+  {
+    "code": "18273309169aec4202216009",
+    "yes_first": -30.84375,
+    "no_first": 26.25,
+    "positive": 0
+  },
+  {
+    "code": "d52fd90f23ca56bf022468df",
+    "yes_first": -31.640625,
+    "no_first": 30.09375,
+    "positive": 0
+  },
+  {
+    "code": "664f167d1e2c2a20a616d363",
+    "yes_first": -26.59375,
+    "no_first": 18.625,
+    "positive": 0
+  },
+  {
+    "code": "885a6f78a1257923149067da",
+    "yes_first": 25.09375,
+    "no_first": -19.4375,
+    "positive": 1
+  },
+  {
+    "code": "797214a161b894f0c82bc0cd",
+    "yes_first": 25.53125,
+    "no_first": -25.1875,
+    "positive": 1
+  },
+  {
+    "code": "e2acfb18f0d192cbfb7b07c4",
+    "yes_first": 25.0625,
+    "no_first": -19.09375,
+    "positive": 1
+  },
+  {
+    "code": "a414beffad5986ae429f6cac",
+    "yes_first": -31.265625,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "75ef5d0be56a1ccb86e30777",
+    "yes_first": -31.203125,
+    "no_first": 26.09375,
+    "positive": 0
+  },
+  {
+    "code": "333a251c806fb0c6ac589749",
+    "yes_first": -16.8125,
+    "no_first": 19.625,
+    "positive": 0
+  },
+  {
+    "code": "2039d732e967a261a586163b",
+    "yes_first": -29.34375,
+    "no_first": 25.625,
+    "positive": 0
+  },
+  {
+    "code": "4d0139377251eaa91722e005",
+    "yes_first": 25.3125,
+    "no_first": -21.90625,
+    "positive": 1
+  },
+  {
+    "code": "cf1009cca3152f7600b83d39",
+    "yes_first": -29.46875,
+    "no_first": 26.59375,
+    "positive": 0
+  },
+  {
+    "code": "7d4de054954ee13d5e045451",
+    "yes_first": 18.9375,
+    "no_first": -25.8125,
+    "positive": 1
+  },
+  {
+    "code": "0207de52c6294c483736e24c",
+    "yes_first": -31.59375,
+    "no_first": 25.34375,
+    "positive": 0
+  },
+  {
+    "code": "71fb2ddf85bfef96c6b0dc0c",
+    "yes_first": 24.75,
+    "no_first": -18.5625,
+    "positive": 1
+  },
+  {
+    "code": "7935d976a90e67aa92f73f9e",
+    "yes_first": -31.125,
+    "no_first": 25.625,
+    "positive": 0
+  },
+  {
+    "code": "0b2a4996ed9dd4b6a081312f",
+    "yes_first": 24.9375,
+    "no_first": -21.0625,
+    "positive": 1
+  },
+  {
+    "code": "33f76c1057a02aadb010add4",
+    "yes_first": 24.75,
+    "no_first": -19.15625,
+    "positive": 1
+  },
+  {
+    "code": "ede2a10f53087ad259c48e59",
+    "yes_first": -30.96875,
+    "no_first": 26.5,
+    "positive": 0
+  },
+  {
+    "code": "c9790331007a83239d107c98",
+    "yes_first": -31.0625,
+    "no_first": 25.75,
+    "positive": 0
+  },
+  {
+    "code": "fd1dd3d63e036d2f9de33e7c",
+    "yes_first": -30.9375,
+    "no_first": 26.96875,
+    "positive": 0
+  },
+  {
+    "code": "c23b3bc50f6ca092d8913113",
+    "yes_first": -7.125,
+    "no_first": 23.59375,
+    "positive": 0
+  },
+  {
+    "code": "f355b6fd54817a2c1a92ca8c",
+    "yes_first": 25.96875,
+    "no_first": -24.8125,
+    "positive": 1
+  },
+  {
+    "code": "87fa65512cea68a54c379fe8",
+    "yes_first": -30.9375,
+    "no_first": 26.5,
+    "positive": 0
+  },
+  {
+    "code": "e8f24c2ab86c8e6c3dad50c7",
+    "yes_first": -31.953125,
+    "no_first": 30.46875,
+    "positive": 0
+  },
+  {
+    "code": "22d03789ea913acfae2d290b",
+    "yes_first": 26.90625,
+    "no_first": -27.96875,
+    "positive": 1
+  },
+  {
+    "code": "27b77100d30aca8019bb27f9",
+    "yes_first": 25.0,
+    "no_first": -24.1875,
+    "positive": 1
+  },
+  {
+    "code": "6c2ba6770e314bc2ca33bf9a",
+    "yes_first": -31.1875,
+    "no_first": 25.78125,
+    "positive": 0
+  },
+  {
+    "code": "e768245922ed39c0f402248a",
+    "yes_first": -31.6875,
+    "no_first": 25.5,
+    "positive": 0
+  },
+  {
+    "code": "0655ab98b2c556cfd6195002",
+    "yes_first": -32.140625,
+    "no_first": 29.53125,
+    "positive": 0
+  },
+  {
+    "code": "02e1f70e70a30422c7736fcf",
+    "yes_first": -29.9375,
+    "no_first": 25.34375,
+    "positive": 0
+  },
+  {
+    "code": "a6da88b512dc90d4d3f365ed",
+    "yes_first": -31.65625,
+    "no_first": 27.96875,
+    "positive": 0
+  },
+  {
+    "code": "cd910d3e434bd2d39e9b2a3f",
+    "yes_first": 23.0625,
+    "no_first": -21.5625,
+    "positive": 1
+  },
+  {
+    "code": "6e3f275c943dffc4d8fa14f8",
+    "yes_first": 24.21875,
+    "no_first": -20.25,
+    "positive": 1
+  },
+  {
+    "code": "d9b05636ffaa8f08b4385a15",
+    "yes_first": -30.71875,
+    "no_first": 25.53125,
+    "positive": 0
+  },
+  {
+    "code": "e7ad243fccaed66f12423495",
+    "yes_first": 24.6875,
+    "no_first": -20.03125,
+    "positive": 1
+  },
+  {
+    "code": "a0c417eca31cbe69e1af634a",
+    "yes_first": 25.8125,
+    "no_first": -24.96875,
+    "positive": 1
+  },
+  {
+    "code": "239e27b1fee2a65d4b4ec2a6",
+    "yes_first": 24.53125,
+    "no_first": -30.5,
+    "positive": 1
+  },
+  {
+    "code": "4f99328d9dd6401f12594f95",
+    "yes_first": -31.0625,
+    "no_first": 26.09375,
+    "positive": 0
+  },
+  {
+    "code": "cd8688216f1cb3d7160bb2de",
+    "yes_first": -25.59375,
+    "no_first": 15.40625,
+    "positive": 0
+  },
+  {
+    "code": "b74fb3dd7a577e76f851eaaa",
+    "yes_first": -31.484375,
+    "no_first": 29.0,
+    "positive": 0
+  },
+  {
+    "code": "db5682f9d8e35b6570c4f86e",
+    "yes_first": 7.25,
+    "no_first": 2.375,
+    "positive": 1
+  },
+  {
+    "code": "2889c5bc86a17f3ae47009ff",
+    "yes_first": 26.34375,
+    "no_first": -27.03125,
+    "positive": 1
+  },
+  {
+    "code": "a4d3e510da32c0fc37392ff9",
+    "yes_first": 26.53125,
+    "no_first": -28.03125,
+    "positive": 1
+  },
+  {
+    "code": "61d10a2adb0f013dcb80fefe",
+    "yes_first": -30.3125,
+    "no_first": 25.375,
+    "positive": 0
+  },
+  {
+    "code": "e84e49ba11c5609aa27bdb9b",
+    "yes_first": -31.25,
+    "no_first": 25.75,
+    "positive": 0
+  },
+  {
+    "code": "b654f67ce4b0055cc04a7361",
+    "yes_first": -30.9375,
+    "no_first": 26.5,
+    "positive": 0
+  },
+  {
+    "code": "705d20a68cddbf93078b876a",
+    "yes_first": 24.4375,
+    "no_first": -19.15625,
+    "positive": 1
+  },
+  {
+    "code": "9ee437dcf0b5a764e1f0f734",
+    "yes_first": -31.15625,
+    "no_first": 26.125,
+    "positive": 0
+  },
+  {
+    "code": "ecdb9ac7754dccc4e38920a6",
+    "yes_first": -31.84375,
+    "no_first": 25.1875,
+    "positive": 0
+  },
+  {
+    "code": "39a3f005c8a3e559f63d7e70",
+    "yes_first": -31.703125,
+    "no_first": 27.75,
+    "positive": 0
+  },
+  {
+    "code": "38383f8f91f39e33e3dcfed8",
+    "yes_first": 23.1875,
+    "no_first": -20.0,
+    "positive": 1
+  },
+  {
+    "code": "14ec3710bbb7056bf64d58de",
+    "yes_first": -31.125,
+    "no_first": 25.875,
+    "positive": 0
+  },
+  {
+    "code": "aeafd576969a42da408690c0",
+    "yes_first": -31.5625,
+    "no_first": 24.96875,
+    "positive": 0
+  },
+  {
+    "code": "a320a1bfd348fac4e7b32b0a",
+    "yes_first": -31.375,
+    "no_first": 24.75,
+    "positive": 0
+  },
+  {
+    "code": "53466eaac317764fce59546e",
+    "yes_first": 1.5625,
+    "no_first": 9.6875,
+    "positive": 0
+  },
+  {
+    "code": "33febf26aa0dfcf9f611182a",
+    "yes_first": -8.5,
+    "no_first": 14.1875,
+    "positive": 0
+  },
+  {
+    "code": "f42c12ec4173b002a80f5267",
+    "yes_first": 24.71875,
+    "no_first": -23.5625,
+    "positive": 1
+  },
+  {
+    "code": "7f7ee53c917a551c3d479dcf",
+    "yes_first": 24.90625,
+    "no_first": -19.3125,
+    "positive": 1
+  },
+  {
+    "code": "798599757cf27b89581be9ad",
+    "yes_first": 26.8125,
+    "no_first": -27.5,
+    "positive": 1
+  },
+  {
+    "code": "fbd0626192dc915641b38006",
+    "yes_first": -31.609375,
+    "no_first": 28.15625,
+    "positive": 0
+  },
+  {
+    "code": "dabcb8fa223174cdab85f725",
+    "yes_first": -31.6875,
+    "no_first": 30.125,
+    "positive": 0
+  },
+  {
+    "code": "58b007e9346ae72ff10e730b",
+    "yes_first": -31.5,
+    "no_first": 25.28125,
+    "positive": 0
+  },
+  {
+    "code": "492f2714da46046dae62ef53",
+    "yes_first": -31.5,
+    "no_first": 25.125,
+    "positive": 0
+  },
+  {
+    "code": "d475089844625407a826e00d",
+    "yes_first": -31.859375,
+    "no_first": 27.4375,
+    "positive": 0
+  },
+  {
+    "code": "3be9e04a9b94daebbd703779",
+    "yes_first": -31.15625,
+    "no_first": 26.09375,
+    "positive": 0
+  },
+  {
+    "code": "b90830541666f1935db5ad84",
+    "yes_first": -28.8125,
+    "no_first": 26.96875,
+    "positive": 0
+  },
+  {
+    "code": "abeb4e52af402009246cbefb",
+    "yes_first": -30.421875,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "c9fe4994c7e00ff706d98195",
+    "yes_first": 26.71875,
+    "no_first": -27.03125,
+    "positive": 1
+  },
+  {
+    "code": "9d828ceb860db684eb3ef093",
+    "yes_first": -18.8125,
+    "no_first": 18.5625,
+    "positive": 0
+  },
+  {
+    "code": "64092b113aee125d3bc5eec1",
+    "yes_first": -3.375,
+    "no_first": 17.375,
+    "positive": 0
+  },
+  {
+    "code": "20cce762cffb5e9c4e72c8a4",
+    "yes_first": -25.5625,
+    "no_first": 18.1875,
+    "positive": 0
+  },
+  {
+    "code": "03293fa841a746e97b433d6a",
+    "yes_first": 24.375,
+    "no_first": -17.15625,
+    "positive": 1
+  },
+  {
+    "code": "441c5afa0e1baf54bfdbf925",
+    "yes_first": -31.6875,
+    "no_first": 27.21875,
+    "positive": 0
+  },
+  {
+    "code": "5b3f77ef76033fc3885911ee",
+    "yes_first": 14.25,
+    "no_first": -14.9375,
+    "positive": 1
+  },
+  {
+    "code": "0198934bb86e8fec877f5885",
+    "yes_first": -31.796875,
+    "no_first": 27.90625,
+    "positive": 0
+  },
+  {
+    "code": "da48a84e8ff288cffa88fcb9",
+    "yes_first": -31.40625,
+    "no_first": 25.1875,
+    "positive": 0
+  },
+  {
+    "code": "0ed2416400cf90e1ff6ba9f7",
+    "yes_first": -29.40625,
+    "no_first": 26.5625,
+    "positive": 0
+  },
+  {
+    "code": "a5715851714208eaca42ea10",
+    "yes_first": -31.28125,
+    "no_first": 26.09375,
+    "positive": 0
+  },
+  {
+    "code": "cc32808fe0a1975283d10ffb",
+    "yes_first": -31.0625,
+    "no_first": 25.71875,
+    "positive": 0
+  },
+  {
+    "code": "b75ee8e6a0fce44b3cb5f418",
+    "yes_first": -31.046875,
+    "no_first": 25.71875,
+    "positive": 0
+  },
+  {
+    "code": "a6d86029255befa7991fc165",
+    "yes_first": 22.09375,
+    "no_first": -11.3125,
+    "positive": 1
+  },
+  {
+    "code": "e33348faf0b16a21c4135eda",
+    "yes_first": 24.5,
+    "no_first": -18.84375,
+    "positive": 1
+  },
+  {
+    "code": "e015d691e337e299e3720694",
+    "yes_first": 24.90625,
+    "no_first": -18.5,
+    "positive": 1
+  },
+  {
+    "code": "fefcd6ab0b76556cac8eda05",
+    "yes_first": -31.25,
+    "no_first": 25.6875,
+    "positive": 0
+  },
+  {
+    "code": "334b6e79fb4b444fa33dc9a7",
+    "yes_first": 24.375,
+    "no_first": -23.125,
+    "positive": 1
+  },
+  {
+    "code": "c135f42384cacf97c3ba6a14",
+    "yes_first": -30.625,
+    "no_first": 25.15625,
+    "positive": 0
+  },
+  {
+    "code": "b41800fdd42bcf076e35c265",
+    "yes_first": -31.59375,
+    "no_first": 28.0625,
+    "positive": 0
+  },
+  {
+    "code": "a2ae3ad0ad8b067762d09871",
+    "yes_first": -29.53125,
+    "no_first": 25.28125,
+    "positive": 0
+  },
+  {
+    "code": "e8c58a08c5942705b49a0300",
+    "yes_first": -19.90625,
+    "no_first": 10.125,
+    "positive": 0
+  },
+  {
+    "code": "ab32528d0100a70d592a8f93",
+    "yes_first": -31.34375,
+    "no_first": 26.03125,
+    "positive": 0
+  },
+  {
+    "code": "5099f9b36542acdd46b39901",
+    "yes_first": -29.53125,
+    "no_first": 26.65625,
+    "positive": 0
+  },
+  {
+    "code": "12db0c0d950a20652f66b46a",
+    "yes_first": -31.703125,
+    "no_first": 27.75,
+    "positive": 0
+  },
+  {
+    "code": "aaab080646728cda3088d598",
+    "yes_first": -0.3125,
+    "no_first": 15.75,
+    "positive": 0
+  },
+  {
+    "code": "cfdfffbd9a4b3e4371955c0d",
+    "yes_first": 6.9375,
+    "no_first": 11.375,
+    "positive": 0
+  },
+  {
+    "code": "2139d8205aadc971d7cd67a0",
+    "yes_first": -25.3125,
+    "no_first": 13.96875,
+    "positive": 0
+  },
+  {
+    "code": "0c1dbe54e800c0bd80f7c202",
+    "yes_first": -20.21875,
+    "no_first": 9.625,
+    "positive": 0
+  },
+  {
+    "code": "b2caf1cc2239cebdd4b2f3b4",
+    "yes_first": -31.28125,
+    "no_first": 26.40625,
+    "positive": 0
+  },
+  {
+    "code": "cd4d4a28434cacea0b5575b9",
+    "yes_first": -30.15625,
+    "no_first": 25.125,
+    "positive": 0
+  },
+  {
+    "code": "cc2ebc4228f66a85b77bfbfc",
+    "yes_first": -29.1875,
+    "no_first": 29.84375,
+    "positive": 0
+  },
+  {
+    "code": "63717d3268ca83e82637d821",
+    "yes_first": -31.84375,
+    "no_first": 28.125,
+    "positive": 0
+  },
+  {
+    "code": "55ea44ee2382e01a3acd1d2f",
+    "yes_first": 25.125,
+    "no_first": -23.625,
+    "positive": 1
+  },
+  {
+    "code": "201f83114e006cc7c5cfe75c",
+    "yes_first": -31.5625,
+    "no_first": 25.125,
+    "positive": 0
+  },
+  {
+    "code": "6a76a9900e7144cf382d6a3d",
+    "yes_first": -31.078125,
+    "no_first": 29.21875,
+    "positive": 0
+  },
+  {
+    "code": "af64db15080ee73176df0529",
+    "yes_first": -31.34375,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "fb0b3b39ebddc7096b02357c",
+    "yes_first": -31.5625,
+    "no_first": 24.875,
+    "positive": 0
+  },
+  {
+    "code": "e64f62bc3e81e7162e0884e3",
+    "yes_first": 24.40625,
+    "no_first": -20.65625,
+    "positive": 1
+  },
+  {
+    "code": "2496f994d615fa50152822a7",
+    "yes_first": 26.59375,
+    "no_first": -26.78125,
+    "positive": 1
+  },
+  {
+    "code": "a4a5d35a4895f84e32da2adc",
+    "yes_first": -32.953125,
+    "no_first": 30.78125,
+    "positive": 0
+  },
+  {
+    "code": "2c73a8a6b162b2cf668be7bb",
+    "yes_first": 25.03125,
+    "no_first": -23.53125,
+    "positive": 1
+  },
+  {
+    "code": "576dfd7fbce51f99af29d293",
+    "yes_first": 25.1875,
+    "no_first": -25.78125,
+    "positive": 1
+  },
+  {
+    "code": "d363ad2864ffe5cc6f83b75e",
+    "yes_first": -31.234375,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "cc1b6038abc05896b10cacaa",
+    "yes_first": -31.625,
+    "no_first": 28.0,
+    "positive": 0
+  },
+  {
+    "code": "8c5d8dab6020ce500d24c241",
+    "yes_first": 24.78125,
+    "no_first": -23.9375,
+    "positive": 1
+  },
+  {
+    "code": "a0211641bfb5b15214fa9f18",
+    "yes_first": 26.65625,
+    "no_first": -27.53125,
+    "positive": 1
+  },
+  {
+    "code": "7dc4acbe5d88b832817ce0c5",
+    "yes_first": 18.03125,
+    "no_first": 7.625,
+    "positive": 1
+  },
+  {
+    "code": "f13fe9d1de3f1e763ffa1395",
+    "yes_first": 24.9375,
+    "no_first": -20.0,
+    "positive": 1
+  },
+  {
+    "code": "78928fec673d1d29c54c2719",
+    "yes_first": 24.96875,
+    "no_first": -20.1875,
+    "positive": 1
+  },
+  {
+    "code": "3d18ff47955e188fd34251be",
+    "yes_first": 24.65625,
+    "no_first": -18.25,
+    "positive": 1
+  },
+  {
+    "code": "60c36392dd6fca09f5014df5",
+    "yes_first": -31.0625,
+    "no_first": 26.3125,
+    "positive": 0
+  },
+  {
+    "code": "3c2a1cc22816fa553a7e1b10",
+    "yes_first": -31.9375,
+    "no_first": 27.53125,
+    "positive": 0
+  },
+  {
+    "code": "5e0b352a8bddab1a4346cc46",
+    "yes_first": 24.6875,
+    "no_first": -19.65625,
+    "positive": 1
+  },
+  {
+    "code": "dd5e3ce2dca6668913afc012",
+    "yes_first": -31.28125,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "54393ae3d74ce8dcddd5d5e9",
+    "yes_first": -30.859375,
+    "no_first": 30.59375,
+    "positive": 0
+  },
+  {
+    "code": "e7f49638100016860e065005",
+    "yes_first": -32.125,
+    "no_first": 23.09375,
+    "positive": 0
+  },
+  {
+    "code": "1d260acc45c65ace231c02ab",
+    "yes_first": -31.03125,
+    "no_first": 25.90625,
+    "positive": 0
+  },
+  {
+    "code": "370a2554366d86d56b129aaa",
+    "yes_first": -31.03125,
+    "no_first": 25.6875,
+    "positive": 0
+  },
+  {
+    "code": "0811827d4623787ddf76abe1",
+    "yes_first": -30.5625,
+    "no_first": 26.59375,
+    "positive": 0
+  },
+  {
+    "code": "bdcf7b23a39f7aae661074f2",
+    "yes_first": 24.15625,
+    "no_first": -23.625,
+    "positive": 1
+  },
+  {
+    "code": "0da36a48ddf637574ba77ff2",
+    "yes_first": -29.875,
+    "no_first": 22.78125,
+    "positive": 0
+  },
+  {
+    "code": "0fdce8511cba1a7713481c6f",
+    "yes_first": -31.15625,
+    "no_first": 26.0625,
+    "positive": 0
+  },
+  {
+    "code": "6da639a46c72468ec882a931",
+    "yes_first": -31.671875,
+    "no_first": 27.875,
+    "positive": 0
+  },
+  {
+    "code": "4a062126600127e08089ee00",
+    "yes_first": 24.65625,
+    "no_first": -23.09375,
+    "positive": 1
+  },
+  {
+    "code": "838a54c2637f393669a2a63e",
+    "yes_first": -29.8125,
+    "no_first": 26.5,
+    "positive": 0
+  },
+  {
+    "code": "84aa94a1849a79e1d7a4155b",
+    "yes_first": 24.65625,
+    "no_first": -22.84375,
+    "positive": 1
+  },
+  {
+    "code": "46bb6cc2d0fa37b67335f5da",
+    "yes_first": -27.90625,
+    "no_first": 32.3125,
+    "positive": 0
+  },
+  {
+    "code": "ae0f63bbaaef111f2abbdf92",
+    "yes_first": -25.46875,
+    "no_first": 19.1875,
+    "positive": 0
+  },
+  {
+    "code": "5f4e09007d42047d879fc0c9",
+    "yes_first": 24.625,
+    "no_first": -23.78125,
+    "positive": 1
+  },
+  {
+    "code": "865ab174b96f69f32cb4d4c2",
+    "yes_first": -31.8125,
+    "no_first": 26.96875,
+    "positive": 0
+  },
+  {
+    "code": "31fafa280a467761c719afbb",
+    "yes_first": -32.21875,
+    "no_first": 28.78125,
+    "positive": 0
+  },
+  {
+    "code": "f2f639366a3809e3f1345a32",
+    "yes_first": -31.125,
+    "no_first": 25.8125,
+    "positive": 0
+  },
+  {
+    "code": "91892552671ff79c8ad1eebf",
+    "yes_first": -31.15625,
+    "no_first": 25.8125,
+    "positive": 0
+  },
+  {
+    "code": "955075f83acd6018615ce9c4",
+    "yes_first": 24.46875,
+    "no_first": -23.3125,
+    "positive": 1
+  },
+  {
+    "code": "c41837c3ddf4a67067f2099b",
+    "yes_first": 5.34375,
+    "no_first": 5.5625,
+    "positive": 0
+  },
+  {
+    "code": "be1d16778a5bbdffbcfc9c24",
+    "yes_first": -31.078125,
+    "no_first": 26.03125,
+    "positive": 0
+  },
+  {
+    "code": "2055a7f6bc9e1a1e9833ee50",
+    "yes_first": 24.375,
+    "no_first": -23.1875,
+    "positive": 1
+  },
+  {
+    "code": "1711b716e8e00ba2d0047d09",
+    "yes_first": 24.96875,
+    "no_first": -20.375,
+    "positive": 1
+  },
+  {
+    "code": "0bedf7a0c9303b1fafb7b479",
+    "yes_first": 24.53125,
+    "no_first": -15.75,
+    "positive": 1
+  },
+  {
+    "code": "3c38755368677a821f347f8d",
+    "yes_first": -31.1875,
+    "no_first": 25.90625,
+    "positive": 0
+  },
+  {
+    "code": "a8ce1b9819a2fcfe4c7b65d6",
+    "yes_first": -31.5,
+    "no_first": 25.625,
+    "positive": 0
+  },
+  {
+    "code": "5a74dbcd5bf65c5124a564cb",
+    "yes_first": -32.1875,
+    "no_first": 29.4375,
+    "positive": 0
+  },
+  {
+    "code": "408f9c39482abf5ac3b6ded3",
+    "yes_first": -14.75,
+    "no_first": 7.5,
+    "positive": 0
+  },
+  {
+    "code": "0ff284df9aee564e3dc334ab",
+    "yes_first": 24.8125,
+    "no_first": -23.375,
+    "positive": 1
+  },
+  {
+    "code": "a8adf0fa0f2a5ed95dd28651",
+    "yes_first": -31.59375,
+    "no_first": 27.84375,
+    "positive": 0
+  },
+  {
+    "code": "1bead58c2ff882c4fa5d8bc3",
+    "yes_first": -14.46875,
+    "no_first": 23.59375,
+    "positive": 0
+  },
+  {
+    "code": "fff63e1b8892056f0797a1a7",
+    "yes_first": 6.0625,
+    "no_first": -7.71875,
+    "positive": 1
+  },
+  {
+    "code": "45220d2e529333e8c4e82efd",
+    "yes_first": -31.53125,
+    "no_first": 25.21875,
+    "positive": 0
+  },
+  {
+    "code": "6d57bc805a5dd0d97ec109b3",
+    "yes_first": 24.75,
+    "no_first": -19.46875,
+    "positive": 1
+  },
+  {
+    "code": "b1967ed0a9cc35dc5d28ee85",
+    "yes_first": -31.53125,
+    "no_first": 24.96875,
+    "positive": 0
+  },
+  {
+    "code": "5215f87b0f6be4f262df0ab7",
+    "yes_first": -30.828125,
+    "no_first": 27.5,
+    "positive": 0
+  },
+  {
+    "code": "c032e5c183cbcf6828932cb7",
+    "yes_first": -29.875,
+    "no_first": 27.09375,
+    "positive": 0
+  },
+  {
+    "code": "55e91e860846edc8e12dfe59",
+    "yes_first": -31.03125,
+    "no_first": 27.4375,
+    "positive": 0
+  },
+  {
+    "code": "69c3049c0ba0f0a30cc23f36",
+    "yes_first": 24.46875,
+    "no_first": -23.21875,
+    "positive": 1
+  },
+  {
+    "code": "a75b69736b2368e02d534a6f",
+    "yes_first": -31.0625,
+    "no_first": 26.59375,
+    "positive": 0
+  },
+  {
+    "code": "056582cd691cb87c02f8a989",
+    "yes_first": -30.0625,
+    "no_first": 25.40625,
+    "positive": 0
+  },
+  {
+    "code": "a55838de4a655bc3192b7d45",
+    "yes_first": -30.1875,
+    "no_first": 25.5625,
+    "positive": 0
+  },
+  {
+    "code": "e6fafce3ac2bc1c401a32cd2",
+    "yes_first": 25.21875,
+    "no_first": -24.3125,
+    "positive": 1
+  },
+  {
+    "code": "dfc320c81fe7b076886ba466",
+    "yes_first": -31.625,
+    "no_first": 30.0,
+    "positive": 0
+  },
+  {
+    "code": "aae9ec1cf1dd5b2462def77a",
+    "yes_first": 25.0,
+    "no_first": -20.1875,
+    "positive": 1
+  },
+  {
+    "code": "532f2f27dd168cd6bbd821d3",
+    "yes_first": -31.21875,
+    "no_first": 24.84375,
+    "positive": 0
+  },
+  {
+    "code": "17d12afac2418c660f466206",
+    "yes_first": 17.75,
+    "no_first": -0.9375,
+    "positive": 1
+  },
+  {
+    "code": "5253d04b5e9941248b4e541d",
+    "yes_first": -31.625,
+    "no_first": 25.125,
+    "positive": 0
+  },
+  {
+    "code": "8e8905f178ad7cfc1de0f0be",
+    "yes_first": -29.625,
+    "no_first": 26.53125,
+    "positive": 0
+  },
+  {
+    "code": "ce812de896c1b33cb3ab3acf",
+    "yes_first": -27.15625,
+    "no_first": 30.84375,
+    "positive": 0
+  },
+  {
+    "code": "71fa4a4b1c79419728623899",
+    "yes_first": 5.5,
+    "no_first": -33.4375,
+    "positive": 1
+  },
+  {
+    "code": "452c2bf2567a6ff00d3ad879",
+    "yes_first": 23.84375,
+    "no_first": -22.40625,
+    "positive": 1
+  },
+  {
+    "code": "8b90e040413eae184467d71b",
+    "yes_first": -32.171875,
+    "no_first": 29.375,
+    "positive": 0
+  },
+  {
+    "code": "bd5c25f61b1885e5148cfe97",
+    "yes_first": 19.40625,
+    "no_first": -28.78125,
+    "positive": 1
+  },
+  {
+    "code": "0c57e240c9621dffbfc5444e",
+    "yes_first": -31.8125,
+    "no_first": 27.75,
+    "positive": 0
+  },
+  {
+    "code": "652f0b51a82c3959c9925e3d",
+    "yes_first": 18.5,
+    "no_first": -27.625,
+    "positive": 1
+  },
+  {
+    "code": "a4f268f8253686829ed7a381",
+    "yes_first": 24.59375,
+    "no_first": -18.6875,
+    "positive": 1
+  },
+  {
+    "code": "4eda2d76fe3d5591372a2f03",
+    "yes_first": -29.5,
+    "no_first": 24.46875,
+    "positive": 0
+  },
+  {
+    "code": "4aa2708702338051c9af35fe",
+    "yes_first": 26.625,
+    "no_first": -27.375,
+    "positive": 1
+  },
+  {
+    "code": "260cbee7acf6265f40ac5191",
+    "yes_first": 24.46875,
+    "no_first": -22.65625,
+    "positive": 1
+  },
+  {
+    "code": "d4c1c72aea054cd69cb017cb",
+    "yes_first": -29.5625,
+    "no_first": 26.25,
+    "positive": 0
+  },
+  {
+    "code": "d0c69d990199332067be34bb",
+    "yes_first": -31.125,
+    "no_first": 25.875,
+    "positive": 0
+  },
+  {
+    "code": "ef7e6e47954931d532ef40a8",
+    "yes_first": -31.84375,
+    "no_first": 31.6875,
+    "positive": 0
+  },
+  {
+    "code": "86d3517591493c2ea350cf29",
+    "yes_first": -31.390625,
+    "no_first": 23.0,
+    "positive": 0
+  },
+  {
+    "code": "233b7863f8bd7317a3fc701b",
+    "yes_first": -30.75,
+    "no_first": 25.1875,
+    "positive": 0
+  },
+  {
+    "code": "d7b6d32c74cf64ae265563b4",
+    "yes_first": 24.6875,
+    "no_first": -18.46875,
+    "positive": 1
+  },
+  {
+    "code": "050b5162ff1b8e21d66d42e1",
+    "yes_first": -29.453125,
+    "no_first": 24.78125,
+    "positive": 0
+  },
+  {
+    "code": "21ccbdfdb920668f433fcc64",
+    "yes_first": -31.3125,
+    "no_first": 25.90625,
+    "positive": 0
+  },
+  {
+    "code": "1f04bf47418d8e791d1884b8",
+    "yes_first": -31.84375,
+    "no_first": 26.78125,
+    "positive": 0
+  },
+  {
+    "code": "98dd8562c59c052c45be3430",
+    "yes_first": -31.28125,
+    "no_first": 24.625,
+    "positive": 0
+  },
+  {
+    "code": "624f257b6c2da51c13f0bfcd",
+    "yes_first": -31.1875,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "c28dd407e6d8c22415acf867",
+    "yes_first": 25.0,
+    "no_first": -20.1875,
+    "positive": 1
+  },
+  {
+    "code": "cb0a2c5fe0fcf8d4825bc68f",
+    "yes_first": 24.65625,
+    "no_first": -19.84375,
+    "positive": 1
+  },
+  {
+    "code": "2d1a5e4c793dccbd156966fe",
+    "yes_first": 26.40625,
+    "no_first": -26.6875,
+    "positive": 1
+  },
+  {
+    "code": "ca0856c42c6d6232c377f946",
+    "yes_first": 24.625,
+    "no_first": -20.59375,
+    "positive": 1
+  },
+  {
+    "code": "3e2c698bd854e41e5209d396",
+    "yes_first": -31.28125,
+    "no_first": 21.25,
+    "positive": 0
+  },
+  {
+    "code": "4e6386e7c97c256cee422e89",
+    "yes_first": -31.0625,
+    "no_first": 26.03125,
+    "positive": 0
+  },
+  {
+    "code": "a5f64d0442d145baf44341f6",
+    "yes_first": -31.65625,
+    "no_first": 30.0625,
+    "positive": 0
+  },
+  {
+    "code": "9f13bba4ffc68f8afc16688d",
+    "yes_first": -31.46875,
+    "no_first": 24.8125,
+    "positive": 0
+  },
+  {
+    "code": "ca01d5370b2b1b197947f225",
+    "yes_first": -31.625,
+    "no_first": 27.78125,
+    "positive": 0
+  },
+  {
+    "code": "011bcc9136f9123b2366461d",
+    "yes_first": -31.09375,
+    "no_first": 26.78125,
+    "positive": 0
+  },
+  {
+    "code": "80dbbd8616853d37a5bbc3a1",
+    "yes_first": 25.03125,
+    "no_first": -24.9375,
+    "positive": 1
+  },
+  {
+    "code": "09c1499fbe2b1d56458f0001",
+    "yes_first": 24.5,
+    "no_first": -18.0625,
+    "positive": 1
+  },
+  {
+    "code": "3af1ab9d74b013defcc93f19",
+    "yes_first": -33.09375,
+    "no_first": 30.90625,
+    "positive": 0
+  },
+  {
+    "code": "333d6c42a0c5ff186d27d84d",
+    "yes_first": 20.625,
+    "no_first": -12.90625,
+    "positive": 1
+  },
+  {
+    "code": "ddca9d907ab57b2a34995ffe",
+    "yes_first": 26.25,
+    "no_first": -26.8125,
+    "positive": 1
+  },
+  {
+    "code": "ecf388d7d893d7d65b909f57",
+    "yes_first": -31.46875,
+    "no_first": 24.8125,
+    "positive": 0
+  },
+  {
+    "code": "338d0db9e11bb948a3490099",
+    "yes_first": -29.46875,
+    "no_first": 26.0625,
+    "positive": 0
+  },
+  {
+    "code": "97105a5f385d5e3f7a983d1a",
+    "yes_first": -14.25,
+    "no_first": 9.875,
+    "positive": 0
+  },
+  {
+    "code": "43345d3b7d71c3087c4816ac",
+    "yes_first": -30.9375,
+    "no_first": 27.71875,
+    "positive": 0
+  },
+  {
+    "code": "6f2f335927b6c588de815bbd",
+    "yes_first": -31.796875,
+    "no_first": 27.84375,
+    "positive": 0
+  },
+  {
+    "code": "189344b9cadcf8bc6916e24e",
+    "yes_first": -30.46875,
+    "no_first": 26.46875,
+    "positive": 0
+  },
+  {
+    "code": "00a4fdde668a3676836f60fa",
+    "yes_first": -30.0625,
+    "no_first": 22.9375,
+    "positive": 0
+  },
+  {
+    "code": "bcffb76fce479548c1f7a127",
+    "yes_first": -31.78125,
+    "no_first": 27.84375,
+    "positive": 0
+  },
+  {
+    "code": "81cf500f1417635ff15ca4bd",
+    "yes_first": -30.0,
+    "no_first": 25.40625,
+    "positive": 0
+  },
+  {
+    "code": "74639aecf8e6ad6a78d5f55e",
+    "yes_first": -30.4375,
+    "no_first": 25.65625,
+    "positive": 0
+  },
+  {
+    "code": "505e93f83be008f304392447",
+    "yes_first": 23.8125,
+    "no_first": -20.65625,
+    "positive": 1
+  },
+  {
+    "code": "b87b8c435ae09934609e20fb",
+    "yes_first": -25.8125,
+    "no_first": 16.3125,
+    "positive": 0
+  },
+  {
+    "code": "878eae3ed90b2b2cab9d3148",
+    "yes_first": 24.59375,
+    "no_first": -19.53125,
+    "positive": 1
+  },
+  {
+    "code": "699f49e305e76c7e4361d9bf",
+    "yes_first": 28.40625,
+    "no_first": -26.875,
+    "positive": 1
+  },
+  {
+    "code": "d325233b6fcbff03137adffd",
+    "yes_first": -31.1875,
+    "no_first": 25.90625,
+    "positive": 0
+  },
+  {
+    "code": "d5c039c9a885a163ea304660",
+    "yes_first": 27.28125,
+    "no_first": -23.5,
+    "positive": 1
+  },
+  {
+    "code": "87e5a4bab541c54770fa5405",
+    "yes_first": -31.375,
+    "no_first": 25.65625,
+    "positive": 0
+  },
+  {
+    "code": "25921e2786e0db7268dfc674",
+    "yes_first": -31.5625,
+    "no_first": 27.6875,
+    "positive": 0
+  },
+  {
+    "code": "a74e71acd9e7836771ac6230",
+    "yes_first": -30.9375,
+    "no_first": 26.25,
+    "positive": 0
+  },
+  {
+    "code": "a14c66020092220a78079d61",
+    "yes_first": -31.890625,
+    "no_first": 28.5,
+    "positive": 0
+  },
+  {
+    "code": "4dcc5f42b71f645d30034391",
+    "yes_first": -31.765625,
+    "no_first": 25.34375,
+    "positive": 0
+  },
+  {
+    "code": "48251b6d16431be488176adf",
+    "yes_first": -31.03125,
+    "no_first": 25.875,
+    "positive": 0
+  },
+  {
+    "code": "43b06a283f5758b744e1535a",
+    "yes_first": -31.0625,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "d9ec5b6856bdcb2d5c580758",
+    "yes_first": 24.125,
+    "no_first": -21.78125,
+    "positive": 1
+  },
+  {
+    "code": "0f15b65127e6eee6a34d3852",
+    "yes_first": 23.15625,
+    "no_first": -20.71875,
+    "positive": 1
+  },
+  {
+    "code": "de19114da38b869bfffd49cc",
+    "yes_first": 23.40625,
+    "no_first": -19.53125,
+    "positive": 1
+  },
+  {
+    "code": "0bcaf5e4e47bb602fee53175",
+    "yes_first": 20.78125,
+    "no_first": -9.65625,
+    "positive": 1
+  },
+  {
+    "code": "94a5f6dffc2365d25d27b691",
+    "yes_first": -31.90625,
+    "no_first": 29.8125,
+    "positive": 0
+  },
+  {
+    "code": "955a8783b2ce7445d8e84800",
+    "yes_first": -29.875,
+    "no_first": 25.0,
+    "positive": 0
+  },
+  {
+    "code": "278897ef5bd459f31f6431a5",
+    "yes_first": -30.1875,
+    "no_first": 26.875,
+    "positive": 0
+  },
+  {
+    "code": "da74a901d385e46e8c136afe",
+    "yes_first": -30.84375,
+    "no_first": 26.34375,
+    "positive": 0
+  },
+  {
+    "code": "2927d97bdd929e94375922b2",
+    "yes_first": 24.53125,
+    "no_first": -22.8125,
+    "positive": 1
+  },
+  {
+    "code": "ea15ab6274fcfccb216ba2b2",
+    "yes_first": 24.46875,
+    "no_first": -19.65625,
+    "positive": 1
+  },
+  {
+    "code": "cda281bb84bd5722b226a9c5",
+    "yes_first": -31.125,
+    "no_first": 26.0625,
+    "positive": 0
+  },
+  {
+    "code": "89050db7bb941979589c1acb",
+    "yes_first": -31.0625,
+    "no_first": 26.15625,
+    "positive": 0
+  },
+  {
+    "code": "3bf4dfc550a4cd65fa46f543",
+    "yes_first": -31.6875,
+    "no_first": 27.71875,
+    "positive": 0
+  },
+  {
+    "code": "262ee8543c243865ccd95375",
+    "yes_first": 23.90625,
+    "no_first": -21.34375,
+    "positive": 1
+  },
+  {
+    "code": "8088088e5c1e40705e0bedb9",
+    "yes_first": -31.34375,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "3083cea574836767c5d233f1",
+    "yes_first": -29.3125,
+    "no_first": 26.21875,
+    "positive": 0
+  },
+  {
+    "code": "80aab16bdb637333f06e72db",
+    "yes_first": 16.03125,
+    "no_first": 16.0625,
+    "positive": 0
+  },
+  {
+    "code": "e02f3cfe01870400b7d83762",
+    "yes_first": -29.59375,
+    "no_first": 26.625,
+    "positive": 0
+  },
+  {
+    "code": "0d567f5afdd17ebae06b7440",
+    "yes_first": -32.046875,
+    "no_first": 22.4375,
+    "positive": 0
+  },
+  {
+    "code": "84cd4da737e73beaef43de43",
+    "yes_first": 26.625,
+    "no_first": -26.84375,
+    "positive": 1
+  },
+  {
+    "code": "0505cc8e4e5cf578da6b5879",
+    "yes_first": 24.34375,
+    "no_first": -22.75,
+    "positive": 1
+  },
+  {
+    "code": "1f679eb829b903b3a4bc2085",
+    "yes_first": 11.6875,
+    "no_first": -3.6875,
+    "positive": 1
+  },
+  {
+    "code": "5ebae4ace151916e444dce25",
+    "yes_first": -21.125,
+    "no_first": 16.4375,
+    "positive": 0
+  },
+  {
+    "code": "67e29902811bbaf228436bb6",
+    "yes_first": 6.03125,
+    "no_first": -9.6875,
+    "positive": 1
+  },
+  {
+    "code": "67aaddf3d41959ac2116ecda",
+    "yes_first": -31.078125,
+    "no_first": 26.15625,
+    "positive": 0
+  },
+  {
+    "code": "1615976016882a93e3309490",
+    "yes_first": -31.21875,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "0c51c33533e14608b40bdfc9",
+    "yes_first": 24.5,
+    "no_first": -23.40625,
+    "positive": 1
+  },
+  {
+    "code": "1c9664d60dc95e86368c2e82",
+    "yes_first": 24.3125,
+    "no_first": -18.0,
+    "positive": 1
+  },
+  {
+    "code": "c014147d575622dc2282899b",
+    "yes_first": -31.59375,
+    "no_first": 27.96875,
+    "positive": 0
+  },
+  {
+    "code": "3c9c3e2e41337e96b2095b0e",
+    "yes_first": 24.4375,
+    "no_first": -19.625,
+    "positive": 1
+  },
+  {
+    "code": "ed901e71ccece27f09b72669",
+    "yes_first": -31.90625,
+    "no_first": 26.6875,
+    "positive": 0
+  },
+  {
+    "code": "ebafdcdd07fb8f303f865ab5",
+    "yes_first": 18.71875,
+    "no_first": -28.78125,
+    "positive": 1
+  },
+  {
+    "code": "53a3c1993fda0fcd4774b4ba",
+    "yes_first": 24.09375,
+    "no_first": -21.375,
+    "positive": 1
+  },
+  {
+    "code": "bd396e0e700a4bec4a42c4d1",
+    "yes_first": 24.125,
+    "no_first": -22.59375,
+    "positive": 1
+  },
+  {
+    "code": "9efef7e8556ffa4bba5694cb",
+    "yes_first": -31.796875,
+    "no_first": 27.5625,
+    "positive": 0
+  },
+  {
+    "code": "2de39208a1327060c1ba40f4",
+    "yes_first": -31.671875,
+    "no_first": 27.75,
+    "positive": 0
+  },
+  {
+    "code": "c395774b3689448acc55cd14",
+    "yes_first": 24.5625,
+    "no_first": -22.65625,
+    "positive": 1
+  },
+  {
+    "code": "50fffcd507ad39964b246eb7",
+    "yes_first": -31.75,
+    "no_first": 27.75,
+    "positive": 0
+  },
+  {
+    "code": "9ae492a2c349d0a0ed9972d2",
+    "yes_first": -30.28125,
+    "no_first": 25.5,
+    "positive": 0
+  },
+  {
+    "code": "1e83525b9bca3439f1a6abe1",
+    "yes_first": 25.25,
+    "no_first": -18.3125,
+    "positive": 1
+  },
+  {
+    "code": "c1deabbb46a3405fccd9b28f",
+    "yes_first": -29.40625,
+    "no_first": 26.1875,
+    "positive": 0
+  },
+  {
+    "code": "0991cadbd7a63a0ba23ebce7",
+    "yes_first": -30.90625,
+    "no_first": 25.6875,
+    "positive": 0
+  },
+  {
+    "code": "1d2515b1ced913bc12f5f489",
+    "yes_first": -20.65625,
+    "no_first": 11.0,
+    "positive": 0
+  },
+  {
+    "code": "3e1b92b261022e2cac0ab18d",
+    "yes_first": -31.09375,
+    "no_first": 25.90625,
+    "positive": 0
+  },
+  {
+    "code": "25f4b372ee1fee43caa52747",
+    "yes_first": -30.90625,
+    "no_first": 26.4375,
+    "positive": 0
+  },
+  {
+    "code": "a716bf771f5892af21e12b5a",
+    "yes_first": 24.6875,
+    "no_first": -19.3125,
+    "positive": 1
+  },
+  {
+    "code": "70ae355f839e04f76031f4b6",
+    "yes_first": -31.5,
+    "no_first": 25.15625,
+    "positive": 0
+  },
+  {
+    "code": "385163136eaa41685637307a",
+    "yes_first": 26.96875,
+    "no_first": -21.5,
+    "positive": 1
+  },
+  {
+    "code": "2dcd315b3c93eab8bb7a43a5",
+    "yes_first": -31.0625,
+    "no_first": 26.09375,
+    "positive": 0
+  },
+  {
+    "code": "9e73938cbed3981f3c982acd",
+    "yes_first": -31.125,
+    "no_first": 25.5,
+    "positive": 0
+  },
+  {
+    "code": "1b181dc66f2903b208bee032",
+    "yes_first": -31.65625,
+    "no_first": 25.5625,
+    "positive": 0
+  },
+  {
+    "code": "9f899e3fc705458e813abbc7",
+    "yes_first": 24.84375,
+    "no_first": -18.15625,
+    "positive": 1
+  },
+  {
+    "code": "5ab7a55780f1f6f41c274a5f",
+    "yes_first": -31.15625,
+    "no_first": 25.78125,
+    "positive": 0
+  },
+  {
+    "code": "39eb9e40c1c71dfd794ad6e7",
+    "yes_first": -31.25,
+    "no_first": 25.96875,
+    "positive": 0
+  },
+  {
+    "code": "10192818e97d6323ac648e61",
+    "yes_first": -31.796875,
+    "no_first": 25.65625,
+    "positive": 0
+  },
+  {
+    "code": "0ea69bfa371791f885453553",
+    "yes_first": -11.6875,
+    "no_first": 9.0,
+    "positive": 0
+  },
+  {
+    "code": "e7fccdfb8c21b02481eae410",
+    "yes_first": 24.5,
+    "no_first": -20.78125,
+    "positive": 1
+  },
+  {
+    "code": "4de3b3c3faa2f6d27d8e0635",
+    "yes_first": -31.40625,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "63fe67f4326a95e0a1dbab31",
+    "yes_first": -31.609375,
+    "no_first": 28.09375,
+    "positive": 0
+  },
+  {
+    "code": "3f6f6d30b400496833a719b3",
+    "yes_first": 24.21875,
+    "no_first": -23.25,
+    "positive": 1
+  },
+  {
+    "code": "ed17754af153140ebe64a63a",
+    "yes_first": 24.40625,
+    "no_first": -19.125,
+    "positive": 1
+  },
+  {
+    "code": "b4df5f3211d0c0a1697a7b93",
+    "yes_first": -31.09375,
+    "no_first": 29.90625,
+    "positive": 0
+  },
+  {
+    "code": "c36d8d42814ad577c783b0c0",
+    "yes_first": -29.4375,
+    "no_first": 26.75,
+    "positive": 0
+  },
+  {
+    "code": "94138ff1889bc072d8f47fd1",
+    "yes_first": -31.109375,
+    "no_first": 25.90625,
+    "positive": 0
+  },
+  {
+    "code": "7884ff9a3bc0e76b3fde9bb8",
+    "yes_first": -20.53125,
+    "no_first": 8.4375,
+    "positive": 0
+  },
+  {
+    "code": "fe920ef7c41fad6289473536",
+    "yes_first": -31.5,
+    "no_first": 25.09375,
+    "positive": 0
+  },
+  {
+    "code": "8cd7a56b93322b1b4afa6c0d",
+    "yes_first": 24.875,
+    "no_first": -19.28125,
+    "positive": 1
+  },
+  {
+    "code": "4bddb19b889573f886ff1b52",
+    "yes_first": 26.40625,
+    "no_first": -27.125,
+    "positive": 1
+  },
+  {
+    "code": "0f404d60cd4eb61c3a530e13",
+    "yes_first": -31.53125,
+    "no_first": 25.40625,
+    "positive": 0
+  },
+  {
+    "code": "e1cd26e6e58a9a98813c030b",
+    "yes_first": -31.828125,
+    "no_first": 26.84375,
+    "positive": 0
+  },
+  {
+    "code": "33dccbbdae879fd678cc19e4",
+    "yes_first": -31.0,
+    "no_first": 25.8125,
+    "positive": 0
+  },
+  {
+    "code": "7610e26641d70c04beddfdec",
+    "yes_first": -28.1875,
+    "no_first": 27.875,
+    "positive": 0
+  },
+  {
+    "code": "62a4a46c0b69d11cdd27c0d1",
+    "yes_first": 24.375,
+    "no_first": -20.59375,
+    "positive": 1
+  },
+  {
+    "code": "fd6aeff9895fc23e25f8019a",
+    "yes_first": 25.0,
+    "no_first": -22.40625,
+    "positive": 1
+  },
+  {
+    "code": "d0350480d3791428d1f35445",
+    "yes_first": -31.1875,
+    "no_first": 25.71875,
+    "positive": 0
+  },
+  {
+    "code": "68a406aa1ebd191571f5067a",
+    "yes_first": 24.3125,
+    "no_first": -19.25,
+    "positive": 1
+  },
+  {
+    "code": "5e2924fd95bca208e890c070",
+    "yes_first": 5.375,
+    "no_first": 1.0,
+    "positive": 1
+  },
+  {
+    "code": "4ee02fd8dbe005a6310ae05d",
+    "yes_first": -31.0,
+    "no_first": 25.6875,
+    "positive": 0
+  },
+  {
+    "code": "d488e61a0460fccf327e6321",
+    "yes_first": -31.8125,
+    "no_first": 25.0625,
+    "positive": 0
+  },
+  {
+    "code": "12041841a1c2c8924c6856c6",
+    "yes_first": -31.15625,
+    "no_first": 25.5625,
+    "positive": 0
+  },
+  {
+    "code": "0b22974206120f79d5e03a23",
+    "yes_first": -31.265625,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "89af95b0b285db8d6b70e59a",
+    "yes_first": 25.1875,
+    "no_first": -19.90625,
+    "positive": 1
+  },
+  {
+    "code": "db69a2e2012869a27a3bc689",
+    "yes_first": -31.46875,
+    "no_first": 25.125,
+    "positive": 0
+  },
+  {
+    "code": "358fd0cf1a045636be8be79b",
+    "yes_first": -31.5,
+    "no_first": 25.03125,
+    "positive": 0
+  },
+  {
+    "code": "b021d6a65e4b7c7437037d03",
+    "yes_first": 4.53125,
+    "no_first": 6.875,
+    "positive": 0
+  },
+  {
+    "code": "ab4fe419c154dea3f1a11892",
+    "yes_first": 27.46875,
+    "no_first": -23.71875,
+    "positive": 1
+  },
+  {
+    "code": "7bc43856d9abfeab6ba93873",
+    "yes_first": -31.4375,
+    "no_first": 25.15625,
+    "positive": 0
+  },
+  {
+    "code": "77bfd8f0b2873de22cd3cdea",
+    "yes_first": 24.5,
+    "no_first": -24.59375,
+    "positive": 1
+  },
+  {
+    "code": "12a1454de9eb69ba9e627ad3",
+    "yes_first": 24.1875,
+    "no_first": -24.0,
+    "positive": 1
+  },
+  {
+    "code": "17124e5acf05e8343edb351a",
+    "yes_first": 24.46875,
+    "no_first": -20.5,
+    "positive": 1
+  },
+  {
+    "code": "ec371782b9650aaf942485ba",
+    "yes_first": 24.03125,
+    "no_first": -18.21875,
+    "positive": 1
+  },
+  {
+    "code": "8884eee6221fc71739111911",
+    "yes_first": -31.21875,
+    "no_first": 26.28125,
+    "positive": 0
+  },
+  {
+    "code": "0e2bbe51b97ceb9e3ffe69f0",
+    "yes_first": 24.375,
+    "no_first": -17.78125,
+    "positive": 1
+  },
+  {
+    "code": "57084e72f29df80092602b36",
+    "yes_first": 23.59375,
+    "no_first": -20.78125,
+    "positive": 1
+  },
+  {
+    "code": "8cef99e81135b62710e4a0d3",
+    "yes_first": 24.28125,
+    "no_first": -18.4375,
+    "positive": 1
+  },
+  {
+    "code": "4f1bdf8f3b21c91f61c770a6",
+    "yes_first": -19.25,
+    "no_first": 26.15625,
+    "positive": 0
+  },
+  {
+    "code": "089fe9ac22655e6e6996fd06",
+    "yes_first": -8.5625,
+    "no_first": 14.125,
+    "positive": 0
+  },
+  {
+    "code": "997461a355ea72510b16c5c6",
+    "yes_first": 24.46875,
+    "no_first": -18.71875,
+    "positive": 1
+  },
+  {
+    "code": "11f80cb8179cd15c56788ca6",
+    "yes_first": -30.125,
+    "no_first": 25.65625,
+    "positive": 0
+  },
+  {
+    "code": "33301e61c9164cb08902be75",
+    "yes_first": -23.96875,
+    "no_first": 7.375,
+    "positive": 0
+  },
+  {
+    "code": "9ac4e07804eeceed4f77b1b5",
+    "yes_first": -31.28125,
+    "no_first": 25.65625,
+    "positive": 0
+  },
+  {
+    "code": "30891c3c58679771738c68cb",
+    "yes_first": -31.84375,
+    "no_first": 26.90625,
+    "positive": 0
+  },
+  {
+    "code": "1a5d7320c40df208a8235f26",
+    "yes_first": -31.5,
+    "no_first": 25.0625,
+    "positive": 0
+  },
+  {
+    "code": "fffa61b37b34ef5959764784",
+    "yes_first": -31.0,
+    "no_first": 25.53125,
+    "positive": 0
+  },
+  {
+    "code": "25379e5f3d25a1edd6bff5bf",
+    "yes_first": 24.46875,
+    "no_first": -18.53125,
+    "positive": 1
+  },
+  {
+    "code": "61af551175d5f79db6194055",
+    "yes_first": 24.125,
+    "no_first": -21.21875,
+    "positive": 1
+  },
+  {
+    "code": "a3a446e9d9a9ee8e31903944",
+    "yes_first": -30.09375,
+    "no_first": 25.4375,
+    "positive": 0
+  },
+  {
+    "code": "7ae687c7298d411cd93b24ef",
+    "yes_first": -31.765625,
+    "no_first": 27.875,
+    "positive": 0
+  },
+  {
+    "code": "c9c803cc1eda20efed1118c8",
+    "yes_first": 25.21875,
+    "no_first": -25.03125,
+    "positive": 1
+  },
+  {
+    "code": "bdb3be08dd4700d353027d3a",
+    "yes_first": 24.59375,
+    "no_first": -19.65625,
+    "positive": 1
+  },
+  {
+    "code": "a94e19eb07c3a3272ff4225a",
+    "yes_first": -31.46875,
+    "no_first": 25.46875,
+    "positive": 0
+  },
+  {
+    "code": "b4b7addfaf4dd8b1bbf37d81",
+    "yes_first": -31.15625,
+    "no_first": 25.875,
+    "positive": 0
+  },
+  {
+    "code": "e7b4d0cdac9a59ddfa6d1f81",
+    "yes_first": 24.53125,
+    "no_first": -23.0,
+    "positive": 1
+  },
+  {
+    "code": "a78f5133abf21ad4e5f944e6",
+    "yes_first": -31.4375,
+    "no_first": 25.03125,
+    "positive": 0
+  },
+  {
+    "code": "c6397b551063c2b740b1aa45",
+    "yes_first": 22.28125,
+    "no_first": -12.28125,
+    "positive": 1
+  },
+  {
+    "code": "96e79ed78c3d27b935aecc64",
+    "yes_first": -31.15625,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "20e46298e1d68e8da95d8885",
+    "yes_first": -31.140625,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "e23c67e7203a22c7f2c5a0fe",
+    "yes_first": -29.5,
+    "no_first": 26.46875,
+    "positive": 0
+  },
+  {
+    "code": "210703b10f90e2511d045a51",
+    "yes_first": -31.78125,
+    "no_first": 26.71875,
+    "positive": 0
+  },
+  {
+    "code": "5971f15d1c2938a6dfb94c1c",
+    "yes_first": -24.09375,
+    "no_first": 10.3125,
+    "positive": 0
+  },
+  {
+    "code": "f0413ac95b925ce558972f3b",
+    "yes_first": -31.03125,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "921c23d50298682fbb5ec76a",
+    "yes_first": -31.40625,
+    "no_first": 25.09375,
+    "positive": 0
+  },
+  {
+    "code": "8899e23e14b32f78dfe57e1f",
+    "yes_first": -30.671875,
+    "no_first": 27.75,
+    "positive": 0
+  },
+  {
+    "code": "513898974179642e4d9b5ab5",
+    "yes_first": -31.140625,
+    "no_first": 25.75,
+    "positive": 0
+  },
+  {
+    "code": "ceb9d89268ad121c572cf5f9",
+    "yes_first": 26.75,
+    "no_first": -28.0,
+    "positive": 1
+  },
+  {
+    "code": "51893ac3d0830f212a0ef985",
+    "yes_first": -31.15625,
+    "no_first": 25.96875,
+    "positive": 0
+  },
+  {
+    "code": "d126dc1a67326dbacbfa0f81",
+    "yes_first": 24.8125,
+    "no_first": -20.125,
+    "positive": 1
+  },
+  {
+    "code": "82c9af0d342b7e274a7914cc",
+    "yes_first": -31.71875,
+    "no_first": 25.34375,
+    "positive": 0
+  },
+  {
+    "code": "6a9f93f8badfcfa93deb666e",
+    "yes_first": -29.40625,
+    "no_first": 26.09375,
+    "positive": 0
+  },
+  {
+    "code": "179926ea106637425aa8fc0a",
+    "yes_first": 27.0,
+    "no_first": -26.96875,
+    "positive": 1
+  },
+  {
+    "code": "935760e51da8dbb732ea35c8",
+    "yes_first": -31.625,
+    "no_first": 27.78125,
+    "positive": 0
+  },
+  {
+    "code": "8e573d68c24ad88327a849d0",
+    "yes_first": -29.53125,
+    "no_first": 26.5,
+    "positive": 0
+  },
+  {
+    "code": "cb6736933cbd8e6cf48defb3",
+    "yes_first": -31.234375,
+    "no_first": 26.03125,
+    "positive": 0
+  },
+  {
+    "code": "387ee963813e1617631ce243",
+    "yes_first": 24.625,
+    "no_first": -19.3125,
+    "positive": 1
+  },
+  {
+    "code": "03548bc89e2148475c43b37e",
+    "yes_first": 25.0,
+    "no_first": -18.78125,
+    "positive": 1
+  },
+  {
+    "code": "02c4d72253b9e19e6928d9b1",
+    "yes_first": -31.34375,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "8ab379fef351cbf47c828183",
+    "yes_first": 25.3125,
+    "no_first": -21.71875,
+    "positive": 1
+  },
+  {
+    "code": "a4209546e7706003529579c0",
+    "yes_first": 24.65625,
+    "no_first": -19.8125,
+    "positive": 1
+  },
+  {
+    "code": "448c2617b8646014e908ec80",
+    "yes_first": 10.59375,
+    "no_first": -8.9375,
+    "positive": 1
+  },
+  {
+    "code": "99cf80273c8fb030f59a583c",
+    "yes_first": 20.15625,
+    "no_first": -26.34375,
+    "positive": 1
+  },
+  {
+    "code": "88b964a61e3d4f0e9e9767f5",
+    "yes_first": -31.03125,
+    "no_first": 26.15625,
+    "positive": 0
+  },
+  {
+    "code": "312e263d52a77b80795c2093",
+    "yes_first": -29.59375,
+    "no_first": 26.6875,
+    "positive": 0
+  },
+  {
+    "code": "605fbb82c1be696762498595",
+    "yes_first": 24.625,
+    "no_first": -18.84375,
+    "positive": 1
+  },
+  {
+    "code": "97ed9b0a98eaaa46870ad356",
+    "yes_first": -29.59375,
+    "no_first": 25.78125,
+    "positive": 0
+  },
+  {
+    "code": "cd6ab99e74ab5b026513ff31",
+    "yes_first": -31.28125,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "da22f30a491ac2951d66e562",
+    "yes_first": -31.09375,
+    "no_first": 27.09375,
+    "positive": 0
+  },
+  {
+    "code": "515aae9676d02f002284d937",
+    "yes_first": 26.96875,
+    "no_first": -27.375,
+    "positive": 1
+  },
+  {
+    "code": "231d253b87a9fa58dd738cd5",
+    "yes_first": -31.6875,
+    "no_first": 27.90625,
+    "positive": 0
+  },
+  {
+    "code": "295ee6d5a4afc246dd48cfa9",
+    "yes_first": -31.15625,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "55128867dcd83b549dc3fe79",
+    "yes_first": -28.4375,
+    "no_first": 28.0625,
+    "positive": 0
+  },
+  {
+    "code": "b703436c202a7beb19b67adb",
+    "yes_first": -31.734375,
+    "no_first": 26.4375,
+    "positive": 0
+  },
+  {
+    "code": "7140318498d26719ed987f6f",
+    "yes_first": -31.46875,
+    "no_first": 25.28125,
+    "positive": 0
+  },
+  {
+    "code": "7203434d2f64bc69f5761179",
+    "yes_first": 24.59375,
+    "no_first": -25.03125,
+    "positive": 1
+  },
+  {
+    "code": "a8bd54034d89d058c770185a",
+    "yes_first": -31.375,
+    "no_first": 24.90625,
+    "positive": 0
+  },
+  {
+    "code": "5c9bd592ed9de4bd2b1a8d43",
+    "yes_first": -31.0,
+    "no_first": 25.875,
+    "positive": 0
+  },
+  {
+    "code": "7d75ccd4b3adc3f4a13bbb96",
+    "yes_first": -30.5,
+    "no_first": 24.65625,
+    "positive": 0
+  },
+  {
+    "code": "065d2e579f673231581a1301",
+    "yes_first": 24.875,
+    "no_first": -18.59375,
+    "positive": 1
+  },
+  {
+    "code": "aa1cef42addee7fb376ed4a5",
+    "yes_first": 24.3125,
+    "no_first": -18.25,
+    "positive": 1
+  },
+  {
+    "code": "070c447ace43f7611c4fd1d8",
+    "yes_first": -31.0,
+    "no_first": 26.1875,
+    "positive": 0
+  },
+  {
+    "code": "7ae9fcb43e56fdf847b136db",
+    "yes_first": -31.765625,
+    "no_first": 26.5625,
+    "positive": 0
+  },
+  {
+    "code": "2b6c524d3faa9d0af66e8036",
+    "yes_first": -31.15625,
+    "no_first": 25.75,
+    "positive": 0
+  },
+  {
+    "code": "aa9477e5d8a5c5309518b750",
+    "yes_first": 24.625,
+    "no_first": -23.84375,
+    "positive": 1
+  },
+  {
+    "code": "6c341e8ae0d69d56eec18966",
+    "yes_first": 24.84375,
+    "no_first": -24.59375,
+    "positive": 1
+  },
+  {
+    "code": "dc34221b265096755bc7b299",
+    "yes_first": -31.0625,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "65efd67dcc9848079df4862f",
+    "yes_first": -30.03125,
+    "no_first": 25.40625,
+    "positive": 0
+  },
+  {
+    "code": "d2aa7a3000129813a7411ef1",
+    "yes_first": -30.6875,
+    "no_first": 25.25,
+    "positive": 0
+  },
+  {
+    "code": "f4f40b895ee4c062bf359876",
+    "yes_first": -31.171875,
+    "no_first": 25.78125,
+    "positive": 0
+  },
+  {
+    "code": "8a77e6de085e320b4e9c79fa",
+    "yes_first": 25.125,
+    "no_first": -20.375,
+    "positive": 1
+  },
+  {
+    "code": "fe0b30f2f819a2690068b000",
+    "yes_first": 24.46875,
+    "no_first": -23.25,
+    "positive": 1
+  },
+  {
+    "code": "507e5511a48ead8423c1e73f",
+    "yes_first": -31.15625,
+    "no_first": 29.53125,
+    "positive": 0
+  },
+  {
+    "code": "85e1a96d41cd28ee38b5e5e2",
+    "yes_first": -30.609375,
+    "no_first": 27.5,
+    "positive": 0
+  },
+  {
+    "code": "35771cf02f447e73e0270bfc",
+    "yes_first": -28.28125,
+    "no_first": 28.34375,
+    "positive": 0
+  },
+  {
+    "code": "5538234b206ccfb13a4804fe",
+    "yes_first": 24.9375,
+    "no_first": -20.875,
+    "positive": 1
+  },
+  {
+    "code": "b35dbeb1b674728a18be1047",
+    "yes_first": -31.59375,
+    "no_first": 25.40625,
+    "positive": 0
+  },
+  {
+    "code": "cdb9b87ee330597b129f23be",
+    "yes_first": 12.3125,
+    "no_first": -22.0,
+    "positive": 1
+  },
+  {
+    "code": "1ba0e2f0d1c2d982a9c66cdb",
+    "yes_first": -31.921875,
+    "no_first": 26.6875,
+    "positive": 0
+  },
+  {
+    "code": "0a6f27454dbed0025715b981",
+    "yes_first": -31.125,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "51715396b3c0f2eddb2648b0",
+    "yes_first": -31.546875,
+    "no_first": 27.75,
+    "positive": 0
+  },
+  {
+    "code": "e00ad618e260667758b8e4f9",
+    "yes_first": -31.125,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "66632bec90b87022614c3063",
+    "yes_first": -30.59375,
+    "no_first": 25.5,
+    "positive": 0
+  },
+  {
+    "code": "ed699f3ee262e9f2ac05af2c",
+    "yes_first": -31.6875,
+    "no_first": 27.6875,
+    "positive": 0
+  },
+  {
+    "code": "7e6657ceaf9e1dfb33ebf61e",
+    "yes_first": -31.1875,
+    "no_first": 25.6875,
+    "positive": 0
+  },
+  {
+    "code": "ae2299a163d920f363d6ba66",
+    "yes_first": -8.8125,
+    "no_first": 10.9375,
+    "positive": 0
+  },
+  {
+    "code": "b5fff0152f153fd041280c60",
+    "yes_first": -32.25,
+    "no_first": 29.4375,
+    "positive": 0
+  },
+  {
+    "code": "14eca26db2279f7f7048ecd5",
+    "yes_first": 24.34375,
+    "no_first": -17.65625,
+    "positive": 1
+  },
+  {
+    "code": "046e55b074db872e8bb40946",
+    "yes_first": -31.28125,
+    "no_first": 26.34375,
+    "positive": 0
+  },
+  {
+    "code": "5eeea56b8eefc84cf3c2d07e",
+    "yes_first": -31.46875,
+    "no_first": 25.21875,
+    "positive": 0
+  },
+  {
+    "code": "e64fb90d2cc6e1da3589128f",
+    "yes_first": -30.375,
+    "no_first": 25.5625,
+    "positive": 0
+  },
+  {
+    "code": "95e13dea551f519022ab2611",
+    "yes_first": 24.625,
+    "no_first": -17.59375,
+    "positive": 1
+  },
+  {
+    "code": "6ebbbd25368a7e9ff7d54f2e",
+    "yes_first": 24.90625,
+    "no_first": -18.96875,
+    "positive": 1
+  },
+  {
+    "code": "3e54eb394f3dc0d9a3691035",
+    "yes_first": 25.09375,
+    "no_first": -24.03125,
+    "positive": 1
+  },
+  {
+    "code": "6b7d82ace5562c2bc55747d7",
+    "yes_first": -31.15625,
+    "no_first": 25.78125,
+    "positive": 0
+  },
+  {
+    "code": "f3dbeff65614aa810ebf0d10",
+    "yes_first": -31.15625,
+    "no_first": 25.96875,
+    "positive": 0
+  },
+  {
+    "code": "063c14c6e49461af29a06b4e",
+    "yes_first": 24.8125,
+    "no_first": -23.75,
+    "positive": 1
+  },
+  {
+    "code": "dbd49c6b83e46f9255916f03",
+    "yes_first": 25.375,
+    "no_first": -19.78125,
+    "positive": 1
+  },
+  {
+    "code": "518d3249d0ee6b98ce6855e1",
+    "yes_first": -30.875,
+    "no_first": 26.25,
+    "positive": 0
+  },
+  {
+    "code": "a7658e20c0f776e6c8cd3f2d",
+    "yes_first": 24.59375,
+    "no_first": -23.4375,
+    "positive": 1
+  },
+  {
+    "code": "b063d456205539e7597b0c01",
+    "yes_first": 24.78125,
+    "no_first": -24.4375,
+    "positive": 1
+  },
+  {
+    "code": "3c7142662db40082ab5b1266",
+    "yes_first": -31.0,
+    "no_first": 26.03125,
+    "positive": 0
+  },
+  {
+    "code": "b152b038f2f46200cc7fe0c8",
+    "yes_first": 3.0,
+    "no_first": -5.3125,
+    "positive": 1
+  },
+  {
+    "code": "3742ceaeb34a9c6f7eec7fc1",
+    "yes_first": -25.0625,
+    "no_first": 14.9375,
+    "positive": 0
+  },
+  {
+    "code": "64f307c1d52dbd4616ab7818",
+    "yes_first": -31.09375,
+    "no_first": 25.75,
+    "positive": 0
+  },
+  {
+    "code": "e47455399a58cc7300866e2b",
+    "yes_first": 24.375,
+    "no_first": -21.09375,
+    "positive": 1
+  },
+  {
+    "code": "237e6e23aa371fc838c3d0d3",
+    "yes_first": 24.625,
+    "no_first": -19.84375,
+    "positive": 1
+  },
+  {
+    "code": "63d2817210eeee556b168b10",
+    "yes_first": 23.96875,
+    "no_first": -20.25,
+    "positive": 1
+  },
+  {
+    "code": "49abe1728aae4e62e7731fc7",
+    "yes_first": -30.96875,
+    "no_first": 24.3125,
+    "positive": 0
+  },
+  {
+    "code": "513a03855782c90b0dc3ba28",
+    "yes_first": -31.34375,
+    "no_first": 26.125,
+    "positive": 0
+  },
+  {
+    "code": "9cb116fc86706b9fa52e6ccc",
+    "yes_first": -31.546875,
+    "no_first": 27.5625,
+    "positive": 0
+  },
+  {
+    "code": "e3dd57f93e5d233f928fd148",
+    "yes_first": -31.109375,
+    "no_first": 25.875,
+    "positive": 0
+  },
+  {
+    "code": "a8a85fec57398bb970cca558",
+    "yes_first": -30.5,
+    "no_first": 25.59375,
+    "positive": 0
+  },
+  {
+    "code": "f6f71db7adb2f77c0eba9cfb",
+    "yes_first": -30.59375,
+    "no_first": 23.4375,
+    "positive": 0
+  },
+  {
+    "code": "0adca21c528f5a9d75499801",
+    "yes_first": 22.625,
+    "no_first": 0.4375,
+    "positive": 1
+  },
+  {
+    "code": "ea51e6126ad36da89affd353",
+    "yes_first": 25.09375,
+    "no_first": -23.84375,
+    "positive": 1
+  },
+  {
+    "code": "7093a354e46a297c81af8457",
+    "yes_first": 25.4375,
+    "no_first": -25.8125,
+    "positive": 1
+  },
+  {
+    "code": "f851f9aa9e9ad4b4b8edbe09",
+    "yes_first": 24.40625,
+    "no_first": -20.4375,
+    "positive": 1
+  },
+  {
+    "code": "eb81ce91d6c7ce797179703b",
+    "yes_first": 24.71875,
+    "no_first": -19.375,
+    "positive": 1
+  },
+  {
+    "code": "f0cbb1dc40c04e04dc95c6ff",
+    "yes_first": 25.1875,
+    "no_first": -21.375,
+    "positive": 1
+  },
+  {
+    "code": "3952c58e71b6aa5b1d17b1e0",
+    "yes_first": 24.21875,
+    "no_first": -23.4375,
+    "positive": 1
+  },
+  {
+    "code": "917d2d53523f3f6cae1c241e",
+    "yes_first": 18.0625,
+    "no_first": -11.75,
+    "positive": 1
+  },
+  {
+    "code": "6fb36b73788763c63191617a",
+    "yes_first": -31.09375,
+    "no_first": 25.96875,
+    "positive": 0
+  },
+  {
+    "code": "cf5f143553db85461d3be317",
+    "yes_first": 27.25,
+    "no_first": -24.375,
+    "positive": 1
+  },
+  {
+    "code": "50a7b7d55a9757ad3c2d1aff",
+    "yes_first": -31.09375,
+    "no_first": 25.625,
+    "positive": 0
+  },
+  {
+    "code": "47f35056e71bd8ebd6160de8",
+    "yes_first": 24.96875,
+    "no_first": -23.9375,
+    "positive": 1
+  },
+  {
+    "code": "09e20cca3100d713c5ccbf7b",
+    "yes_first": -29.90625,
+    "no_first": 26.96875,
+    "positive": 0
+  },
+  {
+    "code": "a419bcd8794c946c04637abe",
+    "yes_first": -25.125,
+    "no_first": 15.375,
+    "positive": 0
+  },
+  {
+    "code": "b8eb31b99d71ec5e67b18dc2",
+    "yes_first": -11.09375,
+    "no_first": -3.9375,
+    "positive": 0
+  },
+  {
+    "code": "7601d52f24ccc5ff0bf9e1b1",
+    "yes_first": -31.25,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "7bcbd2a9646bcf418294faf7",
+    "yes_first": 24.53125,
+    "no_first": -19.78125,
+    "positive": 1
+  },
+  {
+    "code": "8590d1816e75be175200b587",
+    "yes_first": -29.46875,
+    "no_first": 25.25,
+    "positive": 0
+  },
+  {
+    "code": "a234b4e13f5cbc558e40bc55",
+    "yes_first": 26.25,
+    "no_first": -31.125,
+    "positive": 1
+  },
+  {
+    "code": "93d8b15e5fe286a6c6d1d052",
+    "yes_first": 20.15625,
+    "no_first": -20.28125,
+    "positive": 1
+  },
+  {
+    "code": "6bbd8843e5e0daff1e331839",
+    "yes_first": -30.21875,
+    "no_first": 25.25,
+    "positive": 0
+  },
+  {
+    "code": "e34df0db010309742abc4ce3",
+    "yes_first": 24.5625,
+    "no_first": -23.75,
+    "positive": 1
+  },
+  {
+    "code": "793c6901b39916b1d5d4b789",
+    "yes_first": -31.71875,
+    "no_first": 27.78125,
+    "positive": 0
+  },
+  {
+    "code": "b9ed8200ec8a7ce7d4cadb9b",
+    "yes_first": 23.71875,
+    "no_first": -22.71875,
+    "positive": 1
+  },
+  {
+    "code": "86d46b833f2dfafd7fb30033",
+    "yes_first": 24.78125,
+    "no_first": -17.8125,
+    "positive": 1
+  },
+  {
+    "code": "77c704d735a861495e21eaad",
+    "yes_first": 24.6875,
+    "no_first": -18.15625,
+    "positive": 1
+  },
+  {
+    "code": "6871fd8917f0c4fe41317ea1",
+    "yes_first": -31.125,
+    "no_first": 26.5625,
+    "positive": 0
+  },
+  {
+    "code": "4469b795824bafaa0a858793",
+    "yes_first": -31.78125,
+    "no_first": 27.0,
+    "positive": 0
+  },
+  {
+    "code": "e3635a1280285aa4cec86927",
+    "yes_first": -31.125,
+    "no_first": 25.5625,
+    "positive": 0
+  },
+  {
+    "code": "27972334f0d875835eb113cb",
+    "yes_first": -29.953125,
+    "no_first": 28.28125,
+    "positive": 0
+  },
+  {
+    "code": "6d63c2fd11d2bdb6aefd5d60",
+    "yes_first": 24.71875,
+    "no_first": -24.46875,
+    "positive": 1
+  },
+  {
+    "code": "cc6ed731b824f33b1d6c722b",
+    "yes_first": -29.34375,
+    "no_first": 26.40625,
+    "positive": 0
+  },
+  {
+    "code": "8dfa3ded356ed29115391a0c",
+    "yes_first": 25.46875,
+    "no_first": -23.875,
+    "positive": 1
+  },
+  {
+    "code": "e5c94d89bfaf526b9870cc41",
+    "yes_first": -31.921875,
+    "no_first": 26.8125,
+    "positive": 0
+  },
+  {
+    "code": "f1eb24b117b0978e36bcd899",
+    "yes_first": 24.59375,
+    "no_first": -19.0625,
+    "positive": 1
+  },
+  {
+    "code": "28105c157bf5fcc2173b5208",
+    "yes_first": 27.6875,
+    "no_first": -24.84375,
+    "positive": 1
+  },
+  {
+    "code": "c4c47629da8da9fb1698d4e0",
+    "yes_first": 24.5625,
+    "no_first": -23.4375,
+    "positive": 1
+  },
+  {
+    "code": "a38c7a9dfc8ae9e6bd42a494",
+    "yes_first": -31.34375,
+    "no_first": 24.625,
+    "positive": 0
+  },
+  {
+    "code": "ec1972ba1b7bb8d4f133feb1",
+    "yes_first": 27.34375,
+    "no_first": -21.90625,
+    "positive": 1
+  },
+  {
+    "code": "3abc0712ff7c9edc1ef53e33",
+    "yes_first": -31.1875,
+    "no_first": 25.78125,
+    "positive": 0
+  },
+  {
+    "code": "5369f2009a41a1e3ef9a7117",
+    "yes_first": 24.3125,
+    "no_first": -19.8125,
+    "positive": 1
+  },
+  {
+    "code": "1fe4ce5163b3150817afc933",
+    "yes_first": -29.375,
+    "no_first": 26.4375,
+    "positive": 0
+  },
+  {
+    "code": "af3dbb2745a01f6b620218fd",
+    "yes_first": -25.78125,
+    "no_first": 15.03125,
+    "positive": 0
+  },
+  {
+    "code": "cef4c684ed02e4340652fc72",
+    "yes_first": -31.8125,
+    "no_first": 27.59375,
+    "positive": 0
+  },
+  {
+    "code": "1d3147982432b90ad1822518",
+    "yes_first": 6.6875,
+    "no_first": -6.5,
+    "positive": 1
+  },
+  {
+    "code": "6402e567e1a14006f80ec081",
+    "yes_first": -30.34375,
+    "no_first": 25.5625,
+    "positive": 0
+  },
+  {
+    "code": "a389b4b2840243d4ca05564a",
+    "yes_first": 25.09375,
+    "no_first": -21.40625,
+    "positive": 1
+  },
+  {
+    "code": "1fb20f6b1da72d8fbbc52c9e",
+    "yes_first": -31.25,
+    "no_first": 24.6875,
+    "positive": 0
+  },
+  {
+    "code": "7c7d2326a95f3fe62e61e957",
+    "yes_first": 24.78125,
+    "no_first": -18.84375,
+    "positive": 1
+  },
+  {
+    "code": "c43b645a5052e8e2db7cde66",
+    "yes_first": -31.5,
+    "no_first": 25.3125,
+    "positive": 0
+  },
+  {
+    "code": "b2b5dc2a9229a5190f9b9eae",
+    "yes_first": -30.90625,
+    "no_first": 25.46875,
+    "positive": 0
+  },
+  {
+    "code": "8209d285e9e05a02e3fa6951",
+    "yes_first": 17.375,
+    "no_first": -11.40625,
+    "positive": 1
+  },
+  {
+    "code": "99064ddd9d8d18601187846e",
+    "yes_first": 14.1875,
+    "no_first": 5.8125,
+    "positive": 1
+  },
+  {
+    "code": "d02d757901359f2c29ae1742",
+    "yes_first": -29.3125,
+    "no_first": 26.375,
+    "positive": 0
+  },
+  {
+    "code": "4bedc51dd790bc2358f840d9",
+    "yes_first": 24.25,
+    "no_first": -23.4375,
+    "positive": 1
+  },
+  {
+    "code": "b9099976b365a9599e0d439d",
+    "yes_first": 25.0625,
+    "no_first": -19.5625,
+    "positive": 1
+  },
+  {
+    "code": "c3e6606da1fe0ee423bf8d4f",
+    "yes_first": 24.84375,
+    "no_first": -23.875,
+    "positive": 1
+  },
+  {
+    "code": "a26a0c490a52d2e111b57869",
+    "yes_first": 24.28125,
+    "no_first": -23.375,
+    "positive": 1
+  },
+  {
+    "code": "802dd1ce2011b44ae844af3c",
+    "yes_first": 24.65625,
+    "no_first": -19.625,
+    "positive": 1
+  },
+  {
+    "code": "ac9e80b36f74c8bb91ffb004",
+    "yes_first": 21.65625,
+    "no_first": -21.40625,
+    "positive": 1
+  },
+  {
+    "code": "0b47b1d32e5f81a029296f4f",
+    "yes_first": -30.90625,
+    "no_first": 26.15625,
+    "positive": 0
+  },
+  {
+    "code": "043d949fe54bae3fada54f56",
+    "yes_first": 24.71875,
+    "no_first": -23.03125,
+    "positive": 1
+  },
+  {
+    "code": "c6392ec964bac8187251e358",
+    "yes_first": -30.96875,
+    "no_first": 26.53125,
+    "positive": 0
+  },
+  {
+    "code": "27c2a76bd31be3ba9602c81c",
+    "yes_first": 24.96875,
+    "no_first": -25.03125,
+    "positive": 1
+  },
+  {
+    "code": "d1f76b4914341fa7c91809ee",
+    "yes_first": -29.96875,
+    "no_first": 25.15625,
+    "positive": 0
+  },
+  {
+    "code": "73057fd95a144566b46e9b69",
+    "yes_first": 27.1875,
+    "no_first": -27.84375,
+    "positive": 1
+  },
+  {
+    "code": "d7d9111e3f3a477291ca853f",
+    "yes_first": -30.96875,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "be5cbb0af32876efeb2fd800",
+    "yes_first": 24.625,
+    "no_first": -23.75,
+    "positive": 1
+  },
+  {
+    "code": "6c1481101b0debd20f784bd2",
+    "yes_first": -31.53125,
+    "no_first": 24.9375,
+    "positive": 0
+  },
+  {
+    "code": "cac14bf018345dcd0a5d8cd6",
+    "yes_first": 26.6875,
+    "no_first": -27.28125,
+    "positive": 1
+  },
+  {
+    "code": "e79010973e3f8fde6d8456a7",
+    "yes_first": 19.59375,
+    "no_first": -2.25,
+    "positive": 1
+  },
+  {
+    "code": "84097fd014ad5e9535def60c",
+    "yes_first": 25.25,
+    "no_first": -19.84375,
+    "positive": 1
+  },
+  {
+    "code": "ce676964f798c86b1526df91",
+    "yes_first": -31.234375,
+    "no_first": 26.03125,
+    "positive": 0
+  },
+  {
+    "code": "a8a3d8b3751c81bbe0425cb9",
+    "yes_first": -31.3125,
+    "no_first": 24.875,
+    "positive": 0
+  },
+  {
+    "code": "9735fc93c4db5d36d8ef8ace",
+    "yes_first": -30.1875,
+    "no_first": 25.375,
+    "positive": 0
+  },
+  {
+    "code": "d592910acd4444387ebf822e",
+    "yes_first": -31.1875,
+    "no_first": 25.53125,
+    "positive": 0
+  },
+  {
+    "code": "72f4c938771d795a2f9e9c0a",
+    "yes_first": -29.625,
+    "no_first": 26.59375,
+    "positive": 0
+  },
+  {
+    "code": "06cd408e28b9e58402e9a2e5",
+    "yes_first": -31.15625,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "e546437f2fb30e3c0a24cdea",
+    "yes_first": -31.375,
+    "no_first": 24.71875,
+    "positive": 0
+  },
+  {
+    "code": "65199a1f6f737bd59c195233",
+    "yes_first": 25.625,
+    "no_first": -22.84375,
+    "positive": 1
+  },
+  {
+    "code": "cfc744f5a0a1d6bf91e0b53b",
+    "yes_first": -12.03125,
+    "no_first": -1.875,
+    "positive": 0
+  },
+  {
+    "code": "5d3fe05f4ce3aeb5a5826ab3",
+    "yes_first": -31.078125,
+    "no_first": 25.75,
+    "positive": 0
+  },
+  {
+    "code": "3794aba45768423606d2e621",
+    "yes_first": -31.75,
+    "no_first": 27.46875,
+    "positive": 0
+  },
+  {
+    "code": "86ee24b068772312e11add52",
+    "yes_first": -31.53125,
+    "no_first": 25.5625,
+    "positive": 0
+  },
+  {
+    "code": "7f90046d21f0e183a1f7dd64",
+    "yes_first": 24.46875,
+    "no_first": -19.9375,
+    "positive": 1
+  },
+  {
+    "code": "b1e6148f080f230a155f94c9",
+    "yes_first": -31.65625,
+    "no_first": 30.0,
+    "positive": 0
+  },
+  {
+    "code": "5875a2e7cf8c34d66d7572b6",
+    "yes_first": 24.65625,
+    "no_first": -23.03125,
+    "positive": 1
+  },
+  {
+    "code": "fe32920c162ccb340467ce01",
+    "yes_first": 24.84375,
+    "no_first": -19.25,
+    "positive": 1
+  },
+  {
+    "code": "037c6a0d0065f90451515d8d",
+    "yes_first": 25.6875,
+    "no_first": -18.15625,
+    "positive": 1
+  },
+  {
+    "code": "de5dfe3049be28987cc724e3",
+    "yes_first": -29.5625,
+    "no_first": 26.5625,
+    "positive": 0
+  },
+  {
+    "code": "1e4358b0403c36ec3b8b2ffc",
+    "yes_first": 24.25,
+    "no_first": -20.46875,
+    "positive": 1
+  },
+  {
+    "code": "a8f68c8f10c844a5be4ef564",
+    "yes_first": 24.40625,
+    "no_first": -18.78125,
+    "positive": 1
+  },
+  {
+    "code": "ee8acceb2232e412eb77dbbe",
+    "yes_first": -25.53125,
+    "no_first": 16.4375,
+    "positive": 0
+  },
+  {
+    "code": "47b8614c2fe489f0022b37c3",
+    "yes_first": 24.5,
+    "no_first": -19.40625,
+    "positive": 1
+  },
+  {
+    "code": "7d45c9b076bdc9383b872cbb",
+    "yes_first": -28.4375,
+    "no_first": 27.90625,
+    "positive": 0
+  },
+  {
+    "code": "18455e2e4149c13c660e20eb",
+    "yes_first": 24.46875,
+    "no_first": -18.75,
+    "positive": 1
+  },
+  {
+    "code": "a43b51e671d2904b0eab2779",
+    "yes_first": 24.5625,
+    "no_first": -21.34375,
+    "positive": 1
+  },
+  {
+    "code": "5ac0f9f2e3cc9fdd7d591c79",
+    "yes_first": -25.5,
+    "no_first": 14.96875,
+    "positive": 0
+  },
+  {
+    "code": "b980d72e81fb45fa39bc42fd",
+    "yes_first": -31.625,
+    "no_first": 25.34375,
+    "positive": 0
+  },
+  {
+    "code": "6f644b700c6a95d34db4174e",
+    "yes_first": 24.65625,
+    "no_first": -23.84375,
+    "positive": 1
+  },
+  {
+    "code": "281655527a4a6a91b8eb71e7",
+    "yes_first": 24.09375,
+    "no_first": -20.25,
+    "positive": 1
+  },
+  {
+    "code": "e7b121a6ef831a91c7ea9e58",
+    "yes_first": 24.5625,
+    "no_first": -19.3125,
+    "positive": 1
+  },
+  {
+    "code": "f0e65f0043fb0823e8060b97",
+    "yes_first": -30.03125,
+    "no_first": 25.53125,
+    "positive": 0
+  },
+  {
+    "code": "83bee632f0e21d09a253bada",
+    "yes_first": -31.03125,
+    "no_first": 25.78125,
+    "positive": 0
+  },
+  {
+    "code": "d47306104bf486407d2a9baa",
+    "yes_first": -30.5,
+    "no_first": 14.53125,
+    "positive": 0
+  },
+  {
+    "code": "eee70ba61e81038f763e19d6",
+    "yes_first": 24.84375,
+    "no_first": -18.65625,
+    "positive": 1
+  },
+  {
+    "code": "641068532b139423ac4b108a",
+    "yes_first": -31.640625,
+    "no_first": 28.15625,
+    "positive": 0
+  },
+  {
+    "code": "3d38e31da09260aa162d96b8",
+    "yes_first": -30.0625,
+    "no_first": 22.53125,
+    "positive": 0
+  },
+  {
+    "code": "5724dfca51150ac5c77956f7",
+    "yes_first": 24.875,
+    "no_first": -19.34375,
+    "positive": 1
+  },
+  {
+    "code": "4d6789c6548ee16eb782b497",
+    "yes_first": -25.59375,
+    "no_first": 15.4375,
+    "positive": 0
+  },
+  {
+    "code": "b4af8d38ccf01315464b31ea",
+    "yes_first": 24.46875,
+    "no_first": -22.65625,
+    "positive": 1
+  },
+  {
+    "code": "dbec9fa86e858de9285d4e59",
+    "yes_first": -31.3125,
+    "no_first": 25.75,
+    "positive": 0
+  },
+  {
+    "code": "0a694850b612a2dba6bf0ce1",
+    "yes_first": -31.375,
+    "no_first": 25.0,
+    "positive": 0
+  },
+  {
+    "code": "88fbbb82989dd5135ba9996c",
+    "yes_first": -30.65625,
+    "no_first": 27.71875,
+    "positive": 0
+  },
+  {
+    "code": "07f9c775335d7811e85677b9",
+    "yes_first": -30.59375,
+    "no_first": 27.53125,
+    "positive": 0
+  },
+  {
+    "code": "109bd66c02d240bbf2fa342a",
+    "yes_first": 24.21875,
+    "no_first": -21.125,
+    "positive": 1
+  },
+  {
+    "code": "e7c692d30d21f4adce801ffc",
+    "yes_first": -31.21875,
+    "no_first": 26.15625,
+    "positive": 0
+  },
+  {
+    "code": "ac6bda4b76f1f4c75e6e4a40",
+    "yes_first": 24.5,
+    "no_first": -23.125,
+    "positive": 1
+  },
+  {
+    "code": "ef07ce02f3f3f94e03cb32c8",
+    "yes_first": -30.796875,
+    "no_first": 27.75,
+    "positive": 0
+  },
+  {
+    "code": "eb2d5e424de3c4cddd021de4",
+    "yes_first": 24.875,
+    "no_first": -19.96875,
+    "positive": 1
+  },
+  {
+    "code": "c1a81eef988eb3e4eedd7611",
+    "yes_first": -31.5,
+    "no_first": 25.3125,
+    "positive": 0
+  },
+  {
+    "code": "d27f618646f7f0d0809d29bd",
+    "yes_first": 24.40625,
+    "no_first": -23.65625,
+    "positive": 1
+  },
+  {
+    "code": "c1b563b45fb493cde37fc415",
+    "yes_first": -29.46875,
+    "no_first": 26.375,
+    "positive": 0
+  },
+  {
+    "code": "64de734f4eca2810610439c7",
+    "yes_first": -31.5,
+    "no_first": 25.09375,
+    "positive": 0
+  },
+  {
+    "code": "75a769d55b26f2f495f2029f",
+    "yes_first": -31.21875,
+    "no_first": 25.90625,
+    "positive": 0
+  },
+  {
+    "code": "48a380507a40a31f16aa8dbb",
+    "yes_first": -29.625,
+    "no_first": 26.25,
+    "positive": 0
+  },
+  {
+    "code": "b1a168ecaa8381be36390f86",
+    "yes_first": -29.8125,
+    "no_first": 25.59375,
+    "positive": 0
+  },
+  {
+    "code": "987040debef13003b99735d0",
+    "yes_first": 24.96875,
+    "no_first": -20.21875,
+    "positive": 1
+  },
+  {
+    "code": "f659bdbaf60b905d7a9a6238",
+    "yes_first": 22.96875,
+    "no_first": -2.75,
+    "positive": 1
+  },
+  {
+    "code": "09afcd2403b94b514a7712b6",
+    "yes_first": 25.5625,
+    "no_first": -24.625,
+    "positive": 1
+  },
+  {
+    "code": "c9a423a6d9765988fcf62398",
+    "yes_first": 2.625,
+    "no_first": 19.625,
+    "positive": 0
+  },
+  {
+    "code": "c7291f49ae78128d1cbcf5c2",
+    "yes_first": 25.65625,
+    "no_first": -25.625,
+    "positive": 1
+  },
+  {
+    "code": "3b9c9420a1987ccf2fd35989",
+    "yes_first": -31.15625,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "acd6a9aee60a3fa1d1d6bdb1",
+    "yes_first": -30.296875,
+    "no_first": 25.5625,
+    "positive": 0
+  },
+  {
+    "code": "6bc8f8373a87d159b4eebaae",
+    "yes_first": -31.75,
+    "no_first": 25.25,
+    "positive": 0
+  },
+  {
+    "code": "1026ad6367951ea96a35faf2",
+    "yes_first": 25.3125,
+    "no_first": -22.25,
+    "positive": 1
+  },
+  {
+    "code": "97ea76714ef57a41b360e7f2",
+    "yes_first": 25.25,
+    "no_first": -21.03125,
+    "positive": 1
+  },
+  {
+    "code": "b2c2c6a99b17c076960523a3",
+    "yes_first": 25.28125,
+    "no_first": -26.0,
+    "positive": 1
+  },
+  {
+    "code": "a0447b8cf19d0891d8f89c2b",
+    "yes_first": 24.4375,
+    "no_first": -21.71875,
+    "positive": 1
+  },
+  {
+    "code": "ecaf7d003bac0d98434e478f",
+    "yes_first": 9.25,
+    "no_first": 9.125,
+    "positive": 1
+  },
+  {
+    "code": "0d42eb308a489ce0109a4913",
+    "yes_first": 25.53125,
+    "no_first": -15.9375,
+    "positive": 1
+  },
+  {
+    "code": "a62c23f54965625eb8e696bb",
+    "yes_first": -31.09375,
+    "no_first": 26.3125,
+    "positive": 0
+  },
+  {
+    "code": "80c2422243effb4f8ea63902",
+    "yes_first": -31.6875,
+    "no_first": 27.71875,
+    "positive": 0
+  },
+  {
+    "code": "f4a53c53d68078c3193e8f99",
+    "yes_first": 24.875,
+    "no_first": -23.5,
+    "positive": 1
+  },
+  {
+    "code": "7abe118d2550876ffeb01732",
+    "yes_first": -29.75,
+    "no_first": 25.46875,
+    "positive": 0
+  },
+  {
+    "code": "7e0cc06e013792f3c5f91e35",
+    "yes_first": -31.28125,
+    "no_first": 26.09375,
+    "positive": 0
+  },
+  {
+    "code": "dfb2d8a29b62dd726dfb8900",
+    "yes_first": -31.25,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "7e8aa0366418da1ffe94328b",
+    "yes_first": 25.53125,
+    "no_first": -26.21875,
+    "positive": 1
+  },
+  {
+    "code": "69e77cf8a90acd0960b6a4ba",
+    "yes_first": -31.09375,
+    "no_first": 25.90625,
+    "positive": 0
+  },
+  {
+    "code": "e3ee47ca24969108fe716fc8",
+    "yes_first": 24.5625,
+    "no_first": -20.0625,
+    "positive": 1
+  },
+  {
+    "code": "9e1253310e31dd02ee49016d",
+    "yes_first": -30.9375,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "a6e158580ad610cfc4ee86bc",
+    "yes_first": -28.1875,
+    "no_first": 27.96875,
+    "positive": 0
+  },
+  {
+    "code": "39887d7e95b59b10daa1c4c7",
+    "yes_first": -30.8125,
+    "no_first": 27.5625,
+    "positive": 0
+  },
+  {
+    "code": "23df6db18f292afc8f33337b",
+    "yes_first": -30.78125,
+    "no_first": 25.15625,
+    "positive": 0
+  },
+  {
+    "code": "84a7b9f083dfa40e884c593b",
+    "yes_first": -29.34375,
+    "no_first": 26.53125,
+    "positive": 0
+  },
+  {
+    "code": "c0e56d6f087f09c7d946dcd5",
+    "yes_first": -32.390625,
+    "no_first": 25.6875,
+    "positive": 0
+  },
+  {
+    "code": "77da5d91215f6cd3d531179f",
+    "yes_first": 24.65625,
+    "no_first": -19.0625,
+    "positive": 1
+  },
+  {
+    "code": "6ff72080c1ab356a474b5b75",
+    "yes_first": -31.234375,
+    "no_first": 25.65625,
+    "positive": 0
+  },
+  {
+    "code": "333dd7c1929c9eacf5f01765",
+    "yes_first": 24.25,
+    "no_first": -23.0,
+    "positive": 1
+  },
+  {
+    "code": "5e0e19df21bb0ddabf889815",
+    "yes_first": -31.125,
+    "no_first": 26.375,
+    "positive": 0
+  },
+  {
+    "code": "d6490e9952cddbda8ad97d67",
+    "yes_first": -31.21875,
+    "no_first": 26.09375,
+    "positive": 0
+  },
+  {
+    "code": "9b49e14606dc4b28f2781f3f",
+    "yes_first": 26.53125,
+    "no_first": -27.78125,
+    "positive": 1
+  },
+  {
+    "code": "df578feb759ad0eb4838767c",
+    "yes_first": 16.78125,
+    "no_first": 5.875,
+    "positive": 1
+  },
+  {
+    "code": "179142c5e9e3930e8b511501",
+    "yes_first": -31.125,
+    "no_first": 26.1875,
+    "positive": 0
+  },
+  {
+    "code": "33c12382d830d6ef795b8ce3",
+    "yes_first": 24.40625,
+    "no_first": -18.71875,
+    "positive": 1
+  },
+  {
+    "code": "92802ff271a30e2e659a21d3",
+    "yes_first": -5.75,
+    "no_first": 12.625,
+    "positive": 0
+  },
+  {
+    "code": "3d3f9e557af7ae2b2b7bac89",
+    "yes_first": 27.0,
+    "no_first": -27.6875,
+    "positive": 1
+  },
+  {
+    "code": "aa22f8ece0b5e646c33d1f97",
+    "yes_first": -31.09375,
+    "no_first": 26.1875,
+    "positive": 0
+  },
+  {
+    "code": "2a8144e148b7948d7755dfa3",
+    "yes_first": -31.59375,
+    "no_first": 24.9375,
+    "positive": 0
+  },
+  {
+    "code": "c89b838a10d8f2c0f17f6d5c",
+    "yes_first": 11.0,
+    "no_first": 13.78125,
+    "positive": 0
+  },
+  {
+    "code": "ee74733b34601abbae79393e",
+    "yes_first": -29.53125,
+    "no_first": 26.40625,
+    "positive": 0
+  },
+  {
+    "code": "e6bf1057d76f037488465036",
+    "yes_first": -30.71875,
+    "no_first": 23.8125,
+    "positive": 0
+  },
+  {
+    "code": "8f39483318891d63f4718700",
+    "yes_first": -31.1875,
+    "no_first": 31.03125,
+    "positive": 0
+  },
+  {
+    "code": "bb0aea286e467c3fd38dc1b1",
+    "yes_first": 24.1875,
+    "no_first": -24.25,
+    "positive": 1
+  },
+  {
+    "code": "46d133a1123dee5adf5849c7",
+    "yes_first": 24.90625,
+    "no_first": -19.4375,
+    "positive": 1
+  },
+  {
+    "code": "62e6cad0729933c5a3209578",
+    "yes_first": 24.78125,
+    "no_first": -18.9375,
+    "positive": 1
+  },
+  {
+    "code": "3de73b65920747630ba723e9",
+    "yes_first": 26.6875,
+    "no_first": -27.59375,
+    "positive": 1
+  },
+  {
+    "code": "49098360c365c19a191c0da5",
+    "yes_first": 24.53125,
+    "no_first": -20.75,
+    "positive": 1
+  },
+  {
+    "code": "4fb7fd49f0ca4a6223971e69",
+    "yes_first": -31.0625,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "43991fd9b1530ca2bee5082a",
+    "yes_first": -31.0,
+    "no_first": 25.71875,
+    "positive": 0
+  },
+  {
+    "code": "3656564eeea584896afc9fda",
+    "yes_first": 25.15625,
+    "no_first": -25.78125,
+    "positive": 1
+  },
+  {
+    "code": "5feb04c30e46c1d4e4e36bfe",
+    "yes_first": -31.25,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "c5ebf6284192bb86778b7473",
+    "yes_first": -29.65625,
+    "no_first": 25.375,
+    "positive": 0
+  },
+  {
+    "code": "0ba8399633328976d8daf75d",
+    "yes_first": -31.609375,
+    "no_first": 27.8125,
+    "positive": 0
+  },
+  {
+    "code": "ffca2fab470c4b3e1f285169",
+    "yes_first": -31.71875,
+    "no_first": 25.09375,
+    "positive": 0
+  },
+  {
+    "code": "547d0a2cc4f344ea272f48ac",
+    "yes_first": 24.84375,
+    "no_first": -19.40625,
+    "positive": 1
+  },
+  {
+    "code": "7f67faa2976c3cc9d554bcf2",
+    "yes_first": 21.78125,
+    "no_first": -23.5625,
+    "positive": 1
+  },
+  {
+    "code": "f3b18e22b36abbd64e190cf6",
+    "yes_first": -31.875,
+    "no_first": 26.96875,
+    "positive": 0
+  },
+  {
+    "code": "25cdf6f3524d143fbfdd159d",
+    "yes_first": -31.25,
+    "no_first": 27.5,
+    "positive": 0
+  },
+  {
+    "code": "72c83621faf516bcbe7d3ab3",
+    "yes_first": 23.90625,
+    "no_first": -18.75,
+    "positive": 1
+  },
+  {
+    "code": "d010164e1440df1635e576da",
+    "yes_first": -31.34375,
+    "no_first": 25.0,
+    "positive": 0
+  },
+  {
+    "code": "c950c576207d5b90781cac04",
+    "yes_first": -29.015625,
+    "no_first": 26.28125,
+    "positive": 0
+  },
+  {
+    "code": "2050c62267668ebb8a5ce5f6",
+    "yes_first": 11.46875,
+    "no_first": -8.3125,
+    "positive": 1
+  },
+  {
+    "code": "c65a666ff5b81b3032933346",
+    "yes_first": 25.0,
+    "no_first": -24.1875,
+    "positive": 1
+  },
+  {
+    "code": "648ba8d2eecfbc82b48cb045",
+    "yes_first": -31.125,
+    "no_first": 26.21875,
+    "positive": 0
+  },
+  {
+    "code": "cc0366309f01d2ec21aba20c",
+    "yes_first": -31.625,
+    "no_first": 25.46875,
+    "positive": 0
+  },
+  {
+    "code": "ac474c801a992e48f002f32a",
+    "yes_first": -30.8125,
+    "no_first": 30.875,
+    "positive": 0
+  },
+  {
+    "code": "a5fcd5abed70f8e41e288638",
+    "yes_first": 26.5,
+    "no_first": -27.1875,
+    "positive": 1
+  },
+  {
+    "code": "bb107ada558b2fb4d371e37a",
+    "yes_first": 17.09375,
+    "no_first": -22.75,
+    "positive": 1
+  },
+  {
+    "code": "1755775a3e9f65710a0934cf",
+    "yes_first": 24.21875,
+    "no_first": -22.625,
+    "positive": 1
+  },
+  {
+    "code": "86a088687856fa5277d2f17f",
+    "yes_first": 24.59375,
+    "no_first": -23.15625,
+    "positive": 1
+  },
+  {
+    "code": "c739a027d0e6a6f83457798d",
+    "yes_first": 24.6875,
+    "no_first": -20.09375,
+    "positive": 1
+  },
+  {
+    "code": "e596f2a6ce151b0e7c72c913",
+    "yes_first": 26.96875,
+    "no_first": -27.875,
+    "positive": 1
+  },
+  {
+    "code": "14c588239fa277b0283a566f",
+    "yes_first": -30.625,
+    "no_first": 24.90625,
+    "positive": 0
+  },
+  {
+    "code": "c2cd7799cdcf6db1126b0231",
+    "yes_first": 24.4375,
+    "no_first": -17.15625,
+    "positive": 1
+  },
+  {
+    "code": "f28b87a4532653d7aeb842ee",
+    "yes_first": 24.5,
+    "no_first": -20.875,
+    "positive": 1
+  },
+  {
+    "code": "d644b7e0a8e1d68547d29105",
+    "yes_first": -31.625,
+    "no_first": 25.125,
+    "positive": 0
+  },
+  {
+    "code": "11297fbd9d36bccefdd23f90",
+    "yes_first": -32.078125,
+    "no_first": 29.375,
+    "positive": 0
+  },
+  {
+    "code": "fba44b285791e5cb3e23b155",
+    "yes_first": -31.25,
+    "no_first": 26.53125,
+    "positive": 0
+  },
+  {
+    "code": "a2c5d479372b1b29731743b1",
+    "yes_first": 25.53125,
+    "no_first": -24.0625,
+    "positive": 1
+  },
+  {
+    "code": "3e52f5f0781131a2ca8ae55b",
+    "yes_first": -31.796875,
+    "no_first": 27.15625,
+    "positive": 0
+  },
+  {
+    "code": "a775ca0aa307e1437e7da952",
+    "yes_first": 6.875,
+    "no_first": 17.6875,
+    "positive": 0
+  },
+  {
+    "code": "f431057776d9227ab2b9ec10",
+    "yes_first": -31.0,
+    "no_first": 25.6875,
+    "positive": 0
+  },
+  {
+    "code": "2622a9c2a707c2c68cc66772",
+    "yes_first": 18.5625,
+    "no_first": -26.09375,
+    "positive": 1
+  },
+  {
+    "code": "b34f036293243dab22e854f7",
+    "yes_first": -31.78125,
+    "no_first": 25.0,
+    "positive": 0
+  },
+  {
+    "code": "327f57e3e7f3134dda6dc73c",
+    "yes_first": -31.34375,
+    "no_first": 25.75,
+    "positive": 0
+  },
+  {
+    "code": "6a6ffb91854663473c746c62",
+    "yes_first": -29.625,
+    "no_first": 29.5625,
+    "positive": 0
+  },
+  {
+    "code": "b4c89233eee2eb9ba4a0c135",
+    "yes_first": -31.03125,
+    "no_first": 25.6875,
+    "positive": 0
+  },
+  {
+    "code": "71c43b4fdf5b73897747b6c2",
+    "yes_first": 24.0,
+    "no_first": -22.71875,
+    "positive": 1
+  },
+  {
+    "code": "7c977c4c5982c4fd82d509bb",
+    "yes_first": 24.71875,
+    "no_first": -24.25,
+    "positive": 1
+  },
+  {
+    "code": "e9b622eab22c4e766a7e2005",
+    "yes_first": -31.03125,
+    "no_first": 26.3125,
+    "positive": 0
+  },
+  {
+    "code": "fa645e02f26caa1599e256f5",
+    "yes_first": 24.59375,
+    "no_first": -23.40625,
+    "positive": 1
+  },
+  {
+    "code": "500eef2f757bea31282a1caf",
+    "yes_first": -31.765625,
+    "no_first": 28.1875,
+    "positive": 0
+  },
+  {
+    "code": "4654fb4bbb1f3b74f62b600b",
+    "yes_first": -31.65625,
+    "no_first": 24.96875,
+    "positive": 0
+  },
+  {
+    "code": "3307ae079809cab64aa90626",
+    "yes_first": -31.75,
+    "no_first": 25.375,
+    "positive": 0
+  },
+  {
+    "code": "b42575f45d55d5135c8812bd",
+    "yes_first": 24.84375,
+    "no_first": -20.15625,
+    "positive": 1
+  },
+  {
+    "code": "038b954ea2086856c5309a70",
+    "yes_first": -32.15625,
+    "no_first": 28.625,
+    "positive": 0
+  },
+  {
+    "code": "e992fcf724807a5149f05d5c",
+    "yes_first": -1.375,
+    "no_first": 8.3125,
+    "positive": 0
+  },
+  {
+    "code": "092c2694c696e6742d64ea8c",
+    "yes_first": 26.5625,
+    "no_first": -27.0,
+    "positive": 1
+  },
+  {
+    "code": "cb42710034f4a9cd28d1e45f",
+    "yes_first": -30.703125,
+    "no_first": 28.0625,
+    "positive": 0
+  },
+  {
+    "code": "ecf7bca4f6e0aca3625315a6",
+    "yes_first": -31.4375,
+    "no_first": 24.96875,
+    "positive": 0
+  },
+  {
+    "code": "9c650fe2988245a0ccba992c",
+    "yes_first": 10.3125,
+    "no_first": 20.90625,
+    "positive": 0
+  },
+  {
+    "code": "84bde901eb4b034affd35495",
+    "yes_first": -31.625,
+    "no_first": 25.21875,
+    "positive": 0
+  },
+  {
+    "code": "6733a24fb751203b20e5bd31",
+    "yes_first": -30.59375,
+    "no_first": 25.625,
+    "positive": 0
+  },
+  {
+    "code": "e30bb096888063be33eb14e7",
+    "yes_first": -31.125,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "93e386b259cdc40e09bf443f",
+    "yes_first": -31.1875,
+    "no_first": 26.15625,
+    "positive": 0
+  },
+  {
+    "code": "4e6fab43cc33117d8db814f5",
+    "yes_first": 24.65625,
+    "no_first": -23.0,
+    "positive": 1
+  },
+  {
+    "code": "15930fedf3d0a855a9e736b7",
+    "yes_first": -31.09375,
+    "no_first": 26.0625,
+    "positive": 0
+  },
+  {
+    "code": "04da4846a387720e7580056c",
+    "yes_first": -31.6875,
+    "no_first": 27.46875,
+    "positive": 0
+  },
+  {
+    "code": "423327578152549c24ea3f3d",
+    "yes_first": -31.109375,
+    "no_first": 25.90625,
+    "positive": 0
+  },
+  {
+    "code": "d40d921e4a39d0b6c61005d9",
+    "yes_first": -31.109375,
+    "no_first": 26.375,
+    "positive": 0
+  },
+  {
+    "code": "239562642c6a4cf3701fee83",
+    "yes_first": 23.9375,
+    "no_first": -22.34375,
+    "positive": 1
+  },
+  {
+    "code": "7e3aca33d846127251770eb2",
+    "yes_first": -31.6875,
+    "no_first": 28.09375,
+    "positive": 0
+  },
+  {
+    "code": "029455a5455e637cd242c811",
+    "yes_first": -31.09375,
+    "no_first": 25.75,
+    "positive": 0
+  },
+  {
+    "code": "12d7e25cc17232353877dead",
+    "yes_first": 8.3125,
+    "no_first": -12.25,
+    "positive": 1
+  },
+  {
+    "code": "b1196e407ce6a6c580d69f34",
+    "yes_first": 24.53125,
+    "no_first": -19.90625,
+    "positive": 1
+  },
+  {
+    "code": "6b11e01cc3b63c58985a86b1",
+    "yes_first": 23.78125,
+    "no_first": -20.84375,
+    "positive": 1
+  },
+  {
+    "code": "e6b42da99331879fa5239186",
+    "yes_first": -31.21875,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "bca9170b58bc3f1531ee7447",
+    "yes_first": -30.796875,
+    "no_first": 27.9375,
+    "positive": 0
+  },
+  {
+    "code": "1d1224e4959302b93c188cb1",
+    "yes_first": -30.125,
+    "no_first": 25.6875,
+    "positive": 0
+  },
+  {
+    "code": "2f14fef48e813e05ba89f939",
+    "yes_first": -31.3125,
+    "no_first": 26.125,
+    "positive": 0
+  },
+  {
+    "code": "ce52558d7241f28e45da7476",
+    "yes_first": -31.625,
+    "no_first": 25.0625,
+    "positive": 0
+  },
+  {
+    "code": "5a9bba8513a84c9901a5c1b2",
+    "yes_first": -31.59375,
+    "no_first": 25.0,
+    "positive": 0
+  },
+  {
+    "code": "df5b202330a7240c711268e3",
+    "yes_first": 24.375,
+    "no_first": -20.53125,
+    "positive": 1
+  },
+  {
+    "code": "6e4402a9e3f116dab29b5265",
+    "yes_first": -31.5625,
+    "no_first": 25.28125,
+    "positive": 0
+  },
+  {
+    "code": "9d8da6950133846f6608ec25",
+    "yes_first": 24.625,
+    "no_first": -20.375,
+    "positive": 1
+  },
+  {
+    "code": "9c9e15f84bac8b2dd15d129c",
+    "yes_first": 24.65625,
+    "no_first": -20.3125,
+    "positive": 1
+  },
+  {
+    "code": "9a8a6a7242aacd3ebacfecce",
+    "yes_first": -30.625,
+    "no_first": 27.6875,
+    "positive": 0
+  },
+  {
+    "code": "bb328a66f93ff0e0a277d7f0",
+    "yes_first": -31.21875,
+    "no_first": 26.125,
+    "positive": 0
+  },
+  {
+    "code": "3752b923fd07230bd6f1b153",
+    "yes_first": -31.4375,
+    "no_first": 24.6875,
+    "positive": 0
+  },
+  {
+    "code": "41b556bf579b39b6550cc6bd",
+    "yes_first": -31.03125,
+    "no_first": 26.25,
+    "positive": 0
+  },
+  {
+    "code": "0b507e15e40aeb56a847dc36",
+    "yes_first": -31.5625,
+    "no_first": 24.875,
+    "positive": 0
+  },
+  {
+    "code": "5bc9f46f5459a9d8b06f32f9",
+    "yes_first": -31.625,
+    "no_first": 25.65625,
+    "positive": 0
+  },
+  {
+    "code": "e17d33fd0190a2332154bc57",
+    "yes_first": 4.0625,
+    "no_first": 7.1875,
+    "positive": 0
+  },
+  {
+    "code": "4a553aa1aa16e4fc9c303053",
+    "yes_first": -31.3125,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "33805fe516409c6c96bf1c58",
+    "yes_first": -31.125,
+    "no_first": 25.90625,
+    "positive": 0
+  },
+  {
+    "code": "74b9eee27ac7e04a78afa11a",
+    "yes_first": -31.28125,
+    "no_first": 25.875,
+    "positive": 0
+  },
+  {
+    "code": "60a940b9f2d9aff4b353af2c",
+    "yes_first": -30.6875,
+    "no_first": 25.1875,
+    "positive": 0
+  },
+  {
+    "code": "eba3809060e17f14a605bcdd",
+    "yes_first": 24.71875,
+    "no_first": -19.46875,
+    "positive": 1
+  },
+  {
+    "code": "f1ac96534ee00354ce088bdb",
+    "yes_first": -31.53125,
+    "no_first": 27.40625,
+    "positive": 0
+  },
+  {
+    "code": "10aa6769318c795b936a4004",
+    "yes_first": -31.25,
+    "no_first": 25.96875,
+    "positive": 0
+  },
+  {
+    "code": "04279e90ab70ba914383d4f5",
+    "yes_first": -31.6875,
+    "no_first": 25.25,
+    "positive": 0
+  },
+  {
+    "code": "4daed2c1c568f69e62a9b657",
+    "yes_first": -31.125,
+    "no_first": 26.375,
+    "positive": 0
+  },
+  {
+    "code": "fc2ca82b8cac564e616f6bf7",
+    "yes_first": -31.28125,
+    "no_first": 25.90625,
+    "positive": 0
+  },
+  {
+    "code": "653662297642e50b7c31ed5e",
+    "yes_first": 23.8125,
+    "no_first": -21.9375,
+    "positive": 1
+  },
+  {
+    "code": "b8edd649f3d50732f7eecd71",
+    "yes_first": -30.0,
+    "no_first": 25.8125,
+    "positive": 0
+  },
+  {
+    "code": "1ac5cd621be31d60edef8725",
+    "yes_first": -31.09375,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "8482d99e5e263494bcde31b6",
+    "yes_first": -31.28125,
+    "no_first": 26.9375,
+    "positive": 0
+  },
+  {
+    "code": "53068640fc5bd4d7886e133c",
+    "yes_first": 25.15625,
+    "no_first": -24.65625,
+    "positive": 1
+  },
+  {
+    "code": "951908cbed856b5f957dcae3",
+    "yes_first": -31.875,
+    "no_first": 27.75,
+    "positive": 0
+  },
+  {
+    "code": "e873f92ca163042d7abbf44a",
+    "yes_first": -30.875,
+    "no_first": 26.09375,
+    "positive": 0
+  },
+  {
+    "code": "1bd1a5c297cbaf09c34e5d91",
+    "yes_first": -31.1875,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "9a02c2626032078d29e1ff96",
+    "yes_first": 24.0625,
+    "no_first": -19.25,
+    "positive": 1
+  },
+  {
+    "code": "6195a0896047befc45d62f10",
+    "yes_first": -29.5625,
+    "no_first": 25.4375,
+    "positive": 0
+  },
+  {
+    "code": "9bded03a8b4e5c8af95db5de",
+    "yes_first": -12.625,
+    "no_first": -3.375,
+    "positive": 0
+  },
+  {
+    "code": "cbc9c5de411a223927b06672",
+    "yes_first": 0.125,
+    "no_first": 7.1875,
+    "positive": 0
+  },
+  {
+    "code": "4d4a18ae29c3938da7681a8a",
+    "yes_first": -30.3125,
+    "no_first": 28.625,
+    "positive": 0
+  },
+  {
+    "code": "df359b6bfa092c482fb96390",
+    "yes_first": -30.46875,
+    "no_first": 26.4375,
+    "positive": 0
+  },
+  {
+    "code": "2016c46869e3ed3bbc33cac4",
+    "yes_first": -31.15625,
+    "no_first": 25.96875,
+    "positive": 0
+  },
+  {
+    "code": "ba934536b7df7d4c91fed0b3",
+    "yes_first": -31.3125,
+    "no_first": 25.03125,
+    "positive": 0
+  },
+  {
+    "code": "c3bd182e21977db72cdd6a3f",
+    "yes_first": -31.09375,
+    "no_first": 26.21875,
+    "positive": 0
+  },
+  {
+    "code": "c79a373981da50a50d8dc8e2",
+    "yes_first": 24.84375,
+    "no_first": -24.15625,
+    "positive": 1
+  },
+  {
+    "code": "fc4ff5c4bfb32ac5066a7566",
+    "yes_first": -30.1875,
+    "no_first": 25.40625,
+    "positive": 0
+  },
+  {
+    "code": "b5324c888d672373ba3a2f1a",
+    "yes_first": 24.375,
+    "no_first": -22.28125,
+    "positive": 1
+  },
+  {
+    "code": "de7eedf89e14266e68495e41",
+    "yes_first": 19.78125,
+    "no_first": -15.25,
+    "positive": 1
+  },
+  {
+    "code": "a4367c33fd33232b10e41b17",
+    "yes_first": -32.59375,
+    "no_first": 28.78125,
+    "positive": 0
+  },
+  {
+    "code": "3cd4b4615f4bb4a326c082fe",
+    "yes_first": 24.59375,
+    "no_first": -20.71875,
+    "positive": 1
+  },
+  {
+    "code": "03e78d02989b592de0072365",
+    "yes_first": -31.5,
+    "no_first": 25.25,
+    "positive": 0
+  },
+  {
+    "code": "28dd33b693051a1b637142af",
+    "yes_first": 24.65625,
+    "no_first": -20.4375,
+    "positive": 1
+  },
+  {
+    "code": "4f034e49e0715d4b2b37af5d",
+    "yes_first": -31.515625,
+    "no_first": 27.8125,
+    "positive": 0
+  },
+  {
+    "code": "9817d8c8805942c01008d6f1",
+    "yes_first": 16.53125,
+    "no_first": 2.625,
+    "positive": 1
+  },
+  {
+    "code": "4328234bed2f78154be2ef82",
+    "yes_first": -29.9375,
+    "no_first": 25.6875,
+    "positive": 0
+  },
+  {
+    "code": "8fce588905e8ee66759f04b9",
+    "yes_first": 24.28125,
+    "no_first": -18.59375,
+    "positive": 1
+  },
+  {
+    "code": "9a635893affb8e1db8820ba4",
+    "yes_first": -31.203125,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "4e06c3ce48a69c912deffb3d",
+    "yes_first": 25.96875,
+    "no_first": -26.25,
+    "positive": 1
+  },
+  {
+    "code": "60f31344b4ef045678b04884",
+    "yes_first": -31.15625,
+    "no_first": 25.75,
+    "positive": 0
+  },
+  {
+    "code": "34740d3747623b910a2088fe",
+    "yes_first": 24.75,
+    "no_first": -23.90625,
+    "positive": 1
+  },
+  {
+    "code": "a43588bcd17cbaf163eeecb1",
+    "yes_first": 24.5625,
+    "no_first": -18.8125,
+    "positive": 1
+  },
+  {
+    "code": "585c9612cf658399f00b5385",
+    "yes_first": -31.671875,
+    "no_first": 27.71875,
+    "positive": 0
+  },
+  {
+    "code": "e71ba0b2e537f7b745374f8a",
+    "yes_first": -31.40625,
+    "no_first": 24.8125,
+    "positive": 0
+  },
+  {
+    "code": "1226357464a18802c5fa09a7",
+    "yes_first": -30.640625,
+    "no_first": 27.46875,
+    "positive": 0
+  },
+  {
+    "code": "d4d81b7eb26fd73ddbd42cc4",
+    "yes_first": 14.25,
+    "no_first": -12.96875,
+    "positive": 1
+  },
+  {
+    "code": "8152c359f52e47b652127f6d",
+    "yes_first": -31.609375,
+    "no_first": 28.03125,
+    "positive": 0
+  },
+  {
+    "code": "3e8cc05700e9319522f168f4",
+    "yes_first": -30.8125,
+    "no_first": 27.09375,
+    "positive": 0
+  },
+  {
+    "code": "71684fd7e13cc92ed4d34fde",
+    "yes_first": -27.4375,
+    "no_first": 28.25,
+    "positive": 0
+  },
+  {
+    "code": "acf70c5efbb59b6fcb8a0d55",
+    "yes_first": 24.21875,
+    "no_first": -19.71875,
+    "positive": 1
+  },
+  {
+    "code": "def56a071a79dce4c8115aaa",
+    "yes_first": -31.5,
+    "no_first": 25.03125,
+    "positive": 0
+  },
+  {
+    "code": "cd765fc5b9e31ffcf10b0db6",
+    "yes_first": -26.46875,
+    "no_first": 17.3125,
+    "positive": 0
+  },
+  {
+    "code": "3cab820e9d98befd6c637642",
+    "yes_first": -13.75,
+    "no_first": 9.25,
+    "positive": 0
+  },
+  {
+    "code": "a0bd1a98d9179a5946cda4e8",
+    "yes_first": 25.59375,
+    "no_first": -26.09375,
+    "positive": 1
+  },
+  {
+    "code": "edc756cecd42f7e3c82cd283",
+    "yes_first": 25.875,
+    "no_first": -25.5625,
+    "positive": 1
+  },
+  {
+    "code": "4dbf2de84dcf1f121c3471dd",
+    "yes_first": -31.40625,
+    "no_first": 25.21875,
+    "positive": 0
+  },
+  {
+    "code": "f82be5c0d87c9f9889a90827",
+    "yes_first": 24.53125,
+    "no_first": -20.21875,
+    "positive": 1
+  },
+  {
+    "code": "b7b5db1ead2568e5cd8e8c5b",
+    "yes_first": -31.4375,
+    "no_first": 25.15625,
+    "positive": 0
+  },
+  {
+    "code": "77b0b04445765b2c344371f8",
+    "yes_first": -31.09375,
+    "no_first": 25.71875,
+    "positive": 0
+  },
+  {
+    "code": "627aef06037da8adefc189d6",
+    "yes_first": -29.734375,
+    "no_first": 22.0625,
+    "positive": 0
+  },
+  {
+    "code": "5f16f275512274ee2ace9a9b",
+    "yes_first": 24.71875,
+    "no_first": -25.0,
+    "positive": 1
+  },
+  {
+    "code": "7851e803b3c5a080b781f582",
+    "yes_first": 24.9375,
+    "no_first": -23.3125,
+    "positive": 1
+  },
+  {
+    "code": "40b3f798470af09c526dbdf5",
+    "yes_first": -31.890625,
+    "no_first": 26.84375,
+    "positive": 0
+  },
+  {
+    "code": "07d97894f343142bc192c6b2",
+    "yes_first": -31.15625,
+    "no_first": 25.59375,
+    "positive": 0
+  },
+  {
+    "code": "2327b4ca77f685e50dec7e8a",
+    "yes_first": -31.203125,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "99b73389eb1088ad9c21b867",
+    "yes_first": -30.375,
+    "no_first": 25.6875,
+    "positive": 0
+  },
+  {
+    "code": "04e72c39861eddf7fdd237a4",
+    "yes_first": -31.40625,
+    "no_first": 25.25,
+    "positive": 0
+  },
+  {
+    "code": "2649e93ae76aa674ff4f09b3",
+    "yes_first": 25.1875,
+    "no_first": -19.09375,
+    "positive": 1
+  },
+  {
+    "code": "5e809ed69a82ddbdc591685a",
+    "yes_first": -32.109375,
+    "no_first": 28.90625,
+    "positive": 0
+  },
+  {
+    "code": "e71b386fd23a2afc5edaf8e0",
+    "yes_first": -30.8125,
+    "no_first": 27.5625,
+    "positive": 0
+  },
+  {
+    "code": "6a046455b37e30f3d549b638",
+    "yes_first": -30.0625,
+    "no_first": 25.3125,
+    "positive": 0
+  },
+  {
+    "code": "5a25fb2cd539bfe27dbbd7db",
+    "yes_first": -7.6875,
+    "no_first": 3.625,
+    "positive": 0
+  },
+  {
+    "code": "bf7b8848c05f0cb321f93ac1",
+    "yes_first": -31.1875,
+    "no_first": 25.8125,
+    "positive": 0
+  },
+  {
+    "code": "b42dec4d8642f9d55799296f",
+    "yes_first": -31.59375,
+    "no_first": 27.03125,
+    "positive": 0
+  },
+  {
+    "code": "e653f4d42f3cae07ea3d9cd6",
+    "yes_first": -12.03125,
+    "no_first": -2.6875,
+    "positive": 0
+  },
+  {
+    "code": "824e111187cbcf832ae84feb",
+    "yes_first": 25.0625,
+    "no_first": -19.59375,
+    "positive": 1
+  },
+  {
+    "code": "023b594cc0a98f799a91b60f",
+    "yes_first": -29.28125,
+    "no_first": 29.125,
+    "positive": 0
+  },
+  {
+    "code": "58dc05303004a6025d10c938",
+    "yes_first": 24.8125,
+    "no_first": -16.5,
+    "positive": 1
+  },
+  {
+    "code": "fb68a6976716cdfa870d047e",
+    "yes_first": 24.53125,
+    "no_first": -20.0,
+    "positive": 1
+  },
+  {
+    "code": "8f93e4daa6faf5d96fc8eac1",
+    "yes_first": -31.5,
+    "no_first": 27.75,
+    "positive": 0
+  },
+  {
+    "code": "fc1a277f9a66b5de770b9b06",
+    "yes_first": 24.96875,
+    "no_first": -19.125,
+    "positive": 1
+  },
+  {
+    "code": "375108eb1cf57b0c76370148",
+    "yes_first": 24.53125,
+    "no_first": -25.0,
+    "positive": 1
+  },
+  {
+    "code": "bdbe64844c0b002315011dd0",
+    "yes_first": -29.75,
+    "no_first": 26.96875,
+    "positive": 0
+  },
+  {
+    "code": "ce8d2cf971eed5a0213188e4",
+    "yes_first": -31.28125,
+    "no_first": 25.125,
+    "positive": 0
+  },
+  {
+    "code": "0aecf8b988e0f6f6893c2b31",
+    "yes_first": 24.46875,
+    "no_first": -23.1875,
+    "positive": 1
+  },
+  {
+    "code": "e9a7bd70e2b8e01da6079ba2",
+    "yes_first": 24.3125,
+    "no_first": -18.96875,
+    "positive": 1
+  },
+  {
+    "code": "8ef56a53ba3387ad3ad714a6",
+    "yes_first": 24.625,
+    "no_first": -18.84375,
+    "positive": 1
+  },
+  {
+    "code": "620926e9536b90416ae9b32a",
+    "yes_first": -31.21875,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "d332d401e09b9aa636314a77",
+    "yes_first": -31.6875,
+    "no_first": 27.71875,
+    "positive": 0
+  },
+  {
+    "code": "90768c13b80eb94e26ee0d27",
+    "yes_first": 24.5625,
+    "no_first": -18.84375,
+    "positive": 1
+  },
+  {
+    "code": "d5100cc6b610e10595baef67",
+    "yes_first": 3.0625,
+    "no_first": 3.875,
+    "positive": 0
+  },
+  {
+    "code": "31d6e089bb0c507cad6ee81d",
+    "yes_first": 21.3125,
+    "no_first": -1.0,
+    "positive": 1
+  },
+  {
+    "code": "f104518a7ca7ee4882fd3f07",
+    "yes_first": 25.09375,
+    "no_first": -19.875,
+    "positive": 1
+  },
+  {
+    "code": "2177a6ff037a3730812bd710",
+    "yes_first": -31.21875,
+    "no_first": 25.59375,
+    "positive": 0
+  },
+  {
+    "code": "a855817866e81b68bc8430ad",
+    "yes_first": -29.90625,
+    "no_first": 25.25,
+    "positive": 0
+  },
+  {
+    "code": "6c5819cf280fd8f49cf3ad88",
+    "yes_first": -31.1875,
+    "no_first": 25.59375,
+    "positive": 0
+  },
+  {
+    "code": "d656aa0042b66b4d5480e3ab",
+    "yes_first": -20.09375,
+    "no_first": 6.75,
+    "positive": 0
+  },
+  {
+    "code": "1b1594689c44e60ccbe6b98a",
+    "yes_first": -31.015625,
+    "no_first": 26.1875,
+    "positive": 0
+  },
+  {
+    "code": "888f37675688a648b87f5432",
+    "yes_first": -29.546875,
+    "no_first": 22.4375,
+    "positive": 0
+  },
+  {
+    "code": "c3bb37b7b39b5210f2444a14",
+    "yes_first": -31.4375,
+    "no_first": 25.15625,
+    "positive": 0
+  },
+  {
+    "code": "687d1f8e8a0d6365e31bb279",
+    "yes_first": -28.625,
+    "no_first": 9.3125,
+    "positive": 0
+  },
+  {
+    "code": "4d05e6713ecdd28001fc3c31",
+    "yes_first": -31.671875,
+    "no_first": 30.28125,
+    "positive": 0
+  },
+  {
+    "code": "3528156e4a392551ea6206d7",
+    "yes_first": -31.046875,
+    "no_first": 29.40625,
+    "positive": 0
+  },
+  {
+    "code": "2bb9002e70b474483d32726b",
+    "yes_first": 25.5625,
+    "no_first": -22.625,
+    "positive": 1
+  },
+  {
+    "code": "d01109bd4ea7dc3d4c32aabf",
+    "yes_first": 24.78125,
+    "no_first": -19.1875,
+    "positive": 1
+  },
+  {
+    "code": "a6cbd06c1a835a96342004e1",
+    "yes_first": 24.5625,
+    "no_first": -18.1875,
+    "positive": 1
+  },
+  {
+    "code": "6e9893b6c66c7cb7df4b1515",
+    "yes_first": 25.15625,
+    "no_first": -20.28125,
+    "positive": 1
+  },
+  {
+    "code": "6ee4656913ec1facb2d246eb",
+    "yes_first": -32.6875,
+    "no_first": 28.96875,
+    "positive": 0
+  },
+  {
+    "code": "03c5162b492634da13a73195",
+    "yes_first": 25.0625,
+    "no_first": -18.65625,
+    "positive": 1
+  },
+  {
+    "code": "cc0180715faa38c802e742fa",
+    "yes_first": -31.203125,
+    "no_first": 25.90625,
+    "positive": 0
+  },
+  {
+    "code": "63655fcfbbb597f6cc7f25cf",
+    "yes_first": 24.28125,
+    "no_first": -23.03125,
+    "positive": 1
+  },
+  {
+    "code": "9e3813124d24a128bb91348e",
+    "yes_first": -31.09375,
+    "no_first": 25.96875,
+    "positive": 0
+  },
+  {
+    "code": "679604c4d086f68ff810af91",
+    "yes_first": -31.25,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "13ef90bd5e4783f4a6259bc5",
+    "yes_first": -31.0,
+    "no_first": 27.28125,
+    "positive": 0
+  },
+  {
+    "code": "52d4c01e5037c235f181f51b",
+    "yes_first": 25.25,
+    "no_first": -25.375,
+    "positive": 1
+  },
+  {
+    "code": "8f2d638cd2a45c20f4a10a5c",
+    "yes_first": 24.1875,
+    "no_first": -20.9375,
+    "positive": 1
+  },
+  {
+    "code": "3d5eedd018fbb30cf14ea9bd",
+    "yes_first": -31.140625,
+    "no_first": 25.625,
+    "positive": 0
+  },
+  {
+    "code": "2051501a3bf9dcf46a17baed",
+    "yes_first": -31.09375,
+    "no_first": 25.71875,
+    "positive": 0
+  },
+  {
+    "code": "5986dba2bacf4a00b2213ea3",
+    "yes_first": -31.40625,
+    "no_first": 24.625,
+    "positive": 0
+  },
+  {
+    "code": "f87a9562731049dd2fdf4266",
+    "yes_first": 24.40625,
+    "no_first": -22.96875,
+    "positive": 1
+  },
+  {
+    "code": "5e69d503b11cf40e4441383c",
+    "yes_first": -30.15625,
+    "no_first": 23.125,
+    "positive": 0
+  },
+  {
+    "code": "83ab7507fca2933bfcf6b62c",
+    "yes_first": 24.6875,
+    "no_first": -18.75,
+    "positive": 1
+  },
+  {
+    "code": "77a3d8945c5a2cb0d1a6aa88",
+    "yes_first": -31.296875,
+    "no_first": 25.875,
+    "positive": 0
+  },
+  {
+    "code": "7da044e476e49c6b3903415a",
+    "yes_first": -30.9375,
+    "no_first": 25.84375,
+    "positive": 0
+  },
+  {
+    "code": "32bca5fa4b35b9f25165cacb",
+    "yes_first": -30.9375,
+    "no_first": 26.65625,
+    "positive": 0
+  },
+  {
+    "code": "31d59df5bfeef81217e3c11c",
+    "yes_first": 26.4375,
+    "no_first": -26.875,
+    "positive": 1
+  },
+  {
+    "code": "1230f85fa19f3d19795517a7",
+    "yes_first": 25.15625,
+    "no_first": -24.25,
+    "positive": 1
+  },
+  {
+    "code": "f4e3073fa7677a3952d1eace",
+    "yes_first": 24.625,
+    "no_first": -18.90625,
+    "positive": 1
+  },
+  {
+    "code": "50d0238409fca424a3893d3b",
+    "yes_first": -31.15625,
+    "no_first": 25.875,
+    "positive": 0
+  },
+  {
+    "code": "cbaafd03feb7262ff431c7bf",
+    "yes_first": 24.28125,
+    "no_first": -19.15625,
+    "positive": 1
+  },
+  {
+    "code": "c18b801ef858b6547a9c785f",
+    "yes_first": 26.21875,
+    "no_first": -26.71875,
+    "positive": 1
+  },
+  {
+    "code": "88b38def739067638f699ad1",
+    "yes_first": 24.625,
+    "no_first": -19.09375,
+    "positive": 1
+  },
+  {
+    "code": "e12f6d75ba7cbbf2ad625432",
+    "yes_first": 24.5,
+    "no_first": -19.0,
+    "positive": 1
+  },
+  {
+    "code": "b9fb9f72abfce33466bf6b73",
+    "yes_first": -30.75,
+    "no_first": 26.0625,
+    "positive": 0
+  },
+  {
+    "code": "9081c15befdeef2b4683c7aa",
+    "yes_first": 24.3125,
+    "no_first": -20.34375,
+    "positive": 1
+  },
+  {
+    "code": "dad70803073bc15e10f24865",
+    "yes_first": 24.5625,
+    "no_first": -17.53125,
+    "positive": 1
+  },
+  {
+    "code": "65d2ed1d0cdf70762032fd95",
+    "yes_first": 24.46875,
+    "no_first": -18.1875,
+    "positive": 1
+  },
+  {
+    "code": "8c621606f0bc17a0fc50c875",
+    "yes_first": -32.765625,
+    "no_first": 24.75,
+    "positive": 0
+  },
+  {
+    "code": "f0b87be55290cf8e5d5e293c",
+    "yes_first": -9.0625,
+    "no_first": 18.3125,
+    "positive": 0
+  },
+  {
+    "code": "d20837ca207f04e259394b78",
+    "yes_first": -21.40625,
+    "no_first": -1.375,
+    "positive": 0
+  },
+  {
+    "code": "a7d4348633396e2f226805bd",
+    "yes_first": -31.046875,
+    "no_first": 26.1875,
+    "positive": 0
+  },
+  {
+    "code": "15627dddf5cf0f8c8ead3602",
+    "yes_first": 24.875,
+    "no_first": -19.84375,
+    "positive": 1
+  },
+  {
+    "code": "62bf590d82c6ae115ca0ca99",
+    "yes_first": -31.0625,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "d05860bff88628b4f88d7198",
+    "yes_first": -31.125,
+    "no_first": 26.125,
+    "positive": 0
+  },
+  {
+    "code": "6ae9233fba5db44094628186",
+    "yes_first": -4.5625,
+    "no_first": -8.1875,
+    "positive": 1
+  },
+  {
+    "code": "4b0626079ef2059a95bfca9f",
+    "yes_first": -32.4375,
+    "no_first": 28.75,
+    "positive": 0
+  },
+  {
+    "code": "c8eae9e1dd28ca750b238bab",
+    "yes_first": -31.296875,
+    "no_first": 26.0625,
+    "positive": 0
+  },
+  {
+    "code": "94ccd159c85cb546b170df47",
+    "yes_first": -31.125,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "396c8503e537440fae1e598e",
+    "yes_first": -31.828125,
+    "no_first": 26.25,
+    "positive": 0
+  },
+  {
+    "code": "7cdb8b32f945de40d20de55e",
+    "yes_first": -31.0625,
+    "no_first": 25.375,
+    "positive": 0
+  },
+  {
+    "code": "f9ab71b2a22e08aa265bf45e",
+    "yes_first": -6.5,
+    "no_first": 20.6875,
+    "positive": 0
+  },
+  {
+    "code": "191b690ea65ad52eed7fa8d3",
+    "yes_first": -31.265625,
+    "no_first": 25.90625,
+    "positive": 0
+  },
+  {
+    "code": "0ea0037126c9222edbac6ccf",
+    "yes_first": -30.984375,
+    "no_first": 25.875,
+    "positive": 0
+  },
+  {
+    "code": "69c031dcca15dcf1192f0ec5",
+    "yes_first": 8.5,
+    "no_first": 4.9375,
+    "positive": 1
+  },
+  {
+    "code": "2edb120b8a4399668461d51b",
+    "yes_first": 24.34375,
+    "no_first": -18.34375,
+    "positive": 1
+  },
+  {
+    "code": "5baf64968c418b459d152f8b",
+    "yes_first": -21.15625,
+    "no_first": 23.875,
+    "positive": 0
+  },
+  {
+    "code": "5346c58519d9c14ff9a61431",
+    "yes_first": 26.75,
+    "no_first": -27.53125,
+    "positive": 1
+  },
+  {
+    "code": "0cb87bc9487329446aa92975",
+    "yes_first": -29.4375,
+    "no_first": 30.78125,
+    "positive": 0
+  },
+  {
+    "code": "3adebc5b7a5259339abf3438",
+    "yes_first": -31.09375,
+    "no_first": 26.0,
+    "positive": 0
+  },
+  {
+    "code": "e4caf53db0310452ea1b6442",
+    "yes_first": -31.65625,
+    "no_first": 25.5625,
+    "positive": 0
+  },
+  {
+    "code": "2a8406f4ef73f095859b4631",
+    "yes_first": -30.40625,
+    "no_first": 26.5,
+    "positive": 0
+  },
+  {
+    "code": "7b9ef7adb5435162895a11e4",
+    "yes_first": 15.5,
+    "no_first": -16.3125,
+    "positive": 1
+  },
+  {
+    "code": "b6fa89f0b10fe3df7cd90adf",
+    "yes_first": -31.34375,
+    "no_first": 25.15625,
+    "positive": 0
+  },
+  {
+    "code": "0908bcb6a8ad1ffb80b6a830",
+    "yes_first": -31.28125,
+    "no_first": 25.65625,
+    "positive": 0
+  },
+  {
+    "code": "efac64dea5a0eab408a71c48",
+    "yes_first": -30.875,
+    "no_first": 32.28125,
+    "positive": 0
+  },
+  {
+    "code": "7d2e2b5bc1383a6ed00988b5",
+    "yes_first": -31.84375,
+    "no_first": 25.5,
+    "positive": 0
+  },
+  {
+    "code": "e83695cf676e94fe15f09aad",
+    "yes_first": -31.84375,
+    "no_first": 29.78125,
+    "positive": 0
+  },
+  {
+    "code": "e7c3c6ddc74ccb847618a9b6",
+    "yes_first": 25.3125,
+    "no_first": -20.65625,
+    "positive": 1
+  },
+  {
+    "code": "8c38f954799f924e4996c82a",
+    "yes_first": -31.140625,
+    "no_first": 29.4375,
+    "positive": 0
+  },
+  {
+    "code": "28d3b27846d365b9e9ac020e",
+    "yes_first": -31.65625,
+    "no_first": 27.75,
+    "positive": 0
+  },
+  {
+    "code": "fe937e3a502025d8ebcdf239",
+    "yes_first": 23.6875,
+    "no_first": -21.375,
+    "positive": 1
+  },
+  {
+    "code": "e65ef821357b04d943fc29c9",
+    "yes_first": -31.4375,
+    "no_first": 25.09375,
+    "positive": 0
+  },
+  {
+    "code": "4b269f4ede10e050139e93d1",
+    "yes_first": -31.578125,
+    "no_first": 27.4375,
+    "positive": 0
+  },
+  {
+    "code": "629751c868497254d59e5841",
+    "yes_first": -31.0625,
+    "no_first": 26.0625,
+    "positive": 0
+  },
+  {
+    "code": "fb6e50bfb6c62b1cdeeabd55",
+    "yes_first": -31.828125,
+    "no_first": 26.8125,
+    "positive": 0
+  },
+  {
+    "code": "e234cd5cda0a712b7cf56cc2",
+    "yes_first": -31.21875,
+    "no_first": 25.96875,
+    "positive": 0
+  },
+  {
+    "code": "0e7006f7db65e830f1f4ee22",
+    "yes_first": -31.15625,
+    "no_first": 26.625,
+    "positive": 0
+  },
+  {
+    "code": "e07423433020c3d06b3ac74a",
+    "yes_first": -5.25,
+    "no_first": 19.875,
+    "positive": 0
+  },
+  {
+    "code": "d8adda432a04a397a102c751",
+    "yes_first": -31.015625,
+    "no_first": 26.25,
+    "positive": 0
+  },
+  {
+    "code": "a06c2bf1c13241dba05f4f68",
+    "yes_first": 24.46875,
+    "no_first": -23.71875,
+    "positive": 1
+  },
+  {
+    "code": "1f81d82ca36af159d3bf0c7a",
+    "yes_first": -24.0,
+    "no_first": 28.09375,
+    "positive": 0
+  },
+  {
+    "code": "fc58b5c222d802acfa50034b",
+    "yes_first": 24.3125,
+    "no_first": -23.5625,
+    "positive": 1
+  },
+  {
+    "code": "9f2035282255661060fb3a74",
+    "yes_first": 24.65625,
+    "no_first": -19.59375,
+    "positive": 1
+  },
+  {
+    "code": "12d8cfabd6ca5045570e35cb",
+    "yes_first": -30.96875,
+    "no_first": 26.0625,
+    "positive": 0
+  },
+  {
+    "code": "2d3239c0e454d7035594b3b6",
+    "yes_first": -31.21875,
+    "no_first": 25.625,
+    "positive": 0
+  },
+  {
+    "code": "119f9341f55e7850c951b65a",
+    "yes_first": -25.40625,
+    "no_first": 17.03125,
+    "positive": 0
+  },
+  {
+    "code": "9a3fcab0205b36d36f2a1c69",
+    "yes_first": -31.625,
+    "no_first": 30.0625,
+    "positive": 0
+  },
+  {
+    "code": "4e36278827d0a628d644dcb0",
+    "yes_first": 24.84375,
+    "no_first": -20.40625,
+    "positive": 1
+  },
+  {
+    "code": "5b9e33e2fc553fce5999c6c7",
+    "yes_first": -28.21875,
+    "no_first": 28.1875,
+    "positive": 0
+  },
+  {
+    "code": "3f522ce3cf7148ee36c18823",
+    "yes_first": -31.0625,
+    "no_first": 26.28125,
+    "positive": 0
+  },
+  {
+    "code": "e4f6b1e7db52d7ca50305297",
+    "yes_first": -32.203125,
+    "no_first": 29.625,
+    "positive": 0
+  },
+  {
+    "code": "5f4eae67de4c77b9689669e1",
+    "yes_first": 24.90625,
+    "no_first": -23.78125,
+    "positive": 1
+  },
+  {
+    "code": "fdbf6f41bad1ca73968593bb",
+    "yes_first": -10.9375,
+    "no_first": 8.875,
+    "positive": 0
+  },
+  {
+    "code": "f5161ff62c28037366a4dd0a",
+    "yes_first": -31.0625,
+    "no_first": 26.125,
+    "positive": 0
+  },
+  {
+    "code": "3e466b0b2ceb41f1241aeff5",
+    "yes_first": -31.046875,
+    "no_first": 25.96875,
+    "positive": 0
+  },
+  {
+    "code": "c2bd94cfb8ec888fd616f7a3",
+    "yes_first": -30.9375,
+    "no_first": 26.65625,
+    "positive": 0
+  },
+  {
+    "code": "9796111c4b8efcbca8c81936",
+    "yes_first": -9.125,
+    "no_first": 13.9375,
+    "positive": 0
+  },
+  {
+    "code": "8c44e44c4bf4a19f694affb0",
+    "yes_first": -31.28125,
+    "no_first": 24.78125,
+    "positive": 0
+  },
+  {
+    "code": "1fc0e4f1e98692270b6dc743",
+    "yes_first": 24.65625,
+    "no_first": -24.625,
+    "positive": 1
+  },
+  {
+    "code": "be26e254d49811f69738535a",
+    "yes_first": -30.28125,
+    "no_first": 25.3125,
+    "positive": 0
+  },
+  {
+    "code": "9fdcc9473e4fbdac1ae339fd",
+    "yes_first": -31.40625,
+    "no_first": 24.65625,
+    "positive": 0
+  },
+  {
+    "code": "6c71be1864d3e3ce453ba172",
+    "yes_first": 26.59375,
+    "no_first": -27.5625,
+    "positive": 1
+  },
+  {
+    "code": "f8d04b93e74b77608249ee61",
+    "yes_first": -31.3125,
+    "no_first": 25.1875,
+    "positive": 0
+  },
+  {
+    "code": "eae25131c3b0a498277a3ce6",
+    "yes_first": 11.0625,
+    "no_first": 6.125,
+    "positive": 1
+  },
+  {
+    "code": "e7a48b824e339846fe5695ae",
+    "yes_first": -31.28125,
+    "no_first": 25.9375,
+    "positive": 0
+  },
+  {
+    "code": "5c89be35e4c5f4275d938f33",
+    "yes_first": -30.625,
+    "no_first": 25.15625,
+    "positive": 0
+  },
+  {
+    "code": "453ea74af6292cb4c019f6ce",
+    "yes_first": -31.5,
+    "no_first": 25.4375,
+    "positive": 0
+  },
+  {
+    "code": "d775c9b46908445659491be2",
+    "yes_first": 24.84375,
+    "no_first": -23.71875,
+    "positive": 1
+  },
+  {
+    "code": "f71346a86164348fc8e22fd6",
+    "yes_first": -31.34375,
+    "no_first": 24.90625,
+    "positive": 0
+  },
+  {
+    "code": "375ac4a987f5a634cc9cec44",
+    "yes_first": -30.75,
+    "no_first": 24.96875,
+    "positive": 0
+  },
+  {
+    "code": "df060e3853e0800d862be23c",
+    "yes_first": -31.125,
+    "no_first": 26.6875,
+    "positive": 0
+  },
+  {
+    "code": "c3ae13b0bf1c198a2b41f469",
+    "yes_first": -30.28125,
+    "no_first": 23.3125,
+    "positive": 0
+  },
+  {
+    "code": "0f699149a2e2131d0433ebed",
+    "yes_first": -32.375,
+    "no_first": 28.53125,
+    "positive": 0
+  },
+  {
+    "code": "7b56f5757626147702d7f923",
+    "yes_first": 26.6875,
+    "no_first": -27.28125,
+    "positive": 1
+  },
+  {
+    "code": "4262a9d38114d3f961fd95f0",
+    "yes_first": 24.53125,
+    "no_first": -17.84375,
+    "positive": 1
+  },
+  {
+    "code": "f29c0dbba3d177d2dee42275",
+    "yes_first": 24.65625,
+    "no_first": -19.5,
+    "positive": 1
+  },
+  {
+    "code": "da789d4972e5e14d7153407c",
+    "yes_first": 8.3125,
+    "no_first": 3.0625,
+    "positive": 1
+  },
+  {
+    "code": "3bb68a74a0faac229c2c6866",
+    "yes_first": -31.8125,
+    "no_first": 27.53125,
+    "positive": 0
+  },
+  {
+    "code": "78cef0e0211e1068fe9f2b11",
+    "yes_first": -31.5625,
+    "no_first": 24.96875,
+    "positive": 0
+  },
+  {
+    "code": "9ad93d8911c520cb7a7be193",
+    "yes_first": -31.21875,
+    "no_first": 25.8125,
+    "positive": 0
+  },
+  {
+    "code": "5372ea26fcdc9fb8e0b3aaa1",
+    "yes_first": 15.0625,
+    "no_first": -16.0,
+    "positive": 1
+  },
+  {
+    "code": "08a250a32fa191523918bfa3",
+    "yes_first": -29.71875,
+    "no_first": 25.25,
+    "positive": 0
+  },
+  {
+    "code": "d012940884ba38c7820c53a2",
+    "yes_first": 20.03125,
+    "no_first": -23.96875,
+    "positive": 1
+  }
+]
