@@ -1,0 +1,15 @@
+{
+  "model": "unsloth/Phi-4-mini-instruct-bnb-4bit",
+  "revision": "cece1fd36f04ff79f55ec861f206ca4e16acea6e",
+  "files": {
+    "generation_config.json": "ff03af49cfe48045c87e61d6ae1d179d03552aa1e97dcf1e095ff7a08ff68f20",
+    "special_tokens_map.json": "e9cb82af5e000eff30e253098bb1e502a6107cc9f9fda107933c5f3b29992f22",
+    "added_tokens.json": "fafa9320e49f63b7cd22b20e962c726fbdf2474985a963678c294e0f57c077d7",
+    "config.json": "5bfab58759fd4d3623ae2039077b372b6938feeeec1dfd336eacc34f0fcce31d",
+    "tokenizer_config.json": "88ae8d2c1598a5d598d60f031c15b83e3ef4ab07889c51b9622d5e6288ac6f79",
+    "merges.txt": "856ce61180bb689282eed6b3a6838bb1f438399be23aefe9d20eb379791fb4ad",
+    "vocab.json": "6cb65a857824fa6615bb1782d95d882617a8bbce1da0317118586b36f39e98bd",
+    "tokenizer.json": "37b10016a39382ff2d24acc20a291ed83243a26c4549ab01f6240e72c6291d56",
+    "model.safetensors": "1865c38a88cffd468a9b2fad5d08b720af7ca2c921a6697df9de69223810870c"
+  }
+}
