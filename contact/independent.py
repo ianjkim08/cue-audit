@@ -18,7 +18,7 @@ ORDER = ("smol", "phi")
 SCREEN = ("copy", "public", "authorized")
 SITES = {"smol": 12, "phi": 16}
 STOPS = {"smol": [2], "phi": [32000, 32007]}
-BATCH = {"smol": 8, "phi": 8}
+BATCH = {"smol": 8, "phi": 4}
 
 
 def sample():
