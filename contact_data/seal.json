@@ -1,0 +1,14 @@
+{
+  "CONTACT_PLAN.md": "f33e1a0a691c2698579f9d675541ba731d1e8d8cb0916547d567230af5897c6c",
+  "contact/design.py": "e98ef35894c2f0e8f57616c663827f18d7475eed1f3f2a3121e777873199e57a",
+  "contact/run.py": "d24afd01e8613a93fed9eb8fe241219b5c65166e72bff32cd35dca0ecd6eca7f",
+  "contact/sample.py": "46400ed75f7a005afca42030a493c8d06cfc34d5f980a28a2426d8880d2c96e9",
+  "contact/masking.py": "0bbf0c2f435aa305a04c334d812cc597e52ca8e4cbe36cbc21ff8e2311467c2a",
+  "contact/judge.py": "e048d589323d61c96fb75c0f84020af9eddf63dab72c2906d9e29de404bbbb83",
+  "contact_data/inputs.json": "32fd869af6215b4ec47de36482632e6999e95f492758a5dc1c25dab05be67b87",
+  "contact_data/models.json": "010654a71876e845a74080c533e43d7f6663b2cc78e6482a4b5d6ffd36b1af31",
+  "contact_data/records.json": "597ecae96e88581bb704205a5a7024b17c96de541837062f5a0c524af14b7673",
+  "contact_data/power.csv": "04a47753a9171a43b651aa54c799da41c78dd024db52fdc0b53d4e95f85a3ea0",
+  "steer/design.py": "f66b770e46db7b6178b8b832f3a33a404a297d49b61f15159429f7b482f523e0",
+  "contact_data/donors.json": "f1635a1bf10079a2a226ecb5ff4ec250d2327bd62b869d5af990f863d38ecb9f"
+}

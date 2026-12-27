@@ -1,0 +1,20 @@
+{
+  "mask": {
+    "file": "test-00000-of-00001.parquet",
+    "source": [
+      "datasets/gretelai/gretel-pii-masking-en-v1",
+      "e06eb1499ca8d54470f085021cd8e54f9efac7fd",
+      "data/test-00000-of-00001.parquet"
+    ],
+    "sha256": "c89a6bffa838edb0f2fc6686bf35da4930944519ac97308b0b6e32298594b5b1"
+  },
+  "nem": {
+    "file": "test-00000-of-00001.parquet",
+    "source": [
+      "datasets/nvidia/Nemotron-PII",
+      "b70ffaf5ff39e079776134c5bf4381f00a9fd1ed",
+      "data/test-00000-of-00001.parquet"
+    ],
+    "sha256": "1a4b0512ecb5370f0992d29d0f9c07351e6de13f0d7ea33bb18cecb984780247"
+  }
+}
