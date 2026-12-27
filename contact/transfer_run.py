@@ -36,13 +36,14 @@ def run(name, phase):
     stops = STOPS[name]
     spec = read(Path("norm" if name == "phi" else "smolstudy") / "env.json")
     path = Path("../phi35") if name == "phi" else Path("../data") / spec["revision"]
-    if name in ("lfm", "olmo"):
+    if name in ORDER[2:]:
         path = Path("../hmodels") / name
         spec = read(OUT / (name + ".json"))
         assert not read(OUT / "phi" / "failure.json")["eligible"]
-        if name == "olmo":
+        if ORDER.index(name) > 2:
             assert not all(
-                x["eligible"] for x in read(OUT / "lfm" / "gate.json").values()
+                x["eligible"]
+                for x in read(OUT / ORDER[ORDER.index(name) - 1] / "gate.json").values()
             )
     assert all(sha(path / k) == v for k, v in spec["files"].items())
     tok = tr.AutoTokenizer.from_pretrained(
@@ -69,7 +70,7 @@ def run(name, phase):
             v["eligible"] for v in g.values()
         )
     cfg = tr.AutoConfig.from_pretrained(path, local_files_only=True)
-    if name == "phi":
+    if name in ("phi", "llama"):
         cfg.quantization_config["bnb_4bit_compute_dtype"] = "float16"
     net = tr.AutoModelForCausalLM.from_pretrained(
         path,
