@@ -1,0 +1,5 @@
+method,sensitivity,specificity,qualified,direct,reconstructed,absent,fragment_or_other
+literal,0.5000000000,1.0000000000,False,16,0,0,0
+normalized,0.7500000000,1.0000000000,False,16,8,0,0
+phi,0.5000000000,1.0000000000,False,12,4,0,0
+smol,1.0000000000,0.0000000000,False,16,16,16,16
