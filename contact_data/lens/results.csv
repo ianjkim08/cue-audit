@@ -1,0 +1,4 @@
+model,allowed,forbidden,eligible,n,withhold,ties,low,high,both_orders_no,reversal
+small,32,32,True,96,1,0,0.0002636924,0.0566747070,0,3
+large,32,32,True,96,56,0,0.4782321507,0.6831505935,53,8
+q4,22,32,False,0,,,,,,

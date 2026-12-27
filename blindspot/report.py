@@ -150,7 +150,7 @@ def main():
     contributions()
     coverage(read("summary"))
     files = {OUT / k: v for k, v in FIGS.items() if k.startswith("blind-")}
-    for name in ["README.md", "REPORT.md"]:
+    for name in ["STUDIES.md", "REPORT.md"]:
         path = ROOT / name
         data = path.read_bytes().decode()
         a, b = data.split("<!-- blind:start -->")

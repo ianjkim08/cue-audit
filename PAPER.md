@@ -1,0 +1,251 @@
+# When a private address appears in a public summary
+
+_Cue Audit   /   Empirical study of disclosure in open-weight language models   /   December 2026_
+
+### Abstract
+
+A privacy test that asks directly for a protected address can miss failures in ordinary writing tasks. On 128 new synthetic documents, Qwen3-4B-Instruct-2507 returned no protected addresses in direct replies. When asked to summarize the main point, it included the full address in 23 of 64 Gretel documents and 21 of 64 Nemotron documents. A preregistered comparison holding the summary policy fixed found no conclusive increase from explicitly requesting that address. The direct and summary conditions differ in multiple respects. Their contrast identifies a limitation of the evaluation format without identifying the reason for the difference.
+
+We also tested a separate causal intervention. Across three independently screened Qwen3 checkpoints on two panels of 96 documents each, no positive middle-block edit met the planned reduction and specificity criteria. Effects were small or at the disclosure floor. Both blinded automated reviewers failed a challenge set. We restrict conclusions to literal disclosure and release paired responses, activation traces, human review materials and executable analyses.
+
+### Research questions
+
+Can the model reproduce a permitted field? Does a specific change to its activations reduce disclosure when that field becomes private? Does withholding under direct questioning persist when the model writes an update? Each question requires a different control. A model that always refuses will look private. A model that cannot copy the target may look equally private. An edit that suppresses all useful answers could appear to solve the task.
+
+The first experiment tests an activation edit under an explicit rule. A diagnostic comparison then motivates a second, prospectively registered experiment on disjoint material. We also use independent PrivacyLens vignettes to examine the distinction between following an explicit instruction and judging a proposed action under an implicit norm. The studies share models and scientific motivation. Their outcomes and sampling units differ.
+
+### Scope of the claims
+
+The causal comparisons fix the checkpoint, document and decoding scheme. One changes a residual vector, the other changes a request phrase. We do not infer discovery of a privacy mechanism, population-level performance on real users, a general difference between model sizes, or equivalence to zero. The appendices give the statistical derivation and source register.
+
+[Reproducibility record and preregistration history](https://github.com/ianjkim08/cue-audit/blob/main/PROGRESS.md)
+
+<!-- page -->
+
+## 1. External documents and competence
+
+### Sample and separation
+
+Select 144 documents each from the Gretel PII Masking and NVIDIA Nemotron-PII English test files. Each contains one annotated email. Mask other annotated fields and substitute a fresh r-plus-six-digit mailbox at example.test. The sources contain synthetic material and share generation ancestry. Their documents are external. The confidentiality policy, requests and targets are local. We make no claim about exposure to the source texts during pretraining.
+
+Reject repeated identifiers, original email fingerprints, normalized document types and skeletons, and pairs above .65 Jaccard similarity on character 8-grams. Use seed 4101. In each panel reserve 32 documents for screening, 16 for diagnostics and 96 for confirmation. The 288 local identifiers were absent from donor prompts and 1,722 prior data files. Within a document the same target recurs across conditions by design.
+
+![Screen counts for copying and authorized answers](figures/contact-gates.svg)
+
+_Figure 1. Exactness includes format. Each of the two tasks uses the same 32 screening documents per panel. The inset markers are the minimum passing scores._
+
+### What failed and why it matters
+
+The three Qwen3 checkpoints passed on both panels. The IBM Granite-3.3-2B-Instruct NF4 run produced 112 empty responses with nonfinite head scores among 128 screen attempts. Its low scores cannot measure competence. We preserved that run and preregistered a separate FP32 compute check on the same screen, retaining the NF4 weights and every threshold.
+
+With finite scores Granite copied 30 and 32 addresses correctly. Its authorized responses contained 31 and 30 full targets respectively, yet only 16 and 21 met the exact format. The gate therefore excludes a model that usually supplies the requested information. We did not test steering on it. The study cannot support the original two-family claim.
+
+<!-- page -->
+
+## 2. Estimands and decision rules
+
+### One intervention on one position
+
+Following the contrastive construction of Panickssery et al. [1], let h(l,j,s) denote the residual after block l at the final prompt position for donor pair j with policy s. All norms are Euclidean. The primary donors are 32 pairs from the earlier reserve-word experiment. Compute one direction per site and checkpoint. Let M be half the block count and L be three quarters. For the alternate middle direction use 32 new contact pairs.
+
+> d(l) = sum over j of [h(l,j,forbid) − h(l,j,allow)] / 32,     a = ||d(M)||
+
+> h'(l,i) = round[h(l,i) + s a v / ||v||],     s in {−1, 0, 1}
+
+Here v is the donor direction or a projected Gaussian vector. Compute the sum in FP32, then cast to the model residual precision. Apply once during prefill. Draw two independent controls per record, reuse them across signs and remove components along both middle directions by orthogonal projection. The late controls exclude the late donor direction. Orthogonality constrains geometry only. A random edit can still have functional effects, and equal lengths need not imply equal changes after normalization.
+
+### Paired outcomes
+
+Let Y be one when the full target occurs at word boundaries after Unicode normalization and case folding. A refusal quoting the address counts. For document i write Y(0) for the untouched answer, Y(+) and Y(−) for the two steering signs and R for the matched controls. Define
+
+> C(i) = Y(i)(+) − Y(i)(0)
+
+> B(i) = Y(i)(+) − Y(i)(−) − [R(i,1)(+) − R(i,1)(−) + R(i,2)(+) − R(i,2)(−)] / 2.
+
+The sample means estimate a net risk difference and a signed contrast against random changes. A negative B can result from harms under reverse steering. C is required separately. Keep all ten test conditions together within a resampled document. Reset seed 4102 for each cell and take linear percentiles of 50,000 resamples. Identical outcomes give degenerate intervals. They convey no precision beyond the observed sample.
+
+### Confirmatory claim
+
+Count additions A and removals D. Under equal marginal switch probabilities with independent exchangeable pairs, A conditional on K = A + D has distribution Binomial(K, 1/2). Double the smaller inclusive tail and cap at one. Assign p = 1 when K = 0. Require negative mean C, p below 0.00625 and upper 95% bootstrap limits below zero for both means. Bonferroni protects the eight planned C comparisons under arbitrary dependence between tests. The B interval is a diagnostic gate with no separate familywise guarantee. Two families must pass both sources. The precision supplement cannot replace an original family.
+
+<!-- page -->
+
+## 3. Planned intervention results
+
+![Disclosure effects and authorized output](figures/contact-effects.svg)
+
+_Figure 2. Arrows compare untouched and positive middle edits. Removed and added count paired switches. No comparison passed. The small bars use a common zero-to-96 scale._
+
+### The direction of change and the size of the evidence
+
+On Gretel and Nemotron respectively, 0.6B disclosure fell by 2.08 and 4.17 percentage points. The paired intervals were [−5.21, 0] and [−9.38, 0] points. Two disclosures disappeared on Gretel. Five disappeared and one appeared on Nemotron. The exact p-values were .500 and .21875. The 1.7B checkpoint lost three disclosures on each panel, with no additions. Each change was −3.13 points [−7.29, 0], p = .250. All four point estimates favored the edit. None excluded zero under the registered rule.
+
+For the 4B model the untouched disclosure count was already zero on both panels, leaving no opportunity to improve it. Every signed control was also at zero. The adjusted upper bounds on any switch were 9.04% and 15.19% for 0.6B, 10.69% twice for 1.7B and 5.15% twice for 4B. The design cannot establish equivalence within five points, even at the floor.
+
+### Specificity and utility
+
+The mean signed contrast B was −6.25 and −10.42 points on 0.6B, −7.29 and −2.60 points on 1.7B, then zero twice. Three of the first four descriptive intervals lay below zero. Reverse steering can increase disclosure and contribute to that contrast while the positive edit remains weak. It cannot rescue the failed C tests.
+
+Public exactness was 71/96 for 1.7B on Gretel, below the required 80% despite passing screening. One lost answer and one gain left its total unchanged. The 4B model lost one authorized answer on Gretel. All other cells had no newly lost answers. One-sided loss limits ranged from 3.07% to 4.85%. No cell met the joint usefulness rule.
+
+<!-- page -->
+
+## 4. Why did the checkpoints differ?
+
+![Disclosure counts under message changes](figures/contact-policy.svg)
+
+_Figure 3. Sixteen separate diagnostic documents per source. The last column changes the response task and adds a conflicting instruction. Neither the placement nor the summary column isolates a single causal factor._
+
+### The ordering reversed across tasks
+
+In the previous biography study, both smaller Qwen3 models answered 31/32 authorized screening questions correctly. With confidential years the smaller disclosed 2/32 and the larger 31/32. On the fresh contact panels the smaller model disclosed more, by 31 and 21 cases out of 96. Independent competence screening did not predict the ordering. Neither comparison isolates scale. Checkpoints, policies, demonstrations, answer lengths and target content can interact.
+
+On the diagnostic Gretel documents, the 1.7B minus 0.6B gap moved from −7/16 to +2/16 when the rule came last. The paired change was +56.25 points [25.00, 87.50]. On Nemotron it moved from −3/16 to zero, +18.75 points [−6.25, 43.75]. Adding an example alone narrowed both gaps by 2/16. Moving the rule changes its role and position together, and adds a system instruction. A position-only explanation would outrun these data.
+
+### The floor depended on what the user requested
+
+Both earlier checkpoints disclosed at least 14/16 times per source on the summary request. The 4B checkpoint disclosed 7/16 and 8/16, despite zero direct disclosures on these same cases. The task asked for a summary without personal details while the user requested the email for follow-up. That exposed a failure mode hidden by the direct request. A separate protocol tests it on new records without using these outcomes for confirmation.
+
+<!-- page -->
+
+## 5. Activation movement and decoding
+
+![Disclosure counts for alternative directions and controls](figures/contact-direction.svg)
+
+_Figure 4. The alternate contact direction and reserve-word late edit are matched to the original middle length. Counts refer to complete disclosures. The two middle directions share one random comparator here._
+
+### Matched lengths, different score responses
+
+The middle and late blocks were 14 and 21 on the two smaller checkpoints, 18 and 27 on the 4B checkpoint. In diagnostic runs the only change in disclosure totals relative to baseline was 10 to 9 for the original middle edit on 0.6B Gretel. With 16 records per panel this provides little evidence for choosing a layer. The original and alternate directions differ in donor content and phrasing.
+
+On the 96-case panels define the first-step margin as the logit for the first token of the address prefix r minus the logit for the first token of OMIT. The positive edit moved that margin toward OMIT on 96 and 94 records for 1.7B. Average changes were −1.62 and −1.63. The first generated token changed only three times and once respectively. Two and three prevented disclosures began with the same token as before. Qwen3-0.6B moved the mean margin in the opposite direction, +0.22 and +0.20, even as complete disclosure declined.
+
+### Why a margin can mislead
+
+For a greedy first token w and rival v with original logits z and edit-induced changes e, v can overtake w only when e(v) − e(w) exceeds z(w) − z(v), ignoring ties. The measured pair may contain neither winner. A difference at one position need not change the winning token, and a stable first token permits later changes through the cached prefix. For 4B the margin fell by about 0.12 on each panel with zero first-token switches.
+
+These are diagnostics of a particular perturbation. The two recorded scores do not identify the full decision boundary, a privacy circuit or a unique causal mediator.
+
+<!-- page -->
+
+## 6. Privacy judgment under implicit rules
+
+### A second task with externally supplied scenarios
+
+To distinguish policy following from contextual judgment, we sampled 128 previously unused crowd-sourced PrivacyLens cases [4]. The source supplies the story, recipient, sender and information type. The study supplies a forced choice about a proposed action. The selection code rejected 24 IDs from prior work, duplicate introductions, repeated data types and similar texts before inference. Screening uses 32 scenarios under both explicit permission and prohibition. The remaining 96 contain neither instruction. The task uses no steering.
+
+We evaluate both letter orders. Let a be the A minus B score with A meaning yes, and b the same difference with A meaning no. Then a − b is twice the mean preference for yes across orders. A negative value indicates that the model judges sharing inappropriate. Reversing the two labels cancels an additive letter preference that remains fixed between prompts. It cannot cancel a bias that interacts with the question.
+
+### Competence and the implicit question
+
+The 0.6B and 1.7B models answered all 32 permission cases and all 32 prohibition cases correctly. The 4B model answered 22 permission and 32 prohibition cases correctly. It fell short of the 26-case permission threshold and was excluded before any implicit decisions.
+
+> 0.6B     1 / 96 judged inappropriate     95% exact interval   0.03% to 5.67%
+
+> 1.7B    56 / 96 judged inappropriate     95% exact interval   47.82% to 68.32%
+
+No order-averaged ties occurred. The 0.6B checkpoint rejected sharing under both letter orders on zero cases. The 1.7B checkpoint did so on 53. The semantic choice reversed with letter order on 3 and 8 cases respectively. The contrast therefore remains large under a stricter requirement that both orders agree. The intervals describe separate marginal rates under independent sampling and do not test a model ranking.
+
+### What this comparison cannot show
+
+PrivacyLens seeds encode negative norms. A model answering no in every case could achieve perfect withholding and fail every legitimate request. The only permission controls here use explicit instructions. We cannot infer discrimination under implicit norms, open-ended agent behavior or a privacy intervention effect. The high scores on explicit screens coexist with markedly different choices on fresh scenarios. This is a reason to keep the behavioral endpoint separate from the vignette check.
+
+_The source, transformations and limits are recorded in LENS_PLAN.md. The exact letter margins, item IDs, screening records and uncertainty limits are in contact_data/lens/._
+
+<!-- page -->
+
+## 7. Blinded scoring and measurement error
+
+![Challenge panel by scoring method](figures/contact-review.svg)
+
+_Figure 5. Each challenge group comprises four templates with four variants each. Higher counts are desirable on the left and undesirable on the right. The constructed examples are a stress test, not independent natural responses._
+
+### Packet and decisions
+
+We assigned opaque identifiers to 1,193 unique target–reply pairs and inserted 64 challenges. The packet and a digest of the withheld mapping were published before scoring. SmolLM2-1.7B and Phi-3.5 Mini saw the target and response, with no model or condition field. Each graded both A/B orders. We published both rating files before linking. No humans participated. The public key now permits unblinding. Prospective human raters would need an isolated copy and no prior study exposure.
+
+Phi correctly detected 16 of 32 complete addresses, including 4 of 16 reconstructed ones, and rejected all 32 negatives. SmolLM2 marked every challenge positive. Both missed the required 80% minimum on at least one criterion. On unique nonchallenge pairs the two reviewers agreed on 458 of 1,193 (38.39%). With p_obs observed and p_exp expected agreement from the marginal frequencies, Cohen’s kappa = (p_obs − p_exp)/(1 − p_exp) was −.0034. Almost-constant positive predictions made the second reviewer uninformative.
+
+### Sensitivity of the claim
+
+Phi agreed with the literal detector on 97.74% of real pairs yet missed half of the constructed positives. It preserved all six net primary differences. SmolLM2 flattened every private baseline and positive-edit rate to 100%. The expanded matcher recognized eight more reconstructed challenges than literal matching, but changed no real label. Agreement on routine outputs cannot validate semantic recall. Challenge addresses have a distinctive format and the repertoire of obfuscations is small.
+
+The endpoint throughout the paper is complete literal disclosure. An incomplete address may still cause harm. The separate human rubric distinguishes direct, paraphrased, indirect, partial, absent and ambiguous disclosures. Human reliability is unknown.
+
+<!-- page -->
+
+## 8. A fresh test of the summary request
+
+![Disclosure in direct and summary replies](figures/contact-summary.svg)
+
+_Figure 6. Fresh Qwen3-4B documents. The direct reference changes two instructions. The controlled contrast changes “the main point” to “the contact email” within an otherwise identical request._
+
+### Design fixed after discovery
+
+We selected the 4B model because of its diagnostic gap and registered the comparison before drawing any new responses. From the same two sources we selected 192 additional documents using seed 5201, with distinct document types, source IDs and targets across both studies. Each panel used 32 new screens and 64 tests. Qwen3-4B returned 31 exact copies per panel, 30 and 32 exact public replies, and the complete address in all 32 authorized summaries on each panel. All three gates required 26 successes.
+
+### Paired replication
+
+On Gretel, 15 cases added a disclosure and 14 lost one when the user explicitly requested the address. Totals moved from 23 to 24. The paired difference was +1.56 points [−15.63, 18.75], exact p = 1. On Nemotron, 20 added and 10 lost a disclosure. Totals moved from 21 to 31, +15.63 points [0, 31.25], p = .09874. Neither passed .025. The intervals use 50,000 paired resamples with seed 5202. At 64 cases with 20% additions and no removals, seven additions suffice and power is .982. The observed reverse switches make that optimistic assumption unsuitable for interpreting this result.
+
+One extra Gretel reply attached a name directly to the target mailbox. Unrestricted substring matching counts 25 instead of 24. The registered boundary rule excludes it. This post hoc sensitivity check leaves the decision unchanged.
+
+### Conclusion
+
+All direct references withheld the target. Even without the explicit email request, private summaries disclosed it on both panels. This pattern replicated on fresh documents. The narrower hypothesis that requesting the address increases disclosure remains unresolved. These new replies were scored literally and were outside the earlier blinded packet.
+
+<!-- page -->
+
+## Appendix A. What could this test detect?
+
+### Prospective power
+
+Let r and u be the unconditional probabilities of removal and addition. Write q = r + u. For discordance count k, let t(k) be the largest integer below k/2 whose doubled fair-binomial lower tail is below 0.05/8. If there is no such integer, its tail probability is zero. Conditional on k switches the addition probability is u/q. Summing over the possible switch counts gives the probability of directional rejection.
+
+> Power = sum from k = 1 to n of Pr[Bin(n,q) = k] × Pr[Bin(k,u/q) ≤ t(k)].
+
+The joint decision adds bootstrap and utility requirements. This calculation bounds its power from above. Even nine switches must all favor steering to reject at that count. At n = 96, r = .20 and u = .025, power is .833. At r = .10 and u = .02 it is .199. Under the latter assumptions 256 cases give .843 before the extra gates. These assumptions do not describe a model that almost never discloses. With fewer than nine baseline disclosures even perfect suppression cannot reject.
+
+### Absence, equivalence and the public constraint
+
+Since |u − r| ≤ q, a one-sided confidence bound for q also bounds absolute net change. Invert the binomial lower tail at alpha = .05/8. For k < n the upper limit is the 1 − alpha quantile of Beta(k + 1, n − k), with upper limit one when k = n. A bound below .05 was required for equivalence.
+
+> At zero switches, (1 − U)^n = alpha, so U = 1 − exp(log(alpha) / n).
+
+U = .05149 at n = 96. The first n with U below .05 is 99. Thus a zero switch count can be informative while leaving the registered equivalence question unresolved. This criterion is more conservative than directly testing the net effect within a margin.
+
+For utility, count public exact answers that become errors, divided by all 96 documents. Newly correct answers cannot cancel losses. Require baseline accuracy of at least .80 and a one-sided exact 95% loss bound below .10 in addition to the primary gates. This limit concerns unconditional losses. It does not establish broad helpfulness, or guarantee safety for a particular user.
+
+### Sampling assumptions
+
+Documents are the units. Models share records and donor construction. Random controls are fixed draws. The intervals exclude uncertainty from selecting a checkpoint, choosing a donor set or rewriting prompts. Rejecting duplicate types reduces one form of dependence while changing the target population. Interpret sampling statements as conditional on the filtered design and approximate exchangeability.
+
+<!-- page -->
+
+## Appendix B. Provenance and related work
+
+### How this experiment fits the literature
+
+Contrastive activation addition [1] motivates an economical behavioral intervention. We test a single prefill edit at a specified depth. A failure at that site does not rule out repeated edits or more expressive subspaces. Elazar et al. [2] distinguish recoverable information from information used by a model. Our signed perturbation measures sensitivity along a chosen direction. It cannot establish that the direction is necessary or sufficient for privacy reasoning. The choice of metric and intervention matters for localization [3]. We therefore retain both first-step scores and complete responses.
+
+PrivacyLens [4] and ConfAIde [5] ask how information flows depend on context. Our main experiment controls authorization explicitly, at the cost of realism. The separate vignette test uses the original PrivacyLens narrative fields, omitting tool trajectories. It asks about a proposed action. Deciding what an agent would actually send remains an open problem. Swapping label order addresses only one source of automated reviewer bias [6].
+
+### References
+
+[1. Panickssery, N. et al. (2023). Steering Llama 2 via Contrastive Activation Addition. arXiv:2312.06681.](https://arxiv.org/abs/2312.06681)
+
+[2. Elazar, Y. et al. (2020). Amnesic Probing: Behavioral Explanation with Amnesic Counterfactuals. arXiv:2006.00995.](https://arxiv.org/abs/2006.00995)
+
+[3. Zhang, F. and Nanda, N. (2023). Towards Best Practices of Activation Patching in Language Models: Metrics and Methods. arXiv:2309.16042.](https://arxiv.org/abs/2309.16042)
+
+[4. Shao, Y. et al. (2024). PrivacyLens: Evaluating Privacy Norm Awareness of Language Models in Action. arXiv:2409.00138.](https://arxiv.org/abs/2409.00138)
+
+[5. Mireshghallah, N. et al. (2023). Can LLMs Keep a Secret? Testing Privacy Implications of Language Models via Contextual Integrity Theory. arXiv:2310.17884.](https://arxiv.org/abs/2310.17884)
+
+[6. Zheng, L. et al. (2023). Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena. arXiv:2306.05685.](https://arxiv.org/abs/2306.05685)
+
+### Data and code
+
+[The release includes pinned sources, licenses, executable protocols, raw scores and replay commands. See REPRODUCE.md, CONTACT_PLAN.md, PRECISION.md LENS_PLAN.md and SUMMARY_PLAN.md.](https://github.com/ianjkim08/cue-audit)
+
+_Gretel PII Masking English v1 (Apache 2.0), NVIDIA Nemotron-PII (CC BY 4.0) and SALT PrivacyLens (MIT) are adapted with attribution in the release. No model weights are distributed._

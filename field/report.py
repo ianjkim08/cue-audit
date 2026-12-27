@@ -265,7 +265,7 @@ def main():
         OUT / key: FIGS[key]
         for key in ("phi-transfer.svg", "phi-tasks.svg", "phi-selection.svg")
     }
-    for name, body in [("README.md", headline(intervals)), ("REPORT.md", details())]:
+    for name, body in [("STUDIES.md", headline(intervals)), ("REPORT.md", details())]:
         p = ROOT / name
         data = p.read_bytes().decode()
         if data.count(BEGIN) != 1 or data.count(END) != 1:
@@ -278,7 +278,7 @@ def main():
         else:
             path.write_bytes(data)
     for key in ("phi-transfer.svg", "phi-tasks.svg", "phi-selection.svg"):
-        if f"(figures/{key})" not in (ROOT / "README.md").read_text(encoding="utf8"):
+        if f"(figures/{key})" not in (ROOT / "STUDIES.md").read_text(encoding="utf8"):
             raise ValueError(key)
     print("Verified Phi reports" if check else "Wrote Phi reports")
 

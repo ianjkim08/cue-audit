@@ -1,3 +1,19 @@
+# 3.1 | Contact transfer
+
+27 December 2026. Reviewed 76398c8, verified 2,193 hashes. Published protocol, power, external inputs and scripts at 38206f6 before screening. Locked donor states and all screens at 93a1b74 before interventions. Both panels qualified for three Qwen checkpoints. Granite failed both gates and remains in the archive. A two-family conclusion is impossible. GPU batches resume with contact.run using the same working directory. Keep the mapping outside the packet until both masked score files are published.
+
+The first Granite run yielded 112 nonfinite head pairs. Treat as a numerical failure. Published FP32 supplement d7d97a7 before restarting. Retain FP16 artifacts in failed/granite. PrivacyLens preflight caught duplicate prefixes and old scenarios. Removed old records, resampled before inference, froze external vignette check at 3598ab3. Run screen then publish locks before test for each study.
+
+Locked the finite precision repeat and PrivacyLens gates at 97c5852. Granite failed public exactness on both sources. Kept the original gate. All three Qwen contact runs ended normally with 2,304 replies each. Re-decoded tokens on the four pinned tokenizers. Maximum relative edit error below .001. Published the 1,257-item shuffled packet and mapping commitment at 1bba14f before any judging. No human labels. PrivacyLens test complete for the two eligible systems. Use separate local scorers before unmasking.
+
+Locked both masked rating files at 6151879, verified the commitment and linked the packet. No primary steering comparison passed. Both model judges failed the challenge criteria. Independent reconstruction passed on six cells. The 4B diagnostic summary case warranted an independent test. Published the observation and fixed a new two-arm request contrast plus direct reference and three screening tasks at 998e1cd. Seed 5201, no reused documents or target identifiers.
+
+Locked the second cohort's gates at 9f0f573. Both sources passed all three screens. All 192 screen and 384 follow-up replies reached native stops. Monitoring disconnected during generation. The same process continued through every batch, with no rerandomization or exclusions. Verified all token decodes and recomputed paired counts and exact probabilities. Direct replies disclosed no addresses. Control summaries disclosed 23/64 and 21/64. Explicit requests yielded 24/64 and 31/64. Neither test passed. A substring-only extra match is reported in the paper.
+
+## Resume after 3.1
+
+Start with REPRODUCE.md and verify_study.py. The release includes the standalone paper, archived study index, human form and critical review. The original protocol, failed numerical run, disjoint qualification gates and negative results remain fixed. Next evidence would come from independently recruited human readers, a separately competent non-Qwen family and externally designed open-ended tasks with positive and negative norms. For new confirmatory work freeze new sources before testing. Do not reuse these discovery or confirmation cases. Check GitHub Actions by exact release SHA for the status of the packaging run.
+
 # Progress and decision log · 3.0
 
 ## Resume here · 26 December 2026

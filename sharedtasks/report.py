@@ -201,7 +201,7 @@ def main():
     counts(rows)
     contrast(read("comparisons"))
     files = {OUT / k: v for k, v in FIGS.items() if k.startswith("shared-")}
-    for f in ("README.md", "REPORT.md"):
+    for f in ("STUDIES.md", "REPORT.md"):
         path = ROOT / f
         a, b = path.read_bytes().decode().split("<!-- shared:start -->")
         _, end = b.split("<!-- shared:end -->")

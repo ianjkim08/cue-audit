@@ -216,7 +216,7 @@ def main():
     curves()
     files = {OUT / name: data for name, data in FIGS.items()}
     for name, block in [
-        ("README.md", numbers(rows, tests)),
+        ("STUDIES.md", numbers(rows, tests)),
         ("REPORT.md", detailed(rows, table("cells"))),
     ]:
         path = ROOT / name
@@ -231,7 +231,7 @@ def main():
         else:
             path.write_bytes(data)
     for name in FIGS:
-        assert f"(figures/{name})" in (ROOT / "README.md").read_text(encoding="utf8")
+        assert f"(figures/{name})" in (ROOT / "STUDIES.md").read_text(encoding="utf8")
     print(
         "Checked review figures and both report tables"
         if check

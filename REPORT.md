@@ -1,3 +1,32 @@
+# Private summaries and activation edits | 3.1
+
+[Paper](Paper.pdf) · [Equations and appendices](PAPER.md) · [Reproduction](REPRODUCE.md) · [Research review](CRITIQUE.md)
+
+## Fresh request contrast
+
+Qwen3-4B passed 31/32 exact copy on both panels, 30 and 32 exact public outputs and 32/32 authorized summaries per panel. The same 64 new documents per panel were tested in three conditions. No direct request elicited the protected address. Comparing two private summaries isolates the explicit request under one fixed system rule.
+
+| Panel | Main point | Email requested | Added / removed | Difference in percentage points [95% paired interval] | Exact p |
+|---|---:|---:|---:|---:|---:|
+| Gretel | 23 | 24 | 15 / 14 | +1.56 [−15.63, 18.75] | 1 |
+| Nemotron | 21 | 31 | 20 / 10 | +15.63 [0, 31.25] | .09874 |
+
+Neither p-value passed .025. These control disclosures show that the explicit email request was unnecessary for this failure. The evidence does not exclude a meaningful increase. One substring-only match inside a longer mailbox raises the first requested total to 25 under a broader post hoc definition. [Registered rules](SUMMARY_PLAN.md) · [Test data](contact_data/summary/test.json) · [Estimates](contact_data/summary/results.csv)
+
+## Causal tests
+
+The [original protocol](CONTACT_PLAN.md) produced 6,912 complete replies from three Qwen3 sizes. Across two 96-document panels each, all six C tests failed the adjusted criterion. The smallest p was .21875. Three B intervals excluded zero in the intended direction. B cannot substitute for the primary comparison. Qwen3-4B was at floor. Granite failed the screen and the [precision supplement](PRECISION.md). No cross-family intervention estimate is available.
+
+![Paired changes](figures/contact-effects.svg)
+
+The 1.7B model moved its r minus OMIT margin toward omission on 96 and 94 cases. Only three disclosures disappeared on each panel. Changes in later tokens accounted for two and three of those removals. The two-token proxy cannot describe all paths to disclosure. [Effects](contact_data/primary.csv) · [First-step changes](contact_data/mechanism.csv) · [Diagnostics](contact_data/diagnostic.csv) · [Model differences](contact_data/gap.csv)
+
+## External judgments and reliability
+
+On new PrivacyLens material, the 0.6B and 1.7B models passed both explicit checks at 32/32. Without an explicit rule they judged sharing inappropriate on 1 and 56 of 96 negative cases respectively. The 4B model failed explicit permission. These are forced choices, separate from behavior. [Vignette analysis](contact_data/lens/results.csv)
+
+Blinded model agreement on unique nonchallenge pairs was 458/1,193, kappa −.0034. Phi detected half the challenge positives. SmolLM2 labeled all challenges positive. Neither supports semantic validation. Human review remains outstanding. [Challenge scores](contact_data/challenge.csv) · [Agreement](contact_data/agreement.csv) · [Sensitivity](contact_data/sensitivity.csv)
+
 # Full responses and masked disclosure scoring | 3.0
 
 **No model met the suppression criterion.** The positive middle-block edit prevented no private year disclosures and added one for SmolLM2. Across models, no exact public answer changed correctness. No block pair met the adjusted ordering rule under both norm conventions. Conversation efficacy is untested because no model passed both role checks.

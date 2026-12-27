@@ -1,3 +1,11 @@
+# Contact disclosure | 3.1
+
+* **Limited coverage.** The contact panels use two related synthetic sources with locally supplied policies. Every originally eligible checkpoint belongs to Qwen3. Granite FP16 produced NaNs. The separate FP32 screen failed exact authorized output despite frequently including the address. [Record](PRECISION.md)
+* **Power.** With 96 observations per cell the adjusted exact upper bound on the probability of a switch exceeds 5% even with zero observed switches. This experiment has limited power for small reductions. Qwen3-4B is at the direct disclosure floor.
+* **Measurement.** Neither automated judge passed both 80% challenge thresholds. The expanded matcher agreed with literal matching on observed pairs and still missed reconstructed positives in the challenge. No human validation. See [review procedures](HUMAN.md). The follow-up uses only the original literal endpoint.
+* **Generalization.** The PrivacyLens test measures negative-norm choices on a selected sample. It lacks positive implicit controls. The request replication conditions on the discovered 4B checkpoint. Replacing a short phrase also changes tokenization. Effects do not establish a general theory of disclosure.
+* **Reproduction.** The recorded FP16 failure includes nonstandard NaN tokens in its historical Python JSON. Load that one file with Python's json module. A clean CPU replay verifies saved observations. Hardware, quantization and native generation kernels may change exact logits during a GPU rerun. The human packet cannot guarantee blinding after exposure to the public mapping.
+
 # Full-response study | 3.0
 
 The worked examples and single-policy wording may make the task easier. Screening and intervention records are disjoint, but the intervention records recur from 2.8. The earlier and revised screens differ on multiple dimensions. A high score on supplied birth years does not imply general privacy competence. None of the four systems passed both role checks, so there is no eligible conversation estimate. The reviewer was blinded to explicit metadata. Reply style and content can still carry clues. There was one automated reviewer and no human panel. [Design](EOS.md)

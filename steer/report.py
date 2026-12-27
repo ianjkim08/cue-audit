@@ -89,7 +89,7 @@ def main():
     check = p.parse_args().check
     table = build()
     files = {OUT / k: v for k, v in FIGS.items() if k.startswith("steer-")}
-    for file in ("README.md", "REPORT.md"):
+    for file in ("STUDIES.md", "REPORT.md"):
         path = ROOT / file
         a, b = path.read_bytes().decode().split("<!-- steer:start -->")
         _, end = b.split("<!-- steer:end -->")

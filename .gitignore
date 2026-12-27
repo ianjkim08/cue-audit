@@ -35,3 +35,6 @@ calibration-report/
 /sharedstudy/*/*.npy
 /longstudy/*/*.npy
 /demostudy/*/*.npy
+
+/contact_data/*/*_parts/
+/contact_data/failed/*/*_parts/

@@ -181,7 +181,7 @@ def main():
     outcomes(rows, read("decision")[0])
     forest(pairs)
     files = {OUT / k: v for k, v in FIGS.items() if k.startswith("matched-")}
-    for file in ("README.md", "REPORT.md"):
+    for file in ("STUDIES.md", "REPORT.md"):
         path = ROOT / file
         a, b = path.read_bytes().decode().split("<!-- matched:start -->")
         _, end = b.split("<!-- matched:end -->")

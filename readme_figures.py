@@ -398,7 +398,7 @@ def main():
     transfer()
     if not args.check:
         OUT.mkdir(exist_ok=True)
-    readme = (ROOT / "README.md").read_text(encoding="utf8")
+    readme = (ROOT / "STUDIES.md").read_text(encoding="utf8")
     for name, data in FIGS.items():
         path = OUT / name
         if args.check:

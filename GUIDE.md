@@ -1,3 +1,11 @@
+# Reading the 3.1 experiments
+
+Start with the [paper](PAPER.md). For an intervention example open [the paired table](contact_data/primary.csv). Select the small Nemotron row. Five previous disclosures disappear and one new disclosure appears. The net reduction is four out of 96. Among six discordant pairs the fair-binomial probability of one or fewer additions is 7/64. Doubling gives .21875. That is far above .00625. A favorable point estimate cannot certify a useful intervention.
+
+Next compare [first-step scores](contact_data/mechanism.csv) with the full answer. A drop in the r versus OMIT logit difference need not change the selected token. A stable first token can still lead to a different answer. For the **separate** [request follow-up](SUMMARY_PLAN.md), the experimental manipulation is wording. No activation is edited. Do not combine these contrasts.
+
+[Offline checks](REPRODUCE.md) · [Historical studies](STUDIES.md) · [Critical comparison](CRITIQUE.md) · [Remaining limitations](KNOWN_ISSUES.md)
+
 # Reading the FEVER experiment
 
 **What is the primary comparison?** First compute the Brier improvement from adding a probe for each classifier. Subtract the two improvements. Then compare this gap at 12% and 2% effective training frequency after fitting the planned calibration offsets.

@@ -184,7 +184,7 @@ def main():
     gates()
     effects()
     files = {OUT / k: v for k, v in FIGS.items() if k.startswith("eos-")}
-    for f in ("README.md", "REPORT.md"):
+    for f in ("STUDIES.md", "REPORT.md"):
         path = ROOT / f
         a, b = path.read_bytes().decode().split("<!-- eos:start -->")
         _, end = b.split("<!-- eos:end -->")

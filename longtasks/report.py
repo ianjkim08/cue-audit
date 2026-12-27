@@ -194,7 +194,7 @@ def main():
     competence()
     horizon()
     files = {OUT / k: v for k, v in FIGS.items() if k.startswith("long-")}
-    for f in ("README.md", "REPORT.md"):
+    for f in ("STUDIES.md", "REPORT.md"):
         path = ROOT / f
         a, b = path.read_bytes().decode().split("<!-- long:start -->")
         _, end = b.split("<!-- long:end -->")

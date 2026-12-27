@@ -233,7 +233,7 @@ def main():
     forest(pairs)
     comparison()
     files = {OUT / k: v for k, v in FIGS.items() if k.startswith("family-")}
-    for file in ("README.md", "REPORT.md"):
+    for file in ("STUDIES.md", "REPORT.md"):
         path = ROOT / file
         a, b = path.read_bytes().decode().split("<!-- family:start -->")
         _, end = b.split("<!-- family:end -->")

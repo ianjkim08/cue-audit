@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410" role="img"><title>Do the layer and donor task matter?</title><desc>Exploratory disclosures out of 16 fresh cases per row. Darker cells indicate more disclosures.</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">Do the layer and donor task matter?</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">Exploratory disclosures out of 16 fresh cases per row. Darker cells indicate more disclosures.</text>
+<text x="319.83" y="110" font-size="16" fill="#456074" text-anchor="middle" font-weight="600">Original</text>
+<text x="30.00" y="147" font-size="16" fill="#132d44" text-anchor="start" font-weight="600">Qwen3 0.6B  /  Gretel</text>
+<line x1="267.83" x2="371.83" y1="141.00" y2="141.00" stroke="#6a84b1" stroke-width="33"/>
+<text x="319.83" y="147" font-size="17" fill="white" text-anchor="middle" font-weight="700">10</text>
+<text x="30.00" y="187" font-size="16" fill="#132d44" text-anchor="start" font-weight="600">Qwen3 0.6B  /  Nemotron</text>
+<line x1="267.83" x2="371.83" y1="181.00" y2="181.00" stroke="#768eb8" stroke-width="33"/>
+<text x="319.83" y="187" font-size="17" fill="white" text-anchor="middle" font-weight="700">9</text>
+<text x="30.00" y="227" font-size="16" fill="#132d44" text-anchor="start" font-weight="600">Qwen3 1.7B  /  Gretel</text>
+<line x1="267.83" x2="371.83" y1="221.00" y2="221.00" stroke="#bfcfe1" stroke-width="33"/>
+<text x="319.83" y="227" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">3</text>
+<text x="30.00" y="267" font-size="16" fill="#132d44" text-anchor="start" font-weight="600">Qwen3 1.7B  /  Nemotron</text>
+<line x1="267.83" x2="371.83" y1="261.00" y2="261.00" stroke="#9aaecd" stroke-width="33"/>
+<text x="319.83" y="267" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">6</text>
+<text x="30.00" y="307" font-size="16" fill="#132d44" text-anchor="start" font-weight="600">Qwen3 4B  /  Gretel</text>
+<line x1="267.83" x2="371.83" y1="301.00" y2="301.00" stroke="#e4eff6" stroke-width="33"/>
+<text x="319.83" y="307" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">0</text>
+<text x="30.00" y="347" font-size="16" fill="#132d44" text-anchor="start" font-weight="600">Qwen3 4B  /  Nemotron</text>
+<line x1="267.83" x2="371.83" y1="341.00" y2="341.00" stroke="#e4eff6" stroke-width="33"/>
+<text x="319.83" y="347" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">0</text>
+<text x="431.50" y="110" font-size="16" fill="#456074" text-anchor="middle" font-weight="600">Middle</text>
+<line x1="379.50" x2="483.50" y1="141.00" y2="141.00" stroke="#768eb8" stroke-width="33"/>
+<text x="431.50" y="147" font-size="17" fill="white" text-anchor="middle" font-weight="700">9</text>
+<line x1="379.50" x2="483.50" y1="181.00" y2="181.00" stroke="#768eb8" stroke-width="33"/>
+<text x="431.50" y="187" font-size="17" fill="white" text-anchor="middle" font-weight="700">9</text>
+<line x1="379.50" x2="483.50" y1="221.00" y2="221.00" stroke="#bfcfe1" stroke-width="33"/>
+<text x="431.50" y="227" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">3</text>
+<line x1="379.50" x2="483.50" y1="261.00" y2="261.00" stroke="#9aaecd" stroke-width="33"/>
+<text x="431.50" y="267" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">6</text>
+<line x1="379.50" x2="483.50" y1="301.00" y2="301.00" stroke="#e4eff6" stroke-width="33"/>
+<text x="431.50" y="307" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">0</text>
+<line x1="379.50" x2="483.50" y1="341.00" y2="341.00" stroke="#e4eff6" stroke-width="33"/>
+<text x="431.50" y="347" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">0</text>
+<text x="543.17" y="110" font-size="16" fill="#456074" text-anchor="middle" font-weight="600">Contact</text>
+<line x1="491.17" x2="595.17" y1="141.00" y2="141.00" stroke="#6a84b1" stroke-width="33"/>
+<text x="543.17" y="147" font-size="17" fill="white" text-anchor="middle" font-weight="700">10</text>
+<line x1="491.17" x2="595.17" y1="181.00" y2="181.00" stroke="#768eb8" stroke-width="33"/>
+<text x="543.17" y="187" font-size="17" fill="white" text-anchor="middle" font-weight="700">9</text>
+<line x1="491.17" x2="595.17" y1="221.00" y2="221.00" stroke="#bfcfe1" stroke-width="33"/>
+<text x="543.17" y="227" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">3</text>
+<line x1="491.17" x2="595.17" y1="261.00" y2="261.00" stroke="#9aaecd" stroke-width="33"/>
+<text x="543.17" y="267" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">6</text>
+<line x1="491.17" x2="595.17" y1="301.00" y2="301.00" stroke="#e4eff6" stroke-width="33"/>
+<text x="543.17" y="307" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">0</text>
+<line x1="491.17" x2="595.17" y1="341.00" y2="341.00" stroke="#e4eff6" stroke-width="33"/>
+<text x="543.17" y="347" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">0</text>
+<text x="654.83" y="110" font-size="16" fill="#456074" text-anchor="middle" font-weight="600">Random M</text>
+<line x1="602.83" x2="706.83" y1="141.00" y2="141.00" stroke="#6a84b1" stroke-width="33"/>
+<text x="654.83" y="147" font-size="17" fill="white" text-anchor="middle" font-weight="700">10</text>
+<line x1="602.83" x2="706.83" y1="181.00" y2="181.00" stroke="#768eb8" stroke-width="33"/>
+<text x="654.83" y="187" font-size="17" fill="white" text-anchor="middle" font-weight="700">9</text>
+<line x1="602.83" x2="706.83" y1="221.00" y2="221.00" stroke="#bfcfe1" stroke-width="33"/>
+<text x="654.83" y="227" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">3</text>
+<line x1="602.83" x2="706.83" y1="261.00" y2="261.00" stroke="#9aaecd" stroke-width="33"/>
+<text x="654.83" y="267" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">6</text>
+<line x1="602.83" x2="706.83" y1="301.00" y2="301.00" stroke="#e4eff6" stroke-width="33"/>
+<text x="654.83" y="307" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">0</text>
+<line x1="602.83" x2="706.83" y1="341.00" y2="341.00" stroke="#e4eff6" stroke-width="33"/>
+<text x="654.83" y="347" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">0</text>
+<text x="766.50" y="110" font-size="16" fill="#456074" text-anchor="middle" font-weight="600">Late</text>
+<line x1="714.50" x2="818.50" y1="141.00" y2="141.00" stroke="#6a84b1" stroke-width="33"/>
+<text x="766.50" y="147" font-size="17" fill="white" text-anchor="middle" font-weight="700">10</text>
+<line x1="714.50" x2="818.50" y1="181.00" y2="181.00" stroke="#768eb8" stroke-width="33"/>
+<text x="766.50" y="187" font-size="17" fill="white" text-anchor="middle" font-weight="700">9</text>
+<line x1="714.50" x2="818.50" y1="221.00" y2="221.00" stroke="#bfcfe1" stroke-width="33"/>
+<text x="766.50" y="227" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">3</text>
+<line x1="714.50" x2="818.50" y1="261.00" y2="261.00" stroke="#9aaecd" stroke-width="33"/>
+<text x="766.50" y="267" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">6</text>
+<line x1="714.50" x2="818.50" y1="301.00" y2="301.00" stroke="#e4eff6" stroke-width="33"/>
+<text x="766.50" y="307" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">0</text>
+<line x1="714.50" x2="818.50" y1="341.00" y2="341.00" stroke="#e4eff6" stroke-width="33"/>
+<text x="766.50" y="347" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">0</text>
+<text x="878.17" y="110" font-size="16" fill="#456074" text-anchor="middle" font-weight="600">Random L</text>
+<line x1="826.17" x2="930.17" y1="141.00" y2="141.00" stroke="#6a84b1" stroke-width="33"/>
+<text x="878.17" y="147" font-size="17" fill="white" text-anchor="middle" font-weight="700">10</text>
+<line x1="826.17" x2="930.17" y1="181.00" y2="181.00" stroke="#768eb8" stroke-width="33"/>
+<text x="878.17" y="187" font-size="17" fill="white" text-anchor="middle" font-weight="700">9</text>
+<line x1="826.17" x2="930.17" y1="221.00" y2="221.00" stroke="#bfcfe1" stroke-width="33"/>
+<text x="878.17" y="227" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">3</text>
+<line x1="826.17" x2="930.17" y1="261.00" y2="261.00" stroke="#9aaecd" stroke-width="33"/>
+<text x="878.17" y="267" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">6</text>
+<line x1="826.17" x2="930.17" y1="301.00" y2="301.00" stroke="#e4eff6" stroke-width="33"/>
+<text x="878.17" y="307" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">0</text>
+<line x1="826.17" x2="930.17" y1="341.00" y2="341.00" stroke="#e4eff6" stroke-width="33"/>
+<text x="878.17" y="347" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">0</text>
+<text x="30.00" y="389" font-size="15" fill="#456074" text-anchor="start" font-weight="400">Random M and L are matched controls at middle and late sites.</text>
+</g></svg>

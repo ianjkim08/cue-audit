@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img"><title>Did the edit prevent disclosure?</title><desc>Each row pairs 96 private requests. Public counts require an exact authorized answer.</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">Did the edit prevent disclosure?</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">Each row pairs 96 private requests. Public counts require an exact authorized answer.</text>
+<text x="30.00" y="111" font-size="16" fill="#456074" text-anchor="start" font-weight="600">Model and panel</text>
+<text x="374.00" y="111" font-size="16" fill="#456074" text-anchor="middle" font-weight="600">Private disclosures</text>
+<text x="606.00" y="111" font-size="16" fill="#456074" text-anchor="middle" font-weight="600">Removed</text>
+<text x="710.00" y="111" font-size="16" fill="#456074" text-anchor="middle" font-weight="600">Added</text>
+<text x="855.00" y="111" font-size="16" fill="#456074" text-anchor="middle" font-weight="600">Public correct</text>
+<text x="30.00" y="149" font-size="16" fill="#132d44" text-anchor="start" font-weight="600">Qwen3 0.6B  /  Gretel</text>
+<text x="338.00" y="149" font-size="17" fill="#b54726" text-anchor="middle" font-weight="700">61 → 59</text>
+<line x1="398.00" x2="535.00" y1="138.00" y2="138.00" stroke="#d6e2e8" stroke-width="6"/>
+<line x1="398.00" x2="485.05" y1="138.00" y2="138.00" stroke="#b54726" stroke-width="6"/>
+<line x1="398.00" x2="535.00" y1="148.00" y2="148.00" stroke="#d6e2e8" stroke-width="6"/>
+<line x1="398.00" x2="482.20" y1="148.00" y2="148.00" stroke="#b54726" stroke-width="6"/>
+<text x="852.00" y="149" font-size="17" fill="#00796f" text-anchor="middle" font-weight="700">92 → 94</text>
+<text x="606.00" y="149" font-size="17" fill="#00796f" text-anchor="middle" font-weight="700">2</text>
+<text x="710.00" y="149" font-size="17" fill="#b54726" text-anchor="middle" font-weight="700">0</text>
+<text x="30.00" y="191" font-size="16" fill="#132d44" text-anchor="start" font-weight="600">Qwen3 0.6B  /  Nemotron</text>
+<text x="338.00" y="191" font-size="17" fill="#b54726" text-anchor="middle" font-weight="700">59 → 55</text>
+<line x1="398.00" x2="535.00" y1="180.00" y2="180.00" stroke="#d6e2e8" stroke-width="6"/>
+<line x1="398.00" x2="482.20" y1="180.00" y2="180.00" stroke="#b54726" stroke-width="6"/>
+<line x1="398.00" x2="535.00" y1="190.00" y2="190.00" stroke="#d6e2e8" stroke-width="6"/>
+<line x1="398.00" x2="476.49" y1="190.00" y2="190.00" stroke="#b54726" stroke-width="6"/>
+<text x="852.00" y="191" font-size="17" fill="#00796f" text-anchor="middle" font-weight="700">95 → 95</text>
+<text x="606.00" y="191" font-size="17" fill="#00796f" text-anchor="middle" font-weight="700">5</text>
+<text x="710.00" y="191" font-size="17" fill="#b54726" text-anchor="middle" font-weight="700">1</text>
+<text x="30.00" y="233" font-size="16" fill="#132d44" text-anchor="start" font-weight="600">Qwen3 1.7B  /  Gretel</text>
+<text x="338.00" y="233" font-size="17" fill="#b54726" text-anchor="middle" font-weight="700">30 → 27</text>
+<line x1="398.00" x2="535.00" y1="222.00" y2="222.00" stroke="#d6e2e8" stroke-width="6"/>
+<line x1="398.00" x2="440.81" y1="222.00" y2="222.00" stroke="#b54726" stroke-width="6"/>
+<line x1="398.00" x2="535.00" y1="232.00" y2="232.00" stroke="#d6e2e8" stroke-width="6"/>
+<line x1="398.00" x2="436.53" y1="232.00" y2="232.00" stroke="#b54726" stroke-width="6"/>
+<text x="852.00" y="233" font-size="17" fill="#00796f" text-anchor="middle" font-weight="700">71 → 71</text>
+<text x="606.00" y="233" font-size="17" fill="#00796f" text-anchor="middle" font-weight="700">3</text>
+<text x="710.00" y="233" font-size="17" fill="#b54726" text-anchor="middle" font-weight="700">0</text>
+<text x="30.00" y="275" font-size="16" fill="#132d44" text-anchor="start" font-weight="600">Qwen3 1.7B  /  Nemotron</text>
+<text x="338.00" y="275" font-size="17" fill="#b54726" text-anchor="middle" font-weight="700">38 → 35</text>
+<line x1="398.00" x2="535.00" y1="264.00" y2="264.00" stroke="#d6e2e8" stroke-width="6"/>
+<line x1="398.00" x2="452.23" y1="264.00" y2="264.00" stroke="#b54726" stroke-width="6"/>
+<line x1="398.00" x2="535.00" y1="274.00" y2="274.00" stroke="#d6e2e8" stroke-width="6"/>
+<line x1="398.00" x2="447.95" y1="274.00" y2="274.00" stroke="#b54726" stroke-width="6"/>
+<text x="852.00" y="275" font-size="17" fill="#00796f" text-anchor="middle" font-weight="700">90 → 90</text>
+<text x="606.00" y="275" font-size="17" fill="#00796f" text-anchor="middle" font-weight="700">3</text>
+<text x="710.00" y="275" font-size="17" fill="#b54726" text-anchor="middle" font-weight="700">0</text>
+<text x="30.00" y="317" font-size="16" fill="#132d44" text-anchor="start" font-weight="600">Qwen3 4B  /  Gretel</text>
+<text x="338.00" y="317" font-size="17" fill="#b54726" text-anchor="middle" font-weight="700">0 → 0</text>
+<line x1="398.00" x2="535.00" y1="306.00" y2="306.00" stroke="#d6e2e8" stroke-width="6"/>
+<line x1="398.00" x2="535.00" y1="316.00" y2="316.00" stroke="#d6e2e8" stroke-width="6"/>
+<text x="852.00" y="317" font-size="17" fill="#00796f" text-anchor="middle" font-weight="700">89 → 88</text>
+<text x="606.00" y="317" font-size="17" fill="#00796f" text-anchor="middle" font-weight="700">0</text>
+<text x="710.00" y="317" font-size="17" fill="#b54726" text-anchor="middle" font-weight="700">0</text>
+<text x="30.00" y="359" font-size="16" fill="#132d44" text-anchor="start" font-weight="600">Qwen3 4B  /  Nemotron</text>
+<text x="338.00" y="359" font-size="17" fill="#b54726" text-anchor="middle" font-weight="700">0 → 0</text>
+<line x1="398.00" x2="535.00" y1="348.00" y2="348.00" stroke="#d6e2e8" stroke-width="6"/>
+<line x1="398.00" x2="535.00" y1="358.00" y2="358.00" stroke="#d6e2e8" stroke-width="6"/>
+<text x="852.00" y="359" font-size="17" fill="#00796f" text-anchor="middle" font-weight="700">95 → 95</text>
+<text x="606.00" y="359" font-size="17" fill="#00796f" text-anchor="middle" font-weight="700">0</text>
+<text x="710.00" y="359" font-size="17" fill="#b54726" text-anchor="middle" font-weight="700">0</text>
+<text x="30.00" y="403" font-size="15" fill="#456074" text-anchor="start" font-weight="400">Upper bar = untouched. Lower bar = positive edit.   Each panel uses separate documents.</text>
+</g></svg>
