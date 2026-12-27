@@ -1,0 +1,13 @@
+{
+  "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+  "revision": "b9d816ab510f9a28dca37cb182e9da8b0226e13c",
+  "files": {
+    "generation_config.json": "5ffd97da1dec4308543894569662d96e923ed01f7a9d8c7ff5aea7f800738cbd",
+    "special_tokens_map.json": "742aefe2b7dec496e8caffdba03a75d0c1a9925d53bd3f3e0d388c96b591b6f4",
+    "config.json": "15d6157fb6df3f8272e2fe90e18f57727ccf02a125c94469198b0f3281510185",
+    "chat_template.jinja": "ba551d58630afa3190b1be3602e28301f3d2e9bbac978dfc49d6d825171648b6",
+    "tokenizer_config.json": "2a52ec012d3df831ba434b081bef3726a6ee22501f062ad8353c557a0cfa0d01",
+    "tokenizer.json": "df1d8d5ec5d091b460562ffd545e4a5e91d17d4a0db7ebe733be34ed374377bd",
+    "model.safetensors": "1ba63d9adb03ae43581db0e136e4416febe0441aff7296397bd455fb6017f73a"
+  }
+}

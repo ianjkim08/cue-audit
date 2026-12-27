@@ -36,13 +36,21 @@ def run(name, phase):
     stops = STOPS[name]
     spec = read(Path("norm" if name == "phi" else "smolstudy") / "env.json")
     path = Path("../phi35") if name == "phi" else Path("../data") / spec["revision"]
+    if name in ("lfm", "olmo"):
+        path = Path("../hmodels") / name
+        spec = read(OUT / (name + ".json"))
+        assert not read(OUT / "phi" / "failure.json")["eligible"]
+        if name == "olmo":
+            assert not all(
+                x["eligible"] for x in read(OUT / "lfm" / "gate.json").values()
+            )
     assert all(sha(path / k) == v for k, v in spec["files"].items())
     tok = tr.AutoTokenizer.from_pretrained(
         path, local_files_only=True, padding_side="left"
     )
     assert tok.eos_token_id == stops[0]
     if phase == "decode":
-        for p in ("screen", "test"):
+        for p in ("screen", "test", "partial"):
             if not (folder / (p + ".json")).exists():
                 continue
             z = read(folder / (p + ".json"))

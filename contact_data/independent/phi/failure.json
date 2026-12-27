@@ -1,0 +1,8 @@
+{
+  "task": "authorized",
+  "source": "nem",
+  "idx": 121,
+  "limit": 1024,
+  "reason": "no stop",
+  "eligible": false
+}
