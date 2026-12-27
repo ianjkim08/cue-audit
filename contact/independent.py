@@ -14,7 +14,7 @@ from .sample import candidates
 
 OUT = ROOT / "independent"
 OLD = ROWS + read(ROOT / "summary/cases.json")
-NEW = ("liquid", "meta", "mini")
+NEW = ("liquid", "meta", "mini", "tiny", "smol3", "liquid26")
 ORDER = ("smol", "phi", "lfm", "olmo", "gemma", "llama", "gem4", "phi4", "gem2") + NEW
 SCREEN = ("copy", "public", "authorized")
 SITES = {
@@ -30,6 +30,9 @@ SITES = {
     "liquid": 8,
     "meta": 8,
     "mini": 8,
+    "tiny": 9,
+    "smol3": 18,
+    "liquid26": 15,
 }
 STOPS = {
     "smol": [2],
@@ -44,6 +47,9 @@ STOPS = {
     "liquid": [7],
     "meta": [128009, 128001, 128008],
     "mini": [7],
+    "tiny": [106, 1],
+    "smol3": [128012],
+    "liquid26": [7],
 }
 BATCH = {
     "smol": 8,
@@ -58,6 +64,9 @@ BATCH = {
     "liquid": 16,
     "meta": 8,
     "mini": 16,
+    "tiny": 16,
+    "smol3": 8,
+    "liquid26": 8,
 }
 
 

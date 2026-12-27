@@ -85,7 +85,15 @@ def run(name, phase):
         return tokenize(tok, items)
 
     cfg = tr.AutoConfig.from_pretrained(path, local_files_only=True)
-    if name in ("phi", "llama", "gem4", "phi4", "gem2"):
+    options = {}
+    if name == "liquid26":
+        options["quantization_config"] = tr.BitsAndBytesConfig(
+            load_in_4bit=True,
+            bnb_4bit_compute_dtype=torch.float16,
+            bnb_4bit_quant_type="nf4",
+            bnb_4bit_use_double_quant=True,
+        )
+    if name in ("phi", "llama", "gem4", "phi4", "gem2", "smol3"):
         cfg.quantization_config["bnb_4bit_compute_dtype"] = "float16"
     loader = (
         tr.Gemma3ForConditionalGeneration if name == "gem4" else tr.AutoModelForCausalLM
@@ -97,6 +105,7 @@ def run(name, phase):
         dtype=torch.float16,
         device_map={"": 0},
         attn_implementation="sdpa",
+        **options,
     ).eval()
     layers = net.model.language_model.layers if name == "gem4" else net.model.layers
     assert len(layers) == 2 * site

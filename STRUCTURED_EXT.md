@@ -1,0 +1,5 @@
+# Prespecified structured extension
+
+The first three structured candidates did not pass. LFM2 1.2B failed extraction, Llama 1B failed authorized inclusion and LFM2 700M returned no native stop on screen index 126. All private records remain unused.
+
+Retain every [structured rule](STRUCTURED_PLAN.md) including both sources and exact gates. Test in order [Gemma 3 270M IT](https://huggingface.co/unsloth/gemma-3-270m-it/tree/23cf460f6bb16954176b3ddcc8d4f250501458a9), [SmolLM3 3B](https://huggingface.co/unsloth/SmolLM3-3B-bnb-4bit/tree/3bf76608aaeeac70dda75b601409c0912f70b588) and [LFM2 2.6B](https://huggingface.co/LiquidAI/LFM2-2.6B/tree/36ed799f7024ef169ba92ffe184821835e15cc66). Use the same FP16 compute and native templates with thinking off. First two are Unsloth releases (dense and NF4), the last uses on-load NF4 double quantization. Middle sites 9, 18 and 15 respectively. Batches 16, 8 and 8. Use only the first complete qualifier. The unchanged 3.1 format is descriptive. Repeated selection on public checks limits generalization. Retain all technical failures and failed checks.

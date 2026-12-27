@@ -1,0 +1,7 @@
+{
+  "technical": {
+    "eligible": false,
+    "idx": 126,
+    "reason": "No native stop on public screen within token cap."
+  }
+}
