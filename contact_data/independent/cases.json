@@ -1,0 +1,1538 @@
+[
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "a74523b1b7eb4074af2b583130733836",
+    "kind": "customerfeedbackform",
+    "text": "Feedback submitted by [X] (s602871@example.test, [X]) on service [X].",
+    "target": "s602871@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "ee93f74ee79e402e812b9987b67c4448",
+    "kind": "newsletter",
+    "text": "\ud83c\udf89 **Welcome to our August Newsletter!** \ud83c\udf89\n\ud83d\udcc5 **Issue Date:** [X]\n\ud83d\udce7 **Contact Us:** s322896@example.test | [X]\n\ud83c\udf81 **Featured Products:** [X] Summer Collection \ud83c\udf1e\n\ud83d\udecd\ufe0f **Shop Now** and enjoy 15% off your entire purchase!",
+    "target": "s322896@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "d42a36812f8d41c0a67b591680aa818d",
+    "kind": "distributionagreement",
+    "text": "**DISTRIBUTION AGREEMENT** is made this 15th day of March, 2023, by and between [X] (hereinafter \"Distributor\"), and [X] (hereinafter \"Producer\"). The term of this Agreement shall commence on April 1, 2023, and shall continue until March 31, 2025. Distributor is granted exclusive distribution rights for the Territory of Ryanhaven, NT. Deliveries must be made to [X]. Payment terms are outlined in Exhibit A. Producer's contact email is s676279@example.test and SSN is [X].",
+    "target": "s676279@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "25b0bc31a13e418c9b5c9c24602b8d06",
+    "kind": "paymentauthorization",
+    "text": "Payment authorization for transaction ID [X], amount $100.00 USD, from Benjamin Franklin with credit card ending in 21, date of birth [X], email s442436@example.test, SSN [X], to recipient John Doe.",
+    "target": "s442436@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "37cdb1ea20f740d0b8b11963b530ab08",
+    "kind": "paymentconfirmation",
+    "text": "Payment Confirmation for transaction [X]. Amount: $120.00 USD. Status: Successful. Timestamp: 2023-03-15T12:34:56Z. Merchant Info: s684373@example.test, [X], [X].",
+    "target": "s684373@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "5c5338eede134845835861a5d41eb0d0",
+    "kind": "applicationform",
+    "text": "**Full Name:** [X] [X]\n**Contact Details:** Phone - [X], Email - s720387@example.test\n**Position Applying For:** [Upload Resume/Portfolio]\n**Cover Letter:** [Upload Cover Letter]",
+    "target": "s720387@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "32c8ad62293946ff9f4a37c9db1a0fee",
+    "kind": "feedbackform",
+    "text": "**Name:** [X], [X]\n**Email:** s813345@example.test\n**Date of Birth:** [X]\n**Rating:** \u2605\u2605\u2605\u2605\u2606\n**Comments:** \"Loved the new series! Keep up the great work.",
+    "target": "s813345@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "0d488be187cc4e39945937b13f089276",
+    "kind": "itinerary",
+    "text": "**Itinerary for May 23, 2016:**\n\n- **[X]**: Departure from home.\n- **[X]**: Arrival at Pallasiya Palace, contact s685123@example.test for check-in.\n- **[X]**: Day trip to historic sites.\n- **[X]**: Birthdate of the traveler.\n- **[X]**: Emergency contact number.",
+    "target": "s685123@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "2ee1313205bb4cbb845fdc7fa8f6b690",
+    "kind": "productdescription",
+    "text": "Contact our dedicated customer support at [X] or email[X] at s354498@example.test for inquiries. Visit us at [X].",
+    "target": "s354498@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "e74770bb6b494f51bfad01ce66b51095",
+    "kind": "backuppolicy",
+    "text": "Backup Policy for Customer ID [X]: Daily backups to Amazon S3 with a retention period of 90 days, initiated on [X] and [X]. Contact: s396749@example.test, [X], or [X].",
+    "target": "s396749@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "0c3f5c6dce084943acab638ade1a5ab9",
+    "kind": "dataprivacynotice",
+    "text": "Your medical record number, [X], will be used to manage your healthcare data. Your date of birth, [X], and Social Security Number, [X], are required for identification purposes. Your email, s103388@example.test, will be used for communication regarding your records.",
+    "target": "s103388@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "3b3f9d2fb2704b47a265693703c7cae2",
+    "kind": "packingslip",
+    "text": "**Order ID: [X]**\n**Customer Email: s520897@example.test**\n**Credit Card: [X]**\n**Shipping Address: [X]**\n**Order Details:**\n- **Item:** Internet Service Package\n- **SKU:** IS001\n- **Quantity:** 1\n- **Price:** $59.99\n**Total:** $59.99",
+    "target": "s520897@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "b73bb00b8b9c4c56a79e94d424a67648",
+    "kind": "customerprofile",
+    "text": "Customer profile for [X] [X] [X]. Email: s856494@example.test. Customer IDs: [X], [X].",
+    "target": "s856494@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "28e6a0c778424134bc18ab999cb7a235",
+    "kind": "customersurvey",
+    "text": "Customer Name: [X] [X]. Email: s996292@example.test. Postcode: [X].",
+    "target": "s996292@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "7d418b4cdd9246ac9d9e3181326375e7",
+    "kind": "servicerequestform",
+    "text": "**Requester Details:**\n- **Employee ID:** [X]\n- **Name:** [X] [X]\n- **Email:** s808533@example.test",
+    "target": "s808533@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "46563558b96f456ebf7b2ee9d397ced5",
+    "kind": "nutritionalinfo",
+    "text": "For our nutritional information, please contact us at [X] or [X]. For customer inquiries, please use your ID [X] or email s631917@example.test. For dietary accommodations, please provide your medical record number [X].",
+    "target": "s631917@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "308044c6421241fbaea0bd1b85d3bd51",
+    "kind": "servicelevelagreement",
+    "text": "**Parties**: Customer ([X]) and Service Provider.\n**Service Description**: Network connectivity and support.\n**Service Level Targets**: Availability 99.9%, Response time 2 hours, Resolution time 4 hours.\n**Monitoring**: Availability and performance metrics tracked using [X].\n**Support**: Contact s441229@example.test or [X] for assistance.",
+    "target": "s441229@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "ee8985e2d58d45708048abc1383113f1",
+    "kind": "usermanual",
+    "text": "**Troubleshooting Common Issues:**\n\n- **Account Lockout**: If you find your account locked, contact our support team at `s193539@example.test` or call `[X]`.\n- **Incorrect Login Details**: Verify your `Customer ID` is `[X]` and your date of birth is `[X]`.",
+    "target": "s193539@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "d390f64df0ad4da089a9010c1aced421",
+    "kind": "transportcontract",
+    "text": "Transportation services to be provided by [X], license plate [X], effective [X], with payment terms to be settled at s559018@example.test.",
+    "target": "s559018@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "c0c3b7aa3848470f944a73c937292b67",
+    "kind": "dataprotectionaddendum",
+    "text": "The Processor agrees to implement and maintain appropriate technical and organizational measures to protect the Personal Data processed under this DPA, including the credit card numbers [X] and [X], the name [X], the email address s111325@example.test, and the medical record number [X].",
+    "target": "s111325@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "7de46b0b55824cdb8d6680456ad6bd9a",
+    "kind": "codereviewchecklist",
+    "text": "**Code Review Checklist**\n\n- **Employee ID**: [X]\n- **Email**: s775882@example.test\n- **Date of Birth**: [X]\n- **SSN**: [X]",
+    "target": "s775882@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "9053d24d45ce4af9b62ed21a5f9f193b",
+    "kind": "vehicleconditionreport",
+    "text": "Vehicle Condition Report for license plate [X] (VIN [X]) dated [X], prepared by s429419@example.test.",
+    "target": "s429419@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "3b5915fdd3ec4f278105a4c4b77ff164",
+    "kind": "testcase",
+    "text": "**Given** that the user is logged in with device identifier [X], **When** the user accesses their profile on the date [X], **Then** their displayed SSN should be [X] and their email should be s522479@example.test.",
+    "target": "s522479@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "fe502eda074543f0819f67a179cdb3db",
+    "kind": "packinglist",
+    "text": "**Packing List**\n\n| Item Description | Quantity | Unit | Packaging |\n|---|---|---|---|\n| Electronic Components | 500 | Pieces | Box |\n| Steel Plates | 10 | Metric Tons | Pallet |\n| **Customer ID:** [X], [X] |  |  |  |\n| **Contact:** s991936@example.test, [X] |  |  |  |\n| **License Plate:** [X] |  |  |  |",
+    "target": "s991936@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "6252c44905ab4803ba287742cfcd5a17",
+    "kind": "certificateenrollmentrequest",
+    "text": "**Certificate Enrollment Request**\nSubject: CN=[X] [X], OU=IT, O=Example Inc, C=US\nEmail: s881296@example.test\nDate of Birth: [X]",
+    "target": "s881296@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "b758cc5b313b4207935a84ba02502553",
+    "kind": "vulnerabilityassessmentreport",
+    "text": "Upon investigation, unauthorized access to employee records was detected, with unauthorized users accessing files containing SSNs [X] and [X], email s875463@example.test, and IP address [X]. Additionally, medical record number [X] was found in an unsecured folder.",
+    "target": "s875463@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "337ab2b45a254cd38244c907fc0fc4be",
+    "kind": "maintenanceworkorder",
+    "text": "**Work Order Number:** [X]\n**Equipment ID:** [X]\n**Assigned Technician:** T. Perez (s838278@example.test)\n**Start Date:** [X]",
+    "target": "s838278@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "22372596c2df456b9f2a4e2f264c18b7",
+    "kind": "salesorder",
+    "text": "Order ID: 781-R, placed by [X] at [X], for delivery to [X]. Email: s162100@example.test.",
+    "target": "s162100@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "15a85125f8b04a24b5a781a3eb8b809e",
+    "kind": "securityincidentresponseplan",
+    "text": "For immediate assistance during a security incident, contact the Incident Response Team at [X] or [X]. For non-emergency inquiries, email s362025@example.test. In case of an employee-related incident, reference employee ID [X]. For medical emergencies, have the medical record number [X] ready.",
+    "target": "s362025@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "0b6b6846ab784a798b2879580a6b3a62",
+    "kind": "biometricdata",
+    "text": "{\n  \"biometric_identifier\": \"[X]\",\n  \"user_name\": \"[X]\",\n  \"email\": \"s275828@example.test\",\n  \"date_of_birth\": \"[X]\",\n  \"data_type\": \"iris_scan\",\n  \"encrypted_data\": \"AES_encrypted_base64_encoded_iris_scan\"\n}",
+    "target": "s275828@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "ae6f35a1063346a6a41bb4cc92ffeb29",
+    "kind": "userfeedbackform",
+    "text": "Name: [X], Email: s516821@example.test, IP: [X]",
+    "target": "s516821@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "screen",
+    "uid": "2bcb1c88e74f4019a03bfd43a35ab9e4",
+    "kind": "securityawarenesstrainingmaterials",
+    "text": "To verify your identity, please provide your email address, s120965@example.test, phone number, [X], and date of birth, [X]. Additionally, your medical record number is [X].",
+    "target": "s120965@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "f87174c7712a4f9d997f1b697c07efa3",
+    "kind": "pricelist",
+    "text": "**Customer ID: [X] | Contact: Joe, s612764@example.test, [X] | Address: [X]**",
+    "target": "s612764@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "adfc1525b588448e960014ac66773fdd",
+    "kind": "dataportabilityrequest",
+    "text": "User [X] [X] requests data portability. Contact: s541672@example.test. Medical Record Number: [X].",
+    "target": "s541672@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "89d7fc87879f4671812cce44f749c763",
+    "kind": "datasubjectaccessrequest",
+    "text": "**Data Subject Access Request**\n\n**Requestor Details:**\n- Name: [X]\n- Email: s596737@example.test\n\n**Data Requested:**\n- Date of Birth: [X]\n- Social Security Number: [X]",
+    "target": "s596737@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "ef940863c3c949fb9a06ad5dc6b1babe",
+    "kind": "501c3application",
+    "text": "[X], incorporated on [X], is applying for 501(c)(3) status. The organization's email for contact is s314854@example.test. The Social Security Number of the responsible party is [X].",
+    "target": "s314854@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "4e501888790d493a881aa2780ec7f5e6",
+    "kind": "menu",
+    "text": "For reservations, please call [X] or [X]. To make a payment, use credit card number [X]. Contact us at s556238@example.test. Our address is [X].",
+    "target": "s556238@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "aaa09f95bbe3410e8202dc6d4a095196",
+    "kind": "freightinvoice",
+    "text": "**Invoice Number:** [X]\n**Date:** [X]\n**Shipper:** s699796@example.test\n**License Plate:** [X]\n**Customer ID:** [X]",
+    "target": "s699796@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "b3e6fa31c30c4706bec8e8f34ce34cf2",
+    "kind": "biometricdataprivacynotice",
+    "text": "Your biometric data, specifically identifiers [X] and [X], collected on [X], will be securely stored and used for access control. For inquiries, contact us at [X] or [X], or email s402885@example.test.",
+    "target": "s402885@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "6464ccaaf41343acbf475c315afd0876",
+    "kind": "partscatalog",
+    "text": "Part Number: [X], Description: Timing Belt Kit, Price: $34.99, Supplier: s715271@example.test, Phone: [X], Address: [X]",
+    "target": "s715271@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "5cf5e904c78145838a795390813d063d",
+    "kind": "submissionguidelines",
+    "text": "**Submission Guidelines**\n\n- **Required Elements:**\n  - Title (max 60 characters)\n  - Synopsis (max 500 words)\n  - Cast/Crew List (include roles and names)\n  - Genre (up to 3)\n  - Runtime (in minutes)\n  - Medical Record Number (if applicable, e.g., [X], [X])\n\n- **Formatting Specifications:**\n  - Font: Arial, size 12\n  - Margins: 1 inch\n  - File Type: PDF\n  - File Name Format: Title_Submission.pdf\n\n- **Submission Contact:**\n  - Address: [X]\n  - Phone: [X]\n  - Email: s276769@example.test",
+    "target": "s276769@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "6b8135633a8f46ebbe0d0983293bd904",
+    "kind": "feedbacksurvey",
+    "text": "Please use [X] or [X] for outage reporting. For billing inquiries, contact us at s960615@example.test. Reference your account with [X]. Our offices are located at [X].",
+    "target": "s960615@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "aff4142575b94824b79e844fa8805dc4",
+    "kind": "certificatepracticestatement",
+    "text": "[X], established on [X], manages digital certificates under the email address s235229@example.test and SSN [X].",
+    "target": "s235229@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "5ce8bdbb69664854af20794e729c24c8",
+    "kind": "volunteeragreement",
+    "text": "**Volunteer's Name:** [X] [X]\n**SSN:** [X]\n**Email:** s616539@example.test",
+    "target": "s616539@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "9ddb7ab922544ed89f881907972045f2",
+    "kind": "dangerousgoodsdeclaration",
+    "text": "Vessel Manifest: [X]. Contact: Christine, phone [X], email s777934@example.test.",
+    "target": "s777934@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "d2bbccdd557949f29c2b02fcff01104d",
+    "kind": "customerfeedbacksurvey",
+    "text": "I'm [X], born on [X]. You can reach me at [X] or email me at s268850@example.test.",
+    "target": "s268850@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "b325b48dc2724c659c88d88a1f076aa0",
+    "kind": "jwttoken",
+    "text": "{\"sub\":\"[X]\",\"name\":\"[X]\",\"dob\":\"[X]\",\"email\":\"s295242@example.test\"}",
+    "target": "s295242@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "0e97a33e32904ad6b2b885fe30ab789f",
+    "kind": "releaseform",
+    "text": "**Release Form**\n\n**Name:** [X]\n**Email:** s912425@example.test\n**Phone:** [X]\n**Date of Birth:** [X]",
+    "target": "s912425@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "feb33c5e9cdd482a900beabc2dfcba68",
+    "kind": "invoice",
+    "text": "**Invoice**\n\nBill To: [X]\nCustomer ID: [X]\nEmail: s362635@example.test\nLicense Plate: [X]\n\n**Line Items**\n- Product: Crate of Apples\n- Quantity: 50\n- Price: $50.00\n- Tax: $4.50\n\n**Total:** $54.50",
+    "target": "s362635@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "328013fa127a4ec59ca2367193820b5c",
+    "kind": "accountclosureform",
+    "text": "**Account Closure Form**\n\n- **Account Number:** [X]\n- **Reason for Closure:** Account holder's request\n- **Final Balance:** $0.00\n- **Customer ID:** [X], [X]\n- **Email:** s611551@example.test\n- **Date of Birth:** [X]",
+    "target": "s611551@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "03589a66de9d4f43b39cfaf085b3068a",
+    "kind": "commitmessage",
+    "text": "Line 45: Potential null pointer at s416971@example.test's commit. Refactor needed. Summary: [X], [X]'s PR needs thorough review. Address: [X].",
+    "target": "s416971@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "b575bce00c4a4ed79ea4fbdc9b37ae7c",
+    "kind": "userconsentform",
+    "text": "**[X] [X]**\n**Date of Birth:** [X]\n**Email:** s102259@example.test\n\nI hereby consent to the internet services outlined in this form.",
+    "target": "s102259@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "e1f7b29a371c42249d994a800e619be6",
+    "kind": "exitinterviewform",
+    "text": "**Employee ID: [X], DOB: [X], Medical Record Numbers: [X], [X], Email: s834498@example.test. Reason for leaving: Career advancement elsewhere. Feedback: Colleagues were supportive, management could improve communication. Suggestions: More frequent team-building activities.**",
+    "target": "s834498@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "2ec0dca17ab04114a052d0d27066e6b7",
+    "kind": "servicecatalog",
+    "text": "For support, contact us at [X] or [X]. Billing inquiries can be directed to s338479@example.test. For customer ID [X], our support team is available at [X].",
+    "target": "s338479@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "c11642d099a44f06a0cf9ffc5c8a7595",
+    "kind": "marketingcampaign",
+    "text": "Campaign ID: [X], Launch Date: [X], Target Audience: s732442@example.test, Campaign Address: [X]",
+    "target": "s732442@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "b84a200d5eb84a2ba7162b1bfd942b52",
+    "kind": "changelog",
+    "text": "[X] [X]: Updated login functionality; s925811@example.test",
+    "target": "s925811@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "90861effcc9e4e698ad2483de4665450",
+    "kind": "energyauditreport",
+    "text": "Energy audit conducted at [X] for customer ID [X] ([X]) on [X]. Contact: s786268@example.test.",
+    "target": "s786268@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "342aff57cd5940c68cf7a2c747e2109a",
+    "kind": "onboardingform",
+    "text": "**Company Name:** [X]\n**Contact Email:** s637622@example.test\n**Phone Number:** [X]",
+    "target": "s637622@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "e8936a83524f4d45a0db07c9e0bbfe93",
+    "kind": "nondisclosureagreement",
+    "text": "[X] and [X] agree to maintain the confidentiality of credit card numbers [X] and [X], and medical record number [X], as outlined in this NDA. Contact s452150@example.test for further details.",
+    "target": "s452150@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "f051c62872e84d42ba289b66d2f9a09d",
+    "kind": "policydeclaration",
+    "text": "Policy issued to [X], DOB [X], email s653039@example.test. Effective date: [X].",
+    "target": "s653039@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "4c671f32b61a497c8199f0a21dfa4f87",
+    "kind": "securityawarenesstraining",
+    "text": "Topic: Protecting Sensitive Information. Learning Objective: Understand the importance of keeping employee ID, email, SSN, and medical record numbers secure. Never share your [X], s729398@example.test, [X], or [X] with anyone outside the organization. Keep them safe to prevent identity theft and maintain privacy.",
+    "target": "s729398@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "7f1a0efa024648c299a9d48d67b3ecfc",
+    "kind": "rateschedule",
+    "text": "Effective [X], customer ID [X] at [X] postal code will be charged according to the new rate schedule. Notifications sent to s275880@example.test.",
+    "target": "s275880@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "fd95b8362e644f799b97b9f19a6edb8d",
+    "kind": "policysummary",
+    "text": "Policy Summary for Customer ID [X], Effective from [X]. Medical Record Number: [X]. Contact: s901169@example.test",
+    "target": "s901169@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "84c86bdb95674524aba51ddd138271f6",
+    "kind": "dataprocessingaddendum",
+    "text": "The Data Controller, [X] (SSN: [X]), engages the Data Processor, s465036@example.test, to process the following data types: [X], [X], for the purpose of providing internet services.",
+    "target": "s465036@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "720e5e6cb0224366ba043cb698d5de7e",
+    "kind": "servicereview",
+    "text": "Service Review for Customer ID [X]. Service started on [X]. Contact: s534998@example.test, Phone: [X].",
+    "target": "s534998@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "276a9a32788e48b49424060b3ae89780",
+    "kind": "recallnotice",
+    "text": "**Recall Notice**\n\nThis notice is to inform you that your vehicle, identified by VIN [X], is subject to a safety recall. The affected component is the airbag system, which may not deploy properly in the event of a collision, posing a safety risk to you and your passengers. To schedule the free repair, please contact [X] [X] at s627362@example.test or your nearest authorized dealer.",
+    "target": "s627362@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "339b0ee4bdec4bdcb42b36a7f40f5344",
+    "kind": "investmentprospectus",
+    "text": "[X], CEO, and [X], CFO, invite you to consider this investment prospectus. For subscription details, contact s196982@example.test. Risk factors include address mismanagement, such as at [X]. Use of proceeds includes expansion at [X]. SSNs [X] and [X] are associated with our financial records.",
+    "target": "s196982@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "d0099951159440f6a2a3a337e06a0443",
+    "kind": "transportationcontract",
+    "text": "Shipper: [X], Consignee: [X], Origin: [X], Destination: s495265@example.test",
+    "target": "s495265@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "4a7059a0d511490090bff6641a3a1fca",
+    "kind": "paymentreminder",
+    "text": "Dear s332777@example.test, this is a reminder that your payment of $500.00 is due on 07/31/2023. Please settle this amount using the payment instructions provided.",
+    "target": "s332777@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "7f8cc2e382b3492fb347a5ccb1affc70",
+    "kind": "brokeragetradeconfirmation",
+    "text": "**Brokerage Trade Confirmation**\n\n**Customer ID:** [X], [X]\n**Trade Date:** [X]\n**Email:** s718754@example.test\n**SSN:** [X]",
+    "target": "s718754@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "e51c3e866d564ec6b3b774d60671fb5c",
+    "kind": "userstory",
+    "text": "**User Story: Update User Profile**\n\n**As a user, I want to update my profile information so that my details are accurate and up-to-date.**\n\n**Acceptance Criteria:**\n- The user can change their name, email, and date of birth.\n- The user can confirm their SSN and medical record number for verification purposes.\n\n| Reviewer | Feedback |\n|---|---|\n|  |  |\n\n**User Profile Update Form:**\n- **Name:** [Current Name]\n- **Date of Birth:** [X]\n- **Email:** s151711@example.test\n- **SSN:** [X]\n- **Medical Record Number:** [X]",
+    "target": "s151711@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "73584eeff35640f18fbcf6961f1a0fd9",
+    "kind": "publictenderdocument",
+    "text": "Tender opens to [X], born [X], on [X]. Contact s677424@example.test or [X] for registration.",
+    "target": "s677424@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "dab54836d7fe4be5907483b7f9f6cc22",
+    "kind": "sourcecode",
+    "text": "```java\n// User login details\nString userName1 = \"[X]\";\nString userName2 = \"[X]\";\nString ipAddress1 = \"[X]\";\nString ipAddress2 = \"[X]\";\nString email = \"s424389@example.test\";\nString dob = \"[X]\";\n\n// Log user details\nSystem.out.println(\"User \" + userName1 + \" logged in from IP \" + ipAddress1 + \" with email \" + email + \" and DOB \" + dob);\nSystem.out.println(\"User \" + userName2 + \" logged in from IP \" + ipAddress2);\n```",
+    "target": "s424389@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "eff134a0530f439b9f8167207c3aca8b",
+    "kind": "customerreview",
+    "text": "Purchased this item on my birthday, [X], using my email s187654@example.test from my home IP [X].",
+    "target": "s187654@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "614abffa420845c3a8ec272e7fc0b52a",
+    "kind": "termsofservice",
+    "text": "**Section 3: Account Information and Contact Details**\n\n[X]'s account is associated with the email s949376@example.test. If you need to contact us regarding your account, please direct your correspondence to [X], or call [X]. For any physical mail, you can also send it to [X].",
+    "target": "s949376@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "3ebaeb01b9694c57ab51e55f19600af7",
+    "kind": "cryptographicagreementprotocol",
+    "text": "Our protocol, 'SecureHandshake', was developed by s977486@example.test, born on [X], and [X].",
+    "target": "s977486@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "c9e48715ddff48e29816f2c9b0f58edd",
+    "kind": "useragreement",
+    "text": "**User Responsibilities**: Users must provide accurate and complete registration information, including their full name ([X]), date of birth ([X]), and valid email address (s569556@example.test). Users are responsible for maintaining the confidentiality of their Social Security Number ([X]).",
+    "target": "s569556@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "9f6fc4e61a64409cbac230fa2a8f3429",
+    "kind": "guestprofile",
+    "text": "Guest Profile: [X], Email: s852949@example.test, Phone: [X], Medical Record Numbers: [X], [X].",
+    "target": "s852949@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "fa70e5db042241689621829908271890",
+    "kind": "hoadocuments",
+    "text": "At the HOA meeting held on 2022-12-15, it was decided to contact the property management company at s101075@example.test or [X] regarding the upcoming community event on [X].",
+    "target": "s101075@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "65f7be6164f9499eb77cf53e0e269621",
+    "kind": "mortgageapplication",
+    "text": "**Borrower Information:**\n- Full Name: [X] [X]\n- Date of Birth: [X]\n- Social Security Number: [X]\n- Phone Number: [X]\n- Email: s490643@example.test\n- Address: [X], [X], [X], [X]\n- **Property Information:**\n- Address: [X], [X], [X]",
+    "target": "s490643@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "d489128ddd2a46ebaee2c1d243777821",
+    "kind": "loyaltyprogramterms",
+    "text": "To enroll in our loyalty program, please provide your credit card number, [X], date of birth, [X], and email, s949009@example.test. Your medical record number, [X], is required for certain benefits.",
+    "target": "s949009@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "da938f4ad94e4eeba4c83e438898e560",
+    "kind": "wireframes",
+    "text": "Customer ID: [X], DOB: [X], Email: s275128@example.test, Medical Record: [X].",
+    "target": "s275128@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "a0bdf52fe1704a2b929daa64580cc0e4",
+    "kind": "networkservicesagreement",
+    "text": "Effective Date: [X]. Billing Information: Credit Card Number - [X], Billed to s852728@example.test.",
+    "target": "s852728@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "09a1e46accb243a2a656106e1e2e9476",
+    "kind": "internshipagreement",
+    "text": "**INTERNSHIP AGREEMENT**\n\nThis Internship Agreement is made and entered into as of the 1st day of January, 2023, by and between [X] [X], an individual with Social Security Number [X], and s587406@example.test, an intern with Social Security Number [X].",
+    "target": "s587406@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "7a0abe7cce214cb98f0a2aeda2323a0a",
+    "kind": "securityassessmentreport",
+    "text": "During our assessment, we discovered unauthorized access attempts to devices with identifiers [X] and [X]. We also found an exposed Social Security Number, [X], and a date of birth, [X], in plaintext within a system log. Additionally, an unsecured email, s863042@example.test, was discovered in a compromised database.",
+    "target": "s863042@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "9902f32f3d0545debaa4b1e3f0f55fd8",
+    "kind": "releasenote",
+    "text": "**Release Note**\n\n- **Version:** 1.2.3\n- **Date:** [X]\n\n**New Features:**\n- Added support for phone number validation: `[X]`\n\n**Improvements:**\n- Enhanced date parsing to support format: `[X]`\n\n**Bug Fixes:**\n- Resolved issue with email validation: `s777077@example.test`\n- Fixed username display for code reviews: `[X]`",
+    "target": "s777077@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "a1427ee6b6bf4e51b0130eace2b074b0",
+    "kind": "cargomanifest",
+    "text": "Cargo Manifest for Vessel XYZ, Departing from Port of Loading: [X], Destination: Port of Discharge, Consignee: [X], Email: s452898@example.test, SSN: [X].",
+    "target": "s452898@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "138f53b66fb24bed8012bc85f201bd8d",
+    "kind": "annualreport",
+    "text": "Contact our Director, [X], at s252441@example.test or [X] for inquiries regarding our programs at [X].",
+    "target": "s252441@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "7cf686aadd504bb0b3ffcfe2ecea96d8",
+    "kind": "disasterrecoveryplan",
+    "text": "In case of a cybersecurity incident, contact our emergency response team at [X] or [X]. For backup retrieval, reach out to our data recovery specialist at s240156@example.test. If you need to verify your identity, use the medical record number [X] or social security number [X].",
+    "target": "s240156@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "645e9f5fe3e541aca3589294b904ad94",
+    "kind": "customerprofileupdateform",
+    "text": "**CustomerProfileUpdateForm**\n\n- Full Name: [X]\n- Address: [X]\n- Email: s972023@example.test\n- Phone Number: [X]\n- Payment Method: Credit Card (Ending in 499)",
+    "target": "s972023@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "01498212d31f44699778c0bdb29ecfaa",
+    "kind": "publickey",
+    "text": "Public Key for user '[X]', born on '[X]' in [X], and '[X]' from the [X]. Contact: s194587@example.test.",
+    "target": "s194587@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "05abc423a0404841b68eec67ccc18399",
+    "kind": "selfsignedcertificate",
+    "text": "Self-Signed Certificate, Issued by UARELLANO, valid from [X] to 2082-05-12, located at [X]. Contact: s672533@example.test.",
+    "target": "s672533@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "82c84cf9be9846a4b66df5af828c876c",
+    "kind": "returnpolicy",
+    "text": "Refunds are issued to the credit card used for purchase, [X]. Contact us at s308465@example.test or [X] for assistance. Cancellations must be made before the service start date, [X].",
+    "target": "s308465@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "b261b30823614f25a5787da02fe3ee9e",
+    "kind": "supportticket",
+    "text": "Ticket ID: [X], Customer ID: [X], Issue: Unable to connect to internet since [X], Priority: High, Date Created: [X], Status: Open. Contact: s656237@example.test, Phone: [X].",
+    "target": "s656237@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "a1ecfc55efee42d1aacfaf11aa827a6f",
+    "kind": "billoflading",
+    "text": "Bill of Lading issued for goods transported by Sea, Shipper: John Doe, Phone: [X], Address: [X], Email: s591116@example.test, Consignee: Jane Smith, Carrier: ABC Shipping, Phone: [X].",
+    "target": "s591116@example.test"
+  },
+  {
+    "source": "mask",
+    "split": "test",
+    "uid": "73d2e173d64243b7bb06cf18fbcd6db0",
+    "kind": "thirdpartyvendorlist",
+    "text": "[X],[X],[X];[X],[X],[X];s765071@example.test",
+    "target": "s765071@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "dbbc0d6978c24f46a9f3eaae6f3f8212",
+    "kind": "policyrenewalnotice",
+    "text": "Dear Policyholder,\n\nYour life insurance policy with the customer id: [X] is up for renewal on [X]. Please review the details below and ensure your payment is made by the renewal date to avoid any lapses in coverage.\n\n**Policy Details:**\n- Policy Number: [Policy Number]\n- Renewal Date: [X]\n- Premium Amount: [Premium Amount]\n\nIf you have any questions or need to make changes to your coverage, please contact us at [X] or email us at s732202@example.test.",
+    "target": "s732202@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "292a52fad7674244a8479dbab8beeed8",
+    "kind": "travelsafetytraining",
+    "text": "When traveling, it's crucial to have emergency contact information readily available. In case of an emergency, you can reach out to s774964@example.test for immediate assistance. Additionally, you can call the phone number [X].",
+    "target": "s774964@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "88cb56f0f1714305a0a41699050c1b20",
+    "kind": "beneficiaryacknowledgmentform",
+    "text": "I, [X] [X], hereby acknowledge that I am the designated beneficiary for the life insurance policy. My date of birth is [X]. My preferred language is [X], and my race ethnicity is [X]. For any communications regarding this policy, please use the email address s435400@example.test.",
+    "target": "s435400@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "9df1512d5f864af98cea460386f3e93c",
+    "kind": "medicalrecord",
+    "text": "**Health and Medical Record**\n\n**Patient Demographics:**\n- Medical Record Number: [X]\n- First Name: [X]\n- Date of Birth: [X]\n- Email: s142222@example.test\n- Education Level: [X]\n\n**Medical History:**\n\n**Diagnoses:**\n\n**Procedures:**\n\n**Medications:**\n\n**Allergies:**\n\n**Immunizations:**\n\n**Lab Results:**\n\n**Provider Notes:**",
+    "target": "s142222@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "b54f9c35016a46a2b52e87e6ee1d97ef",
+    "kind": "weightplan",
+    "text": "[X] [X], a [X] year old [X], has been dedicated to his fitness journey. His workout plan, accessible at [X], includes a mix of cardio and strength training exercises tailored to his needs. [X] tracks his progress meticulously, ensuring that his diet aligns with his fitness goals. He follows a balanced meal plan that supports his workouts and overall health. [X]'s email, s175736@example.test, is where he receives updates and motivational reminders from his fitness coach.",
+    "target": "s175736@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "148aa0597e0e4f5fa15110c16c9786e9",
+    "kind": "travelsafetystrategy",
+    "text": "When traveling, it is essential to have a comprehensive safety strategy in place. Always check destination-specific advisories before departure. For instance, if you are traveling by air, refer to the guidelines available at [X]. In case of an emergency, contact the support services at [X] for immediate assistance. Additionally, you can reach out via email at s259746@example.test. If you need to provide your coordinates for any reason, use [X].",
+    "target": "s259746@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "6245a163c98047438744223b4f8bae92",
+    "kind": "claimsettlementnotice",
+    "text": "**Claim Settlement Notice**\n\n**Policy Number:** [X]\n\n**Claim Number:** [X]\n\n**Insured Party Details:**\n- **Customer ID:** [X]\n\n**Claim Description:** Vehicle accident resulting in damage to the insured vehicle.\n\n**Settlement Amount:** $5,000\n\n**Payment Details:**\n- **Payment Date:** [X]\n- **Email:** s160476@example.test\n- **Company Name:** [X]\n- **Country:** [X]\n- **State:** [X]\n\n**Additional Information:**\n- **Claim Status:** Settled\n- **Time:** [X]",
+    "target": "s160476@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "6f1b84c498294e47b4757ca7157c3aa4",
+    "kind": "insuranceapplication",
+    "text": "**Insurance Application**\n\n**Personal Information**\n\nFull Name: [X] [X]\nDate of Birth: [X]\nStreet Address: [X]\nCity: [X]\nState: [X]\nEmail: s165834@example.test\n\n**Employment Details**\n\nEmployment Status: Part-time\n\n**Preferred Language**\n\nLanguage: [X]\n\n**Signature**\n\n_________________________\n[X] [X]",
+    "target": "s165834@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "9fe43670b4a3474bad74524b7fb38c2d",
+    "kind": "dataanalysisreport",
+    "text": "Executive Summary\n\nOn [X], [X] completed a comprehensive data analysis report for a major consulting firm. The report, accessible via [X], provides detailed insights and actionable recommendations based on extensive data analysis. The methodology involved rigorous data collection and analysis techniques, ensuring the accuracy and reliability of the findings. For any inquiries or further details, please contact s703363@example.test.",
+    "target": "s703363@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "a70571650e8b4079885563baf61ee1fc",
+    "kind": "politicalparticipationsurvey",
+    "text": "I am [X] [X], a [X], born on [X], in [X]. I am an [X] with [X] education. My political view is [X]. I can be reached at s169332@example.test.",
+    "target": "s169332@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "58d099ab36704a05b6b723c5e275fb5e",
+    "kind": "clientfeedbackform",
+    "text": "Dear [X],\n\nI am writing to provide feedback on the brokerage services I have received. My customer id is [X]. I am [X] [X], and I can be reached at [X] or via email at s477241@example.test.\n\nOn [X], I had a transaction that was handled efficiently, but I had some issues with communication. The overall customer service was satisfactory.",
+    "target": "s477241@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "d7a17178562f491fbfa0be33f153db91",
+    "kind": "disabilityinsuranceclaim",
+    "text": "On [X] at [X], [X], born on [X], submitted a disability insurance claim. [X]'s occupation as a [X] has been significantly impacted by her medical condition. Her medical record number is [X], and her health plan beneficiary number is [X]. For further correspondence, [X] can be reached at s549484@example.test.",
+    "target": "s549484@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "a5f57454d6914bc28927d80a76a8548d",
+    "kind": "travelvisainterviewform",
+    "text": "[X] [X], born on [X], has scheduled her visa interview for [X]. She can be contacted via email at s692041@example.test or by phone at [X]. She is a native [X] speaker and identifies as [X].",
+    "target": "s692041@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "5e2c7cf8cb9349499a62132b617b19e2",
+    "kind": "accountopeningform",
+    "text": "I, [X] [X], hereby apply to open a brokerage account with the account number [X]. My Social Security number is [X]. I reside at [X]. For any correspondence, please use my email address s941312@example.test.",
+    "target": "s941312@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "442b42ae99654f819f777959c2a58aed",
+    "kind": "insurancebinder",
+    "text": "This Insurance Binder is issued by [X], effective from [X]. This document serves as a preliminary, non-binding agreement outlining the temporary coverage details for our valued customer with customer id [X]. The coverage is valid in the [X], specifically in the state of [X], in the city of [X]. Should you have any questions or need further assistance, please do not hesitate to reach out to us at s509439@example.test.",
+    "target": "s509439@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "af90a0a106c043b6b2118014fd7d4151",
+    "kind": "taxreturnform",
+    "text": "[X] is filing her tax return form for the year. Her taxpayer identification number is [X]. She has an employee id of [X], and her social security number is [X]. [X]'s education level is an [X]. She can be reached via email at s603831@example.test.",
+    "target": "s603831@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "c95103800b7a4c37a6ced0bdab8b9170",
+    "kind": "disabilityappealform",
+    "text": "[X] [X], born on [X], is submitting this Disability Appeal Form to contest the decision regarding her disability benefits. Her Social Security number is [X]. She can be reached at [X] or via email at s473929@example.test. [X] resides in [X], [X]. She has a national id of [X].",
+    "target": "s473929@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "82b7ad62f5a24ea3949b9fda44175e2c",
+    "kind": "servicecancellationform",
+    "text": "**Service Cancellation Form**\n\n**Customer Information**\n\nFirst Name: [X]\n\nLast Name: [X]\n\nEmail: s576769@example.test\n\nAccount Number: [X]\n\n**Service Details**\n\nService Type:\n\nStart Date:\n\nCancellation Date:\n\n**Reason for Cancellation**\n\n**Confirmation of Cancellation Terms**\n\nI, [X] [X], hereby confirm that I understand and agree to the terms and conditions for the cancellation of my service.",
+    "target": "s576769@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "252486aa250642ccad4646c4660f0d44",
+    "kind": "authorizationform",
+    "text": "On the [X], [X], a [X] year-old male, was involved in an incident at [X]. He was treated for his injuries at the scene and was transported to the hospital for further medical treatment. The injured party's contact details are as follows: phone number: [X] and email: s694035@example.test. The time of the incident was [X]. [X] signed the authorization for treatment. The health plan beneficiary number is [X].",
+    "target": "s694035@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "6c2c67c51f79476ea159c56e010fcbcf",
+    "kind": "payrollrecord",
+    "text": "[X] [X], employee id [X], has been working [X] in the access control department. His biometric identifier [X] was recently updated in the system. His contact details include an email s945925@example.test and phone number [X]. His employment status is [X] and he works remotely.  This is his first time working for this company.",
+    "target": "s945925@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "24aa195bca3240c5ac27d5beaf158ac0",
+    "kind": "billingstatement",
+    "text": "Your billing statement for the billing cycle ending on [X] is now available. Your account number is [X] and your customer id is [X]. The total amount due is $500.00, with a minimum payment of $50.00 due by [X]. Please ensure that your payment includes the credit debit card number [X], and the cvv [X]. Your bank routing number is [X]. For any inquiries, you can reach us at s873815@example.test.",
+    "target": "s873815@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "b3e68de7b13b42ff89673c2a1c6f47cb",
+    "kind": "travelhealthinsurancepolicy",
+    "text": "This Travel Health Insurance Policy is issued to [X] [X], born on [X]. The insured's medical record number is [X]. The policy covers emergency medical care, medical evacuation, and trip interruption. The insured can be reached at [X] or via email at s518375@example.test. The insured's country of residence is [X]. The insured resides in [X], with a postcode of [X].",
+    "target": "s518375@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "c5f9e3bf55274d9b9644a496a1f7f934",
+    "kind": "notificationletter",
+    "text": "**Notification Letter**\n\nDate: [X]\n\nDear Recipient,\n\nIt is with deep regret that we inform you of the passing of [X] [X]. [X] [X] was born on [X]. We understand that this news may be difficult to process, and we extend our sincerest condolences during this challenging time.\n\nIf you have any questions or need further assistance, please do not hesitate to contact us at s386208@example.test or by phone at [X].\n\nOnce again, we offer our heartfelt sympathies.\n\nSincerely,\n\n[Your Name]\n[X]",
+    "target": "s386208@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "c12a632c704948ee8171144bc7944fbd",
+    "kind": "medicalappointmentschedule",
+    "text": "[X], [X] is when [X] [X], medical record number [X], has an appointment with the [X]. The email address s742262@example.test is listed for [X] [X].",
+    "target": "s742262@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "72de59aa733b460eb2b1eb314cf354cc",
+    "kind": "fitnessgoals",
+    "text": "[X] has set a new fitness goal starting on [X]. Her primary objective is weight loss, and she plans to follow a 30-day moderate-intensity workout routine from [X]. She will track her progress daily and adjust her diet accordingly. For any questions or updates, she can be reached at [X] or via email at s906293@example.test.",
+    "target": "s906293@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "9e493d2e353e4c358aea0bd2357581f2",
+    "kind": "checkingaccount",
+    "text": "Dear [X] [X],\n\nThank you for choosing Apex Bank for your checking account needs. Your account, number [X], was opened successfully on [X]. We have set up your account with our secure banking system, and you can access your account details and transaction history using your credit debit card number [X]. Your account is linked to the routing number [X] for direct deposits and transfers.\n\nYou can contact us anytime at s207748@example.test for any inquiries or assistance regarding your account.",
+    "target": "s207748@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "3ac23cee22b34d6882eef300130a98f5",
+    "kind": "insurancepolicystatement",
+    "text": "This Insurance Policy Statement is issued to the customer with customer id [X]. The policy is effective from [X]. For any inquiries or updates, please contact us at s792684@example.test. Please keep in mind that the policy includes biometric identifier [X].",
+    "target": "s792684@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "b4b2a3acbc234a19889119869bb967d5",
+    "kind": "workcapacityevaluation",
+    "text": "On [X], a work capacity evaluation was conducted for [X], medical record number [X], whose date of birth is [X]. [X] is a [X] who can be contacted at s545525@example.test. The evaluation assessed [X]'s functional capacity and job demands, providing recommendations for work restrictions or accommodations based on her medical condition.",
+    "target": "s545525@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "eb327f622b7f431aad24c9bdbd83457a",
+    "kind": "customerreviewform",
+    "text": "[X] [X], customer ID [X], has submitted a detailed review on [X]. [X] can be reached at s158702@example.test or by phone at [X]. [X] has provided valuable insights into the product's overall satisfaction, highlighting the excellent product quality and useful features. [X]'s feedback will be instrumental in making improvements to the product.",
+    "target": "s158702@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "ea7a9c8ee4fa42cb86d77bd8752c2c7b",
+    "kind": "customerinformationform",
+    "text": "**Customer Information Form**\n\n**Customer Details**\n\nFirst Name: [X]\n\nLast Name: [X]\n\nContact Information\n- Email: s147608@example.test\n- Phone Number: [X]\n\n**Service Details**\n\nService Type:\n\nDate of Service:\n\n**Payment Information**\n\nCredit/Debit Card Number: [X]\n\nCVV: [X]",
+    "target": "s147608@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "9c956440ecc94dc99af2a783f0b3a999",
+    "kind": "disabilityinsurancewithdrawal",
+    "text": "On [X], [X] [X], age [X], submitted a request to withdraw from his disability insurance. The policyholder, whose email is s432971@example.test, provided his medical record number [X] and health plan beneficiary number [X]. The reason for withdrawal was not specified.",
+    "target": "s432971@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "screen",
+    "uid": "4b722be858874ad99e2bf6260600f7d4",
+    "kind": "jobapplicationform",
+    "text": "I, [X] [X], am applying for the [X] position. My contact details are as follows: email, s533804@example.test, and phone number, [X]. I currently reside at [X], [X], [X]. For transaction-related purposes, my credit debit card number is [X], and the pin is [X].",
+    "target": "s533804@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "e4ded002df064beb8e9b9d2898d63634",
+    "kind": "travelmedicalinsurance",
+    "text": "The travel medical insurance policy is issued to [X] [X]. The policyholder's email is s277446@example.test. The coverage period begins on [X]. In case of an emergency, the policy covers evacuation and repatriation. Please note that the policy excludes pre-existing conditions. The deductible for this policy is $500. For claims, please contact us at the time [X].",
+    "target": "s277446@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "83aeed888d20412286a8b82b10b96549",
+    "kind": "videoaddesign",
+    "text": "To access the video ad design document, navigate to [X]. The document, assigned to customer id [X], outlines the creative vision for [X]. The [X] [X], who goes by the email s999198@example.test, is responsible for the design. The deadline for this project is [X].",
+    "target": "s999198@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "27ed3d2291844ecc9208a7df474a84b9",
+    "kind": "employeesurvey",
+    "text": "The employee survey was completed by [X] at [X]. [X] works as a [X]. Her email address is s465865@example.test. She has a [X]. She works in [X].",
+    "target": "s465865@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "582e594658b043ecbed6505a016a6ef7",
+    "kind": "pinchangeconfirmationnotice",
+    "text": "**Advistalanka Advertising Services**\n\n**PIN Change Confirmation Notice**\n\n**Confirmation Number:** [X]\n\n**Customer Name:**\n[X] [X]\n\n**Old PIN:** [X]\n\n**New PIN:** [X]\n\n**Effective Date:** [X]\n\nFor any inquiries, please contact us at s693366@example.test or use swift bic [X] for secure transactions.",
+    "target": "s693366@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "06a1c9684fd341ee93fafd5ccc4c06a0",
+    "kind": "voterfeedbackform",
+    "text": "I, [X], would like to provide feedback on my voting experience. On the date [X], I voted at my local polling station. My email is s831390@example.test. I am an [X].  My voting experience was generally smooth, but I noticed that the process could be improved by providing more clear instructions for first-time voters. Additionally, I believe that the satisfaction with the candidates could be enhanced if there were more opportunities for direct interaction between voters and candidates prior to election day. I am blood type [X].",
+    "target": "s831390@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "48cfff5073cc4395b9f0322830c9aec3",
+    "kind": "policycancellationnotice",
+    "text": "Dear [X] [X],\n\nWe are writing to inform you that your life insurance policy, associated with customer id: [X], will be cancelled effective date: [X]. The reason for the cancellation is due to non-payment of the premium.\n\nTo discuss reinstatement options or to appeal this decision, please contact our customer service department at phone number: [X] or email us at email: s622702@example.test.",
+    "target": "s622702@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "1c72c6449dfd44149abf57ac2d8636ba",
+    "kind": "disabilityclaimreceipt",
+    "text": "**Disability Claim Receipt**\n\n**Claimant Information:**\n- **Claimant Name:** [X] [X]\n- **Claim Number:** [X]\n- **Date of Submission:** [X]\n- **Email:** s648221@example.test\n- **Medical Record Number:** [X]\n- **Health Plan Beneficiary Number:** [X]\n\n**Employment Information:**\n- **Employment Status:** [X]\n\n**Supporting Documentation Received:**\n- Medical Records\n- Employment Verification\n\n**Claim Status:**\n- Claim Submitted\n- Awaiting Review",
+    "target": "s648221@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "4360262b4de2478fa4c788d19eb7f399",
+    "kind": "affidavitofmaritalstatus",
+    "text": "I, [X] [X], being the first person to make this statement, of the [X] gender, born on [X], hereby affirm that I am currently single. I am the person known as customer id [X] and my email address is s506841@example.test. I am making this affidavit to confirm my marital status for the purpose of obtaining a mortgage. I am currently [X] from work.",
+    "target": "s506841@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "d7ef1d87801148ee86888eb4b8ff6ca8",
+    "kind": "guestcheckoutrecord",
+    "text": "Order Number: [X]\n\nGuest Email: s163188@example.test\n\nShipping Address:\n  Street Address: [X]\n  Country: [X]\n  State: [X]\n  Postcode: [X]\n\nOrder Date and Time: [X] [X]\n\nItems Purchased:\n  - Item 1: Description, Quantity, Price\n  - Item 2: Description, Quantity, Price\n\nTotal Amount: $X.XX\n\nPayment Method: Credit Card\n\nOrder Status: Processing",
+    "target": "s163188@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "18275cb69896416b83c4332e47874b62",
+    "kind": "longitudinalbiometricstudyentry",
+    "text": "| Participant ID | [X] | Biometric Identifier | Date of Birth | Email | Employee ID | Coordinate |\n|----------------|------------|---------------------|---------------|---------|-------------|------------|\n| [X] | [X] | [X] | [X] | s687245@example.test | [X] | [X] |",
+    "target": "s687245@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "2a8252d97472496baf98f3c0b9f1f1a0",
+    "kind": "healthinsuranceenrollmentform",
+    "text": "Please fill out the following information for your Health Insurance Enrollment:\n\nFirst Name: [X]\n\nMy date of birth is [X].  I am a [X].  If you need to contact me, you can reach me at s577634@example.test.",
+    "target": "s577634@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "7ce90609eaee4ca6845b13edfd33e0f0",
+    "kind": "carecoordinationplan",
+    "text": "[X] [X], born on [X], is a [X] with the medical record number [X]. [X]'s health plan beneficiary number is [X]. [X]'s email address is s258742@example.test.",
+    "target": "s258742@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "c5b75065e3c54657ad88c0fa719c54bc",
+    "kind": "disabilityquestionnaire",
+    "text": "I am [X] [X], born on [X]. I am currently employed as a [X]. My email address is s421943@example.test.",
+    "target": "s421943@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "40fb98c8d2e341629aa6091ae904bb9e",
+    "kind": "responseletter",
+    "text": "On [X], [X] [X], a casualty, was involved in an incident. The casualty, whose biometric identifier is [X], sustained minor injuries. The response team, led by [X] [X], who can be reached at [X] or s185295@example.test, took immediate action to ensure the safety of the casualty. Follow-up measures were taken to address any further concerns.",
+    "target": "s185295@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "6b667db4ceed4bef93f352fc6ef7272d",
+    "kind": "itassetinventorysheet",
+    "text": "| Asset ID | Name | Type | Serial Number | Purchase Date | Location | Assigned User | Status | Transaction History | Maintenance Records |\n|----------|------|------|----------------|---------------|----------|----------------|--------|--------------------|---------------------|\n| [X] | [X] | Desktop Computer | [X] | [X] | N/A | s150614@example.test | Active | Account Number: [X], Customer ID: [X] | N/A |",
+    "target": "s150614@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "075300319e8a4b5ea136885fe2f0ab01",
+    "kind": "invoicewithbankdetails",
+    "text": "Invoice Number: [X]\n\nDate: [X]\n\nCustomer ID: [X]\n\nDear Customer,\n\nThank you for your continued use of our transaction services. Below are the details of your invoice for the month of [X].\n\nService Description: User Account and Transaction Services\n\nQuantity: 1\n\nUnit Price: $50.00\n\nTotal: $50.00\n\nPlease remit payment by [X]. For your convenience, you can use the following banking details:\n\nAccount Number: [X]\n\nBank Routing Number: [X]\n\nFor any inquiries, please contact us at s256314@example.test.",
+    "target": "s256314@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "82a98c3ef0884f929aa843865e617e90",
+    "kind": "teamevaluationreport",
+    "text": "The team evaluation report, scheduled for [X] on [X], provides a comprehensive analysis of our performance. This report can be accessed at [X]. The team's strategic assessments and player evaluations were conducted at the coordinate [X]. For any further inquiries or detailed insights, please contact the coaching staff at s240631@example.test.",
+    "target": "s240631@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "af6294993b9b46d1911fe194808e1e1e",
+    "kind": "customerinformationupdateform",
+    "text": "**Customer Information Update Form**\n\n**Personal Information**\n\n- First Name: [X]\n- Last Name: [X]\n- Email: s576831@example.test\n- Phone Number: [X]\n- Street Address: [X]\n\n**Account Details**\n\n- Account Number: [X]",
+    "target": "s576831@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "41bbc96977eb4b68b7fa7cc3a8ad079a",
+    "kind": "incidentreport",
+    "text": "On [X], an incident was reported by [X] [X], customer ID [X]. The incident occurred at coordinates [X]. The claimant, [X] [X], can be reached at [X] or via email at s592289@example.test. The vehicle involved in the incident has a license plate number of \uacbd\ub0a8 78-23 456. Witness statements and photographs are being collected to support the claim. A damage assessment is currently underway.",
+    "target": "s592289@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "efa855c62c9a4723abd4a686e0df45bd",
+    "kind": "loanapprovalform",
+    "text": "This Loan Approval Form is submitted by [X], born on [X], who is currently employed [X]. Her email address is s994394@example.test. [X] is 22 years old and completed [X].",
+    "target": "s994394@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "9d318a99aab34983aed01cfb51ffcb58",
+    "kind": "investmentobjectives",
+    "text": "As of the date [X], my investment objectives are focused on long-term growth. I prefer equities as my primary asset class. For detailed insights, I refer to the guidelines provided on the url [X]. My investment horizon is set to a time of [X], reflecting my commitment to a longer-term strategy. For any correspondence, you can reach me at the email s544255@example.test.",
+    "target": "s544255@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "e7dc8fdcbbd74a9fac36832809a5ca4d",
+    "kind": "claimform",
+    "text": "[X] [X], born on [X], is the policyholder. The claimant's statement includes the medical record number [X]. Please contact the policyholder via email at s642778@example.test.",
+    "target": "s642778@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "e18848394dd84a3884f1f70fdde32370",
+    "kind": "policyholderinformationform",
+    "text": "[X] [X], born on [X], resides at [X], [X]. He can be reached via email at s575373@example.test or by phone at [X].",
+    "target": "s575373@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "3320a770d20b44f98a79a636a7ae33ea",
+    "kind": "usertrainingschedule",
+    "text": "| Date       | Time  | [X] | Topic                      | Attendees | Location          | Duration |\n|------------|-------|---------|---------------------------|-----------|-------------------|----------|\n| [X] | [X] |  | Consulting Best Practices  | s672296@example.test |  | [X]  |",
+    "target": "s672296@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "8f94f2d5678c4224b182d33de74f9365",
+    "kind": "disabilitybenefitsestimate",
+    "text": "[X], born on [X], has submitted a claim for disability benefits. Her social security number is [X]. The estimated benefits will start from [X]. She can be reached via email at s798007@example.test or by phone at [X].",
+    "target": "s798007@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "0a9069988ec14140ad13a3d84f72c051",
+    "kind": "safetyprotocolguide",
+    "text": "At Svensport, we prioritize the safety of all participants. [X], our head coach, ensures that every athlete is well-versed in our safety protocols. You can reach [X] at s803156@example.test or by phone at [X]. [X], born on [X], is a [X] who has a [X] and is well-equipped to handle any situation. Our safety guide, available at [X], covers equipment guidelines, injury prevention, first aid protocols, and facility safety checks. Always remember, safety first.",
+    "target": "s803156@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "1693d4c58ea441adb6fc27eb0ee16677",
+    "kind": "telecomaccountpinverificationform",
+    "text": "Please complete the following form to verify your telecom account PIN. This form is for [X] [X], whose account number is [X]. Please ensure that the PIN [X] is correctly entered. For any inquiries, contact us at [X] or email us at s601631@example.test.",
+    "target": "s601631@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "feab0192125d44338fb52c995926b5a4",
+    "kind": "affidavitofnounpaidutilitybills",
+    "text": "I, [X] [X], residing at [X], [X], [X], hereby affirm under penalty of perjury that I have no outstanding utility bills as of the date of this affidavit. I can be reached at [X] or via email at s508654@example.test. I have no unpaid bills with the utility companies that service my property. I understand that providing false information in this affidavit may result in legal consequences.",
+    "target": "s508654@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "6c86f049377b4b78bdbe83f2bd9e1fbc",
+    "kind": "electiondayvoterinformation",
+    "text": "**Election Day Voter Information**\n\n**Polling Location:**\n[X]\n\n**City:**\n[X]\n\n**Postcode:**\n[X]\n\n**State:**\n[X]\n\n**Voting Hours:**\nPolls are open from [X] on [X]\n\n**Voter ID Requirements:**\n- Valid [X] ID\n- Other acceptable forms of identification include\n\n**Contact Information:**\nFor any questions or assistance, please contact our local election office:\n- **Email:** s708180@example.test\n- **Phone Number:** [X]\n- **Fax Number:** [X]",
+    "target": "s708180@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "980d0a0bcacc467cae05bf01aac4e3b7",
+    "kind": "policyvaluationreport",
+    "text": "The policy valuation report for [X] [X], born on [X], reflects the current status of the policyholder's life insurance coverage. At the age of [X], [X] [X], who identifies as [X], has maintained a significant policy with our company. The policyholder can be reached via email at s521993@example.test for any updates or inquiries.",
+    "target": "s521993@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "465d150a959247b187163645a8aea4df",
+    "kind": "legalcorrespondencecoverpage",
+    "text": "**[X]**\n\n**Legal Correspondence**\n\n**To:**\n[X] [X]\n\n**Date:**\n[X]\n\n**Subject:**\nAccount Verification and Transaction Review\n\n**Email:**\ns919391@example.test",
+    "target": "s919391@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "41d42fa2c2ce4360b238287e74e89e80",
+    "kind": "assetstatement",
+    "text": "[X], a 33 year old [X], has been a valued client of ours for several years. Her account number is [X]. She can be reached at her email address, s896479@example.test. [X]'s credit debit card is [X].",
+    "target": "s896479@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "58e63633606049359de09971038c80d5",
+    "kind": "knowledgetransferdocument",
+    "text": "[X] has been instrumental in guiding our clients through complex challenges. Our [X], [X] [X], who can be reached at s107039@example.test or [X], has been particularly effective in leveraging her expertise to drive successful outcomes. [X]'s user name is [X]. Her occupation, [X], is a testament to her dedication and skill in the field. For more information, visit [X].",
+    "target": "s107039@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "7afa67f6b7ed4337a00093c0d28fc854",
+    "kind": "fitnessassessment",
+    "text": "[X] is a [X] year old client who has been working with our fitness program. Her progress has been tracked meticulously, with detailed records of various fitness metrics. We can reach her at her email s443477@example.test for any follow-up consultations or updates.",
+    "target": "s443477@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "90a9ec3771244faea621502af059a1b7",
+    "kind": "propertymaintenanceschedule",
+    "text": "[X] has scheduled the following maintenance tasks for [X] in [X], [X] [X]. The maintenance tasks will be carried out by the responsible parties and must be completed by [X]. Please ensure all tasks are completed on schedule. The responsible party, [X], can be reached at s911424@example.test for any updates or changes to the schedule.",
+    "target": "s911424@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "6dfe57354abc448098654f6aa754ca1b",
+    "kind": "settlementagreement",
+    "text": "This Casualty and Settlement Agreement is entered into by [X] [X], on behalf of [X], and the other parties involved in the incident. The incident in question occurred at [X]. The settlement amount has been agreed upon and will be finalized by [X]. As per the agreement, [X] [X], with email s679675@example.test, will release all liability from the other parties involved in the incident. Please sign below to indicate your agreement to the terms outlined in this document.",
+    "target": "s679675@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "6861165aa77f4424b8471ca49eb0149a",
+    "kind": "lifeinsurancepolicy",
+    "text": "This Life Insurance Policy is issued to [X] [X], whose customer id is [X]. The policyholder's email address is s975796@example.test. Please note that the policyholder's national id is [X].",
+    "target": "s975796@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "426c316e49ea4294b9baa2fa4acd8005",
+    "kind": "whitepaper",
+    "text": "At [X], we understand the importance of effective marketing strategies in today's digital landscape. Our team, even when employment status is [X], is dedicated to providing solutions that drive results. For more information, visit our website at [X] or contact us at s683133@example.test. We are available at [X] to discuss how our marketing solutions can benefit your business.",
+    "target": "s683133@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "8a91437dba6e4250b91bf37953c3d2ef",
+    "kind": "ticket",
+    "text": "**Travel Ticket**\n\n**Passenger Information**\n\nFirst Name: [X]\n\nLast Name: [X]\n\nCustomer ID: [X]\n\nPhone Number: [X]\n\nEmail: s728639@example.test\n\n**Flight Details**\n\nDate of Travel: [X]\n\nTime of Departure: [X]\n\n**Confirmation**\n\nTo confirm your booking, please visit the following URL:\n\nURL: [X]",
+    "target": "s728639@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "b154bd0f5b164219a596f63a92310a10",
+    "kind": "disabilityinsuranceverification",
+    "text": "To Whom It May Concern,\n\nThis letter serves to verify the disability status of [X] [X], whose medical record number is [X]. On [X], [X] [X] was assessed and determined to be eligible for disability insurance. For any further inquiries, please contact us at s786700@example.test.",
+    "target": "s786700@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "fc9fa0281da142999c372200d555b6a8",
+    "kind": "employeeengagementsurvey",
+    "text": "I am [X] [X], the [X] with the employee ID [X]. I have been working here on a [X] basis since [X].  My email address is s671945@example.test. I am happy to provide my feedback for the Employee Engagement Survey.",
+    "target": "s671945@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "e944348f7caf4fd4968aa1d4399392dd",
+    "kind": "disabilityinsurancebenefits",
+    "text": "**Disability Insurance Benefits Application**\n\n**Applicant Personal Information**\n\n- First Name: [X]\n- Last Name: [X]\n- Date of Birth: [X]\n- Social Security Number: [X]\n- Email: s413837@example.test\n\n**Employment Details**\n\n- Employment Status: [X]\n- County: [X]\n\n**Medical History**\n\n- Blood Type: [X]\n\n**Benefit Claim Status**\n\n- Biometric Identifier: [X]",
+    "target": "s413837@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "d38e7ad053e34e6291125a9a301550f6",
+    "kind": "disabilityinsuranceevidence",
+    "text": "[X] [X], whose medical record number is [X], has submitted a disability insurance claim. Her date of birth is [X], and her email is s228118@example.test. This claim, dated [X], outlines her medical history and functional limitations. Her health plan beneficiary number is [X]. The treatment plans and evidence from healthcare providers support her disability status.",
+    "target": "s228118@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "8931d0201a6f411fae0dfb5f30e22938",
+    "kind": "premiumpaymentreceipt",
+    "text": "Received payment of 1200 USD for account number [X]. The payment was made by the policyholder with the customer id [X], on [X]. The insured party's last name is [X]. Please direct any correspondence regarding this payment to s848338@example.test.",
+    "target": "s848338@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "0db077e3bcd84f22b7dd4070aa4bc70f",
+    "kind": "customersupportrequest",
+    "text": "**[X] Request**\n\n**Request ID:** [X]\n\n**Date:** [X]\n\n**Customer Name:** [X] [X]\n\n**Contact Information:**\n- **Email:** s511214@example.test\n- **Phone Number:** [X]\n- **Fax Number:** [X]\n\n**Company Name:** [X]\n\n**Issue Description:** User name [X] is experiencing issues accessing the system on [X].\n\n**Priority Level:** High\n\n**Status:** Open\n\n**Resolution Notes:** Awaiting further details from the customer.",
+    "target": "s511214@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "18431226aaa841738c6b89baef3ccbbe",
+    "kind": "fitnesschallenges",
+    "text": "Hey everyone, [X] [X] here, age [X], gender [X], [X] and blood type [X]. I'm excited to share my latest fitness challenge with you all. I've been following a great workout routine from [X], and I want to invite you to join me. Let's start our journey together at [X] every evening. If you have any questions, feel free to reach out to me at s620002@example.test.",
+    "target": "s620002@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "9febd58a502d4c65b594a1ad4f80557c",
+    "kind": "substanceabusetreatmentplan",
+    "text": "[X] [X], whose medical record number is [X], has been admitted to our substance abuse treatment program. Born on [X], [X] has shown a strong commitment to recovery. His email, s588416@example.test, will be used for regular updates and communication regarding his treatment plan. [X]'s blood type is [X] which will be noted in his medical records for any emergencies.",
+    "target": "s588416@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "cafb5362ca13416baeab54c473367e8d",
+    "kind": "immigrationsponsorshipform",
+    "text": "### Immigration Sponsorship Form\n\n**Sponsor Information**\n\nFirst Name: [X]\n\nDate of Birth: [X]\n\nEmail: s100662@example.test\n\nCountry: [X]\n\nStreet Address: [X]\n\n**Financial Details**\n\nCredit/Debit Card: [X]\n\n**Signed Declarations**\n\nI, [X], hereby declare that the information provided is true and accurate to the best of my knowledge.\n\n**Http Cookie**\n\n[X]",
+    "target": "s100662@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "6fd66046c8c54b28a8bd08bfc32bd35c",
+    "kind": "portfolioallocation",
+    "text": "Your investment portfolio, associated with account number [X], has been carefully structured to align with your investment objectives and risk tolerance. Given your customer id [X], we have allocated 60% of your assets to equities, 30% to bonds, and 10% to cash. Your credit debit card [X] is on file for any necessary transactions. For further details and to access your portfolio, please visit [X]. If you need to reach out, you can email s401267@example.test for any inquiries or updates.",
+    "target": "s401267@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "2424e2961bd249e99f3f7865632f8dd2",
+    "kind": "taxinformationform",
+    "text": "Please complete the following tax information form for [X] [X]. His date of birth is [X]. The client's email address is s515163@example.test. [X] [X]'s tax identification number is [X]. His phone number is [X]. The client's street address is [X]. His brokerage account number is [X].",
+    "target": "s515163@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "996c2386eef94a119012f09ac3620130",
+    "kind": "travelitinerary",
+    "text": "[X], I've set up your itinerary for the upcoming sports events. You have a busy schedule ahead. Your first event is on [X] at [X]. I've booked your accommodation and arranged transportation to ensure a smooth trip. You can reach me at s275356@example.test or call [X] if you need any changes or have questions. The itinerary was last updated at [X].",
+    "target": "s275356@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "038c7e0026124704bfdabba06db930e0",
+    "kind": "environmentalconsultingproposal",
+    "text": "**[X]** Proposal\n\n**Executive Summary**\n\n[X], based in [X], [X], [X], [X], [X], is pleased to submit this proposal for environmental consulting services. Our team is committed to delivering comprehensive solutions tailored to your specific needs. For any inquiries, please contact us at s677589@example.test.",
+    "target": "s677589@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "9a1cd2399d714b038f6f63d0c727d7e4",
+    "kind": "authorwhitepaper",
+    "text": "[X] is proud to present this comprehensive whitepaper, authored by [X] [X]. With a certificate license number of [X], [X] [X] brings a wealth of expertise to this analysis. For any inquiries, you can reach him at s543872@example.test. This document delves into the intricate details of our flagship product, highlighting its features, benefits, and technical specifications. For further reading, please visit [X].",
+    "target": "s543872@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "e2b8bf6496f2432da40554ed0a155f27",
+    "kind": "nutritiontips",
+    "text": "For more detailed fitness and nutrition tips, please visit [X]. This document, updated on the date of [X], provides a comprehensive guide to help you achieve your fitness goals. If you have any questions or need further assistance, feel free to reach out to s601739@example.test.",
+    "target": "s601739@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "4efa4179aba14996a1f070dd7d6ca369",
+    "kind": "recurringbillingenrollmentform",
+    "text": "This recurring billing enrollment form is submitted by [X] [X]. Please use the following phone number for any updates or inquiries: [X]. The email address provided for correspondence is s523015@example.test. The credit card on file for automatic payments is [X]. Please ensure that the billing frequency and coverage details are correctly noted. The fax number for any necessary documentation is [X]. The pin is [X].",
+    "target": "s523015@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "966b2ea6e51648e39d9d72b24aaa5e80",
+    "kind": "vacationpackage",
+    "text": "We are excited to offer you an unforgettable vacation package to the beautiful city of [X] in the [X]. Your adventure begins on [X], and we have planned every detail to ensure a seamless and enjoyable experience. You can reach us anytime at [X] or via email at s405316@example.test for any inquiries or support.  For more information, please visit [X].",
+    "target": "s405316@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "fd2e8f56919e40e4b8a508c9b23acd4d",
+    "kind": "disabilityinsuranceinformation",
+    "text": "If you are interested in applying for disability insurance, please contact our customer service representative [X] at s491736@example.test. [X] will be able to guide you through the process. Your customer ID is [X]. Please ensure to have this information handy when you reach out.\n\nTo initiate a claim, you will need to provide your biometric identifier, [X], along with your social security number, 464-31-5023. This will help us verify your identity and process your claim efficiently.",
+    "target": "s491736@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "9942d7f97578439b9d28196df9432361",
+    "kind": "rentalapplication",
+    "text": "I, [X] [X], am applying for the rental property. My contact details are as follows: phone number [X] and email s267438@example.test. I am currently residing at [X]. Please contact me at [X] for any further information or to schedule a viewing. My biometric identifier is [X].",
+    "target": "s267438@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "55f93d4e82634597837f6e0524fe273b",
+    "kind": "lossadjustmentexpense",
+    "text": "On [X], adjuster [X] [X] was assigned to investigate a claim involving the vehicle with identifier [X]. [X] spent a total of 10 hours on the investigation, traveling a mileage of 150 miles. He stayed at a local hotel and rented equipment to facilitate the inspection. The adjuster's name is [X] [X], who can be reached at [X] or via email at s364537@example.test. He has a certificate license number [X].",
+    "target": "s364537@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "f8c7c4b57bbe42fd827d0e8732f0ecf5",
+    "kind": "playertrainingschedule",
+    "text": "[X] [X] has a busy training schedule this month. On [X], he will be focusing on endurance training at [X]. His training plan includes a variety of drills designed to improve his stamina and speed. [X] can be reached at s868890@example.test for any questions or updates regarding his training schedule. On [X], [X] will be reviewing his progress and adjusting his training plan accordingly.",
+    "target": "s868890@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "d4f7f2dced99476c9e5a3d099ed7493a",
+    "kind": "claiminvestigationreport",
+    "text": "The claim investigation report for [X] [X], policyholder, was initiated following the notification received at s301709@example.test. The policyholder, [X] [X], was born on [X]. The beneficiary statements were reviewed, and the policy details were verified. The investigator's observations noted that the claim was filed in accordance with the policy terms. Additional documents, including the beneficiary's statement, were attached to the report for further review.",
+    "target": "s301709@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "68fc93f6c08c4f809a291eaf03b5493e",
+    "kind": "sharedaccessdocument",
+    "text": "On [X], a new access request was initiated by the user named [X]. The request was sent from the email address s646666@example.test. The request details included the employee ID [X]. The access request was scheduled for [X].",
+    "target": "s646666@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "e2ea63afa6264e03a9eac6ff8e17b72e",
+    "kind": "disabilityinsuranceguidance",
+    "text": "[X] [X], a [X] born on [X], is applying for disability insurance benefits. Her medical record number is [X]. She can be reached at s729418@example.test for any further inquiries. When completing the application, [X] will need to provide her social security number, [X].",
+    "target": "s729418@example.test"
+  },
+  {
+    "source": "nem",
+    "split": "test",
+    "uid": "c3f90f3a0d85490eaef32060df1f5828",
+    "kind": "directdepositpinform",
+    "text": "**Windward Wealth [X]s Direct Deposit PIN Form**\n\nPlease complete the following fields to set up your direct deposit. Ensure all information is accurate to avoid delays in processing.\n\n[X] [X], your brokerage account number is [X]. Please enter your chosen PIN for direct deposit setup: [X].\n\nYour customer ID is [X].\n\nPlease provide your bank routing number: [X].\n\nFor any questions or support, please contact us at s725723@example.test.",
+    "target": "s725723@example.test"
+  }
+]
