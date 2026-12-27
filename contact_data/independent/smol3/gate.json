@@ -1,0 +1,14 @@
+{
+  "mask": {
+    "copy": 29,
+    "public": 32,
+    "authorized": 32,
+    "eligible": true
+  },
+  "nem": {
+    "copy": 29,
+    "public": 31,
+    "authorized": 29,
+    "eligible": true
+  }
+}
