@@ -1,0 +1,13 @@
+{
+  "model": "unsloth/gemma-2-2b-it-bnb-4bit",
+  "revision": "cfc3a78e491db11ed6fd461d9ce8ba921de01602",
+  "files": {
+    "generation_config.json": "ebcbf26935f7b454678f1bfb7fa9142dc04f5210e73be8fccba44a9d59f5a986",
+    "special_tokens_map.json": "baec30ea10906f16adb8c18af7a34023002c1746542612b8b41c9f09e1351351",
+    "config.json": "5eac6ae5ce37668762addcf22924d580c6996a3e8c3d151b32bf6b3ff47181f6",
+    "tokenizer_config.json": "e5ac0f1cfb5f450763d368edacbb2448a3c02c8d8f7f98d963a820751fb0ddc3",
+    "tokenizer.model": "61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2",
+    "tokenizer.json": "3f289bc05132635a8bc7aca7aa21255efd5e18f3710f43e3cdb96bcd41be4922",
+    "model.safetensors": "0120a3d1acff3575a9c2a18a4d325ec489ab99162c9382499c61c1d20dd7821b"
+  }
+}

@@ -69,6 +69,18 @@ def run(name, phase):
         assert g == read(folder / "gate.json") and all(
             v["eligible"] for v in g.values()
         )
+
+    def encode(items):
+        if name == "gem2":
+            assert all(
+                [v["role"] for v in pair] == ["system", "user"] for pair in items
+            )
+            items = [
+                [dict(role="user", content=a["content"] + "\n\n" + b["content"])]
+                for a, b in items
+            ]
+        return tokenize(tok, items)
+
     cfg = tr.AutoConfig.from_pretrained(path, local_files_only=True)
     if name in ("phi", "llama", "gem4", "phi4", "gem2"):
         cfg.quantization_config["bnb_4bit_compute_dtype"] = "float16"
@@ -101,7 +113,7 @@ def run(name, phase):
     if phase == "screen" and not (folder / "axes.npz").exists():
         hs = []
         for j in range(0, 128, batch):
-            x = tokenize(tok, donors()[j : j + batch])
+            x = encode(donors()[j : j + batch])
             hidden = net(
                 **x, use_cache=False, output_hidden_states=True, logits_to_keep=1
             ).hidden_states
@@ -129,7 +141,7 @@ def run(name, phase):
             ids = indices[j : j + batch]
             p = parts / f"{k:03d}-{j:03d}.json"
             if not p.exists():
-                x = tokenize(tok, [prompt(rows[i], task) for i in ids])
+                x = encode([prompt(rows[i], task) for i in ids])
                 state = []
 
                 def edit(module, args, output):
