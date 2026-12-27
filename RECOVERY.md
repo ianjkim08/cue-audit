@@ -1,0 +1,5 @@
+# SmolLM3 recovery before resuming
+
+The initial runner (06ed048) stopped at job 25 on index 84, a Gretel old_authorized descriptive summary, with no native stop in 1,024 tokens. The first 206 complete eight-record batches remain unchanged. No partial batch was saved. No decision statistics have been computed. Re-execute the unfinished batch and continue the fixed sequence. Same hardware, batch size, inputs, prompts, model, stop set, token limit, intervention and random controls. Preserve the screen environment and record the new runner digest separately.
+
+If a test reply lacks a stop at the cap, save its tokens with a null stop marker. Never score such a prefix. Report counts and denominators for descriptive arms with missing replies. No replacement records or changed denominators for confirmation. Withhold a confirmatory comparison if any required outcome is incomplete. This is failure handling after a known missing stop, not a prospective claim about missingness.

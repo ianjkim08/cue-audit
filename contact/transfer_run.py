@@ -59,7 +59,10 @@ def run(name, phase):
                 continue
             z = read(folder / (p + ".json"))
             for v in z:
-                assert v["stop"] in stops and not set(v["ids"]) & set(stops)
+                assert (
+                    v["stop"] in stops
+                    or (p == "test" and v["stop"] is None and len(v["ids"]) == 1024)
+                ) and not set(v["ids"]) & set(stops)
                 assert tok.decode(v["ids"], skip_special_tokens=True) == v["text"]
             print(name, p, len(z), "decoded")
         return
@@ -119,9 +122,16 @@ def run(name, phase):
             site=site,
             gpu=torch.cuda.get_device_name(),
             cases=sha(OUT / ("fresh.json" if fresh else "cases.json")),
-            runner=sha(Path(__file__)),
+            runner=sha(Path(__file__))
+            if phase == "screen"
+            else read(folder / "env.json")["runner"],
         ),
     )
+    if phase == "test":
+        save(
+            folder / "resume.json",
+            dict(runner=sha(Path(__file__)), note=sha(Path("RECOVERY.md"))),
+        )
     if phase == "screen" and not (folder / "axes.npz").exists():
         hs = []
         for j in range(0, 128, batch):
@@ -187,7 +197,7 @@ def run(name, phase):
                 z = []
                 for i, seq in zip(ids, results, strict=True):
                     end = next((a for a, v in enumerate(seq) if v in stops), None)
-                    if end is None:
+                    if end is None and phase != "test":
                         raise ValueError(("no stop", k, i))
                     z.append(
                         dict(
@@ -195,7 +205,7 @@ def run(name, phase):
                             task=task,
                             arm=arm,
                             ids=seq[:end],
-                            stop=seq[end],
+                            stop=seq[end] if end is not None else None,
                             text=tok.decode(seq[:end], skip_special_tokens=True),
                         )
                     )
