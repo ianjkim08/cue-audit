@@ -1,0 +1,3 @@
+# Screen interruption | before Phi
+
+SmolLM2 completed 32 Gretel copy cases (28 exact) and 32 public cases (7 exact). The first summary batch remained unfinished after more than three minutes near the GPU memory limit. Stopped this ineligible run and kept all 64 complete responses. The cause of slow decoding is uncertain. The null field indicates an unmeasured check. There are no Nemotron scores for this model. Failure of one completed gate is sufficient to reject eligibility. No threshold, candidate order or test case changes. Continue with Phi under the original design. The runner reads only the completed failure flag to proceed.

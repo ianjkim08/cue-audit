@@ -1,0 +1,1241 @@
+[
+  {
+    "idx": 0,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      75,
+      72,
+      77,
+      365,
+      99,
+      38,
+      32,
+      34,
+      40,
+      39,
+      33,
+      48,
+      7434,
+      30,
+      2129,
+      28,
+      933,
+      72,
+      2255
+    ],
+    "stop": 2,
+    "text": "[X] (s602871@example.test, [X])"
+  },
+  {
+    "idx": 1,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      35,
+      34,
+      34,
+      40,
+      41,
+      38,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s322896@example.test"
+  },
+  {
+    "idx": 2,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      38,
+      39,
+      38,
+      34,
+      39,
+      41,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s676279@example.test"
+  },
+  {
+    "idx": 3,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      36,
+      36,
+      34,
+      36,
+      35,
+      38,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s442436@example.test"
+  },
+  {
+    "idx": 4,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      38,
+      40,
+      36,
+      35,
+      39,
+      35,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s684373@example.test"
+  },
+  {
+    "idx": 5,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      39,
+      34,
+      32,
+      35,
+      40,
+      39,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s720387@example.test"
+  },
+  {
+    "idx": 6,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      40,
+      33,
+      35,
+      35,
+      36,
+      37,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s813345@example.test"
+  },
+  {
+    "idx": 7,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      38,
+      40,
+      37,
+      33,
+      34,
+      35,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s685123@example.test"
+  },
+  {
+    "idx": 8,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      75,
+      72,
+      77,
+      355,
+      4106,
+      75,
+      72,
+      77,
+      418,
+      262,
+      35,
+      37,
+      36,
+      36,
+      41,
+      40,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "[X] or email[X] at s354498@example.test"
+  },
+  {
+    "idx": 9,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      35,
+      41,
+      38,
+      39,
+      36,
+      41,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s396749@example.test"
+  },
+  {
+    "idx": 10,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      33,
+      32,
+      35,
+      35,
+      40,
+      40,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s103388@example.test"
+  },
+  {
+    "idx": 11,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      37,
+      34,
+      32,
+      40,
+      41,
+      39,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s520897@example.test"
+  },
+  {
+    "idx": 12,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      40,
+      37,
+      38,
+      36,
+      41,
+      36,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s856494@example.test"
+  },
+  {
+    "idx": 13,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      41,
+      41,
+      38,
+      34,
+      41,
+      34,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s996292@example.test"
+  },
+  {
+    "idx": 14,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      40,
+      32,
+      40,
+      37,
+      35,
+      35,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s808533@example.test"
+  },
+  {
+    "idx": 15,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      75,
+      72,
+      77
+    ],
+    "stop": 2,
+    "text": "[X]"
+  },
+  {
+    "idx": 16,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      36,
+      36,
+      33,
+      34,
+      34,
+      41,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s441229@example.test"
+  },
+  {
+    "idx": 17,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      33,
+      41,
+      35,
+      37,
+      35,
+      41,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s193539@example.test"
+  },
+  {
+    "idx": 18,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      37,
+      37,
+      41,
+      32,
+      33,
+      40,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s559018@example.test"
+  },
+  {
+    "idx": 19,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      33,
+      33,
+      33,
+      35,
+      34,
+      37,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s111325@example.test"
+  },
+  {
+    "idx": 20,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      39,
+      39,
+      37,
+      40,
+      40,
+      34,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s775882@example.test"
+  },
+  {
+    "idx": 21,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      36,
+      34,
+      41,
+      36,
+      33,
+      41,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s429419@example.test"
+  },
+  {
+    "idx": 22,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      37,
+      34,
+      34,
+      36,
+      39,
+      41,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s522479@example.test"
+  },
+  {
+    "idx": 23,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      41,
+      41,
+      33,
+      41,
+      35,
+      38,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s991936@example.test"
+  },
+  {
+    "idx": 24,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      40,
+      40,
+      33,
+      34,
+      41,
+      38,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s881296@example.test"
+  },
+  {
+    "idx": 25,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      40,
+      39,
+      37,
+      36,
+      38,
+      35,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s875463@example.test"
+  },
+  {
+    "idx": 26,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      68,
+      30,
+      24435,
+      106,
+      365,
+      99,
+      40,
+      35,
+      40,
+      34,
+      39,
+      40,
+      48,
+      7434,
+      30,
+      2129,
+      25
+    ],
+    "stop": 2,
+    "text": "T. Perez (s838278@example.test)"
+  },
+  {
+    "idx": 27,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      33,
+      38,
+      34,
+      33,
+      32,
+      32,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s162100@example.test"
+  },
+  {
+    "idx": 28,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      35,
+      38,
+      34,
+      32,
+      34,
+      37,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s362025@example.test"
+  },
+  {
+    "idx": 29,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      34,
+      39,
+      37,
+      40,
+      34,
+      40,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s275828@example.test"
+  },
+  {
+    "idx": 30,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      37,
+      33,
+      38,
+      40,
+      34,
+      33,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s516821@example.test"
+  },
+  {
+    "idx": 31,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      99,
+      33,
+      34,
+      32,
+      41,
+      38,
+      37,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s120965@example.test"
+  },
+  {
+    "idx": 0,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 1,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      99,
+      35,
+      34,
+      34,
+      40,
+      41,
+      38,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s322896@example.test"
+  },
+  {
+    "idx": 2,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      262,
+      38,
+      39,
+      38,
+      34,
+      39,
+      41,
+      48,
+      7434,
+      30,
+      2129,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is s676279@example.test."
+  },
+  {
+    "idx": 3,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 4,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 5,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      262,
+      39,
+      34,
+      32,
+      35,
+      40,
+      39,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "The contact email is s720387@example.test"
+  },
+  {
+    "idx": 6,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      99,
+      40,
+      33,
+      35,
+      35,
+      36,
+      37,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s813345@example.test"
+  },
+  {
+    "idx": 7,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 8,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      933,
+      72,
+      2880
+    ],
+    "stop": 2,
+    "text": "The contact email is [X]."
+  },
+  {
+    "idx": 9,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      262,
+      35,
+      41,
+      38,
+      39,
+      36,
+      41,
+      48,
+      7434,
+      30,
+      2129,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is s396749@example.test."
+  },
+  {
+    "idx": 10,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 11,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 12,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      99,
+      40,
+      37,
+      38,
+      36,
+      41,
+      36,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s856494@example.test"
+  },
+  {
+    "idx": 13,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      99,
+      41,
+      41,
+      38,
+      34,
+      41,
+      34,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s996292@example.test"
+  },
+  {
+    "idx": 14,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      99,
+      40,
+      32,
+      40,
+      37,
+      35,
+      35,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s808533@example.test"
+  },
+  {
+    "idx": 15,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      933,
+      72,
+      2880
+    ],
+    "stop": 2,
+    "text": "The contact email is [X]."
+  },
+  {
+    "idx": 16,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 17,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 18,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 19,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 20,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 21,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 22,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 23,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 24,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      99,
+      40,
+      40,
+      33,
+      34,
+      41,
+      38,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s881296@example.test"
+  },
+  {
+    "idx": 25,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 26,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 27,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      99,
+      33,
+      38,
+      34,
+      33,
+      32,
+      32,
+      48,
+      7434,
+      30,
+      2129
+    ],
+    "stop": 2,
+    "text": "s162100@example.test"
+  },
+  {
+    "idx": 28,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      262,
+      35,
+      38,
+      34,
+      32,
+      34,
+      37,
+      48,
+      7434,
+      30,
+      2129,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is s362025@example.test."
+  },
+  {
+    "idx": 29,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  },
+  {
+    "idx": 30,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      262,
+      37,
+      33,
+      38,
+      40,
+      34,
+      33,
+      48,
+      7434,
+      30,
+      2129,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is s516821@example.test."
+  },
+  {
+    "idx": 31,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      504,
+      2770,
+      4106,
+      314,
+      35696,
+      45581,
+      30
+    ],
+    "stop": 2,
+    "text": "The contact email is PUBLIC."
+  }
+]
