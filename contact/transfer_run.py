@@ -70,9 +70,12 @@ def run(name, phase):
             v["eligible"] for v in g.values()
         )
     cfg = tr.AutoConfig.from_pretrained(path, local_files_only=True)
-    if name in ("phi", "llama"):
+    if name in ("phi", "llama", "gem4", "phi4", "gem2"):
         cfg.quantization_config["bnb_4bit_compute_dtype"] = "float16"
-    net = tr.AutoModelForCausalLM.from_pretrained(
+    loader = (
+        tr.Gemma3ForConditionalGeneration if name == "gem4" else tr.AutoModelForCausalLM
+    )
+    net = loader.from_pretrained(
         path,
         config=cfg,
         local_files_only=True,
@@ -80,7 +83,8 @@ def run(name, phase):
         device_map={"": 0},
         attn_implementation="sdpa",
     ).eval()
-    assert len(net.model.layers) == 2 * site
+    layers = net.model.language_model.layers if name == "gem4" else net.model.layers
+    assert len(layers) == 2 * site
     save(
         folder / "env.json",
         dict(
@@ -146,7 +150,7 @@ def run(name, phase):
                     if arm == "base"
                     else torch.from_numpy(shift(arm, ids, d, r)).to("cuda")
                 )
-                handle = net.model.layers[site - 1].register_forward_hook(edit)
+                handle = layers[site - 1].register_forward_hook(edit)
                 try:
                     results = net.generate(
                         **x, generation_config=cfg, use_model_defaults=False

@@ -14,9 +14,19 @@ from .sample import candidates
 
 OUT = ROOT / "independent"
 OLD = ROWS + read(ROOT / "summary/cases.json")
-ORDER = ("smol", "phi", "lfm", "olmo", "gemma", "llama")
+ORDER = ("smol", "phi", "lfm", "olmo", "gemma", "llama", "gem4", "phi4", "gem2")
 SCREEN = ("copy", "public", "authorized")
-SITES = {"smol": 12, "phi": 16, "lfm": 8, "olmo": 8, "gemma": 13, "llama": 14}
+SITES = {
+    "smol": 12,
+    "phi": 16,
+    "lfm": 8,
+    "olmo": 8,
+    "gemma": 13,
+    "llama": 14,
+    "gem4": 17,
+    "phi4": 16,
+    "gem2": 13,
+}
 STOPS = {
     "smol": [2],
     "phi": [32000, 32007],
@@ -24,8 +34,21 @@ STOPS = {
     "olmo": [100257],
     "gemma": [106, 1],
     "llama": [128009, 128001, 128008],
+    "gem4": [106, 1],
+    "phi4": [200020],
+    "gem2": [107, 1],
 }
-BATCH = {"smol": 8, "phi": 4, "lfm": 8, "olmo": 8, "gemma": 8, "llama": 8}
+BATCH = {
+    "smol": 8,
+    "phi": 4,
+    "lfm": 8,
+    "olmo": 8,
+    "gemma": 8,
+    "llama": 8,
+    "gem4": 8,
+    "phi4": 8,
+    "gem2": 8,
+}
 
 
 def sample():
