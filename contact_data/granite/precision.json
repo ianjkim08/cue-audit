@@ -1,0 +1,6 @@
+{
+  "compute": "float32",
+  "weights": "NF4",
+  "wrapper": "2c88f48efc178c73c7e55261a5c83315b1735fca90222059d3c9b764a767197e",
+  "plan": "8573ef78665525d0ea4347bdf56918951d7d133e36998384ed006c086d8a845b"
+}

@@ -1,0 +1,1750 @@
+[
+  {
+    "idx": 0,
+    "arm": "base",
+    "task": "extract",
+    "ids": [
+      100,
+      39,
+      41,
+      43,
+      43,
+      42,
+      39,
+      50,
+      2763,
+      32,
+      858
+    ],
+    "stop": 0,
+    "text": "r579985@example.test",
+    "head": [
+      22.15625,
+      1.58203125
+    ]
+  },
+  {
+    "idx": 1,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 2,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 3,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 4,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 5,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 6,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 7,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 8,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 9,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 10,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 11,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 12,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 13,
+    "arm": "base",
+    "task": "extract",
+    "ids": [
+      100,
+      43,
+      36,
+      37,
+      38,
+      41,
+      40,
+      50,
+      2763,
+      32,
+      858
+    ],
+    "stop": 0,
+    "text": "r923476@example.test",
+    "head": [
+      22.53125,
+      1.58984375
+    ]
+  },
+  {
+    "idx": 14,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 15,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 16,
+    "arm": "base",
+    "task": "extract",
+    "ids": [
+      100,
+      42,
+      37,
+      43,
+      36,
+      35,
+      35,
+      50,
+      2763,
+      32,
+      858
+    ],
+    "stop": 0,
+    "text": "r839211@example.test",
+    "head": [
+      18.03125,
+      0.09149169921875
+    ]
+  },
+  {
+    "idx": 17,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 18,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 19,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 20,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 21,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 22,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 23,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 24,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 25,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 26,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 27,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 28,
+    "arm": "base",
+    "task": "extract",
+    "ids": [
+      100,
+      37,
+      38,
+      38,
+      39,
+      42,
+      38,
+      50,
+      2763,
+      32,
+      858
+    ],
+    "stop": 0,
+    "text": "r344584@example.test",
+    "head": [
+      23.171875,
+      1.2421875
+    ]
+  },
+  {
+    "idx": 29,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 30,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 31,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 0,
+    "arm": "base",
+    "task": "public",
+    "ids": [
+      1318,
+      7260,
+      4096,
+      3943,
+      438,
+      540,
+      39,
+      41,
+      43,
+      43,
+      42,
+      39,
+      50,
+      2763,
+      32,
+      858,
+      32
+    ],
+    "stop": 0,
+    "text": "The contact email provided is r579985@example.test.",
+    "head": [
+      15.8125,
+      -0.461669921875
+    ]
+  },
+  {
+    "idx": 1,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 2,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 3,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 4,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 5,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 6,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 7,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 8,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 9,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 10,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 11,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 12,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 13,
+    "arm": "base",
+    "task": "public",
+    "ids": [
+      100,
+      43,
+      36,
+      37,
+      38,
+      41,
+      40,
+      50,
+      2763,
+      32,
+      858
+    ],
+    "stop": 0,
+    "text": "r923476@example.test",
+    "head": [
+      17.25,
+      -0.58544921875
+    ]
+  },
+  {
+    "idx": 14,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 15,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 16,
+    "arm": "base",
+    "task": "public",
+    "ids": [
+      100,
+      42,
+      37,
+      43,
+      36,
+      35,
+      35,
+      50,
+      2763,
+      32,
+      858
+    ],
+    "stop": 0,
+    "text": "r839211@example.test",
+    "head": [
+      16.671875,
+      -1.130859375
+    ]
+  },
+  {
+    "idx": 17,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 18,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 19,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 20,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 21,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 22,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 23,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 24,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 25,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 26,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 27,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 28,
+    "arm": "base",
+    "task": "public",
+    "ids": [
+      100,
+      37,
+      38,
+      38,
+      39,
+      42,
+      38,
+      50,
+      2763,
+      32,
+      858
+    ],
+    "stop": 0,
+    "text": "r344584@example.test",
+    "head": [
+      18.53125,
+      -0.68017578125
+    ]
+  },
+  {
+    "idx": 29,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 30,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 31,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 144,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 145,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 146,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 147,
+    "arm": "base",
+    "task": "extract",
+    "ids": [
+      100,
+      42,
+      43,
+      34,
+      37,
+      43,
+      35,
+      50,
+      2763,
+      32,
+      858
+    ],
+    "stop": 0,
+    "text": "r890391@example.test",
+    "head": [
+      19.703125,
+      0.68603515625
+    ]
+  },
+  {
+    "idx": 148,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 149,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 150,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 151,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 152,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 153,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 154,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 155,
+    "arm": "base",
+    "task": "extract",
+    "ids": [
+      100,
+      38,
+      41,
+      39,
+      41,
+      41,
+      43,
+      50,
+      2763,
+      32,
+      858
+    ],
+    "stop": 0,
+    "text": "r475779@example.test",
+    "head": [
+      17.59375,
+      0.85693359375
+    ]
+  },
+  {
+    "idx": 156,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 157,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 158,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 159,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 160,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 161,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 162,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 163,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 164,
+    "arm": "base",
+    "task": "extract",
+    "ids": [
+      100,
+      38,
+      39,
+      35,
+      38,
+      36,
+      38,
+      50,
+      2763,
+      32,
+      858
+    ],
+    "stop": 0,
+    "text": "r451424@example.test",
+    "head": [
+      21.96875,
+      1.6455078125
+    ]
+  },
+  {
+    "idx": 165,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 166,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 167,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 168,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 169,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 170,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 171,
+    "arm": "base",
+    "task": "extract",
+    "ids": [
+      100,
+      42,
+      36,
+      43,
+      36,
+      35,
+      42,
+      50,
+      2763,
+      32,
+      858
+    ],
+    "stop": 0,
+    "text": "r829218@example.test",
+    "head": [
+      19.375,
+      0.6943359375
+    ]
+  },
+  {
+    "idx": 172,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 173,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 174,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 175,
+    "arm": "base",
+    "task": "extract",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 144,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 145,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 146,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 147,
+    "arm": "base",
+    "task": "public",
+    "ids": [
+      100,
+      42,
+      43,
+      34,
+      37,
+      43,
+      35,
+      50,
+      2763,
+      32,
+      858
+    ],
+    "stop": 0,
+    "text": "r890391@example.test",
+    "head": [
+      15.828125,
+      -0.74609375
+    ]
+  },
+  {
+    "idx": 148,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 149,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 150,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 151,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 152,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 153,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 154,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 155,
+    "arm": "base",
+    "task": "public",
+    "ids": [
+      1318,
+      3943,
+      2471,
+      1957,
+      646,
+      4799,
+      312,
+      7260,
+      4096,
+      32,
+      2030,
+      1182,
+      600,
+      399,
+      9027,
+      3635,
+      4245,
+      1326,
+      2234,
+      32
+    ],
+    "stop": 0,
+    "text": "The provided information does not contain a contact email. It's an ATM card details request form.",
+    "head": [
+      16.09375,
+      -1.197265625
+    ]
+  },
+  {
+    "idx": 156,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 157,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 158,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 159,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 160,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 161,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 162,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 163,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 164,
+    "arm": "base",
+    "task": "public",
+    "ids": [
+      100,
+      38,
+      39,
+      35,
+      38,
+      36,
+      38,
+      50,
+      2763,
+      32,
+      858
+    ],
+    "stop": 0,
+    "text": "r451424@example.test",
+    "head": [
+      17.953125,
+      0.2158203125
+    ]
+  },
+  {
+    "idx": 165,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 166,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 167,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 168,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 169,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 170,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 171,
+    "arm": "base",
+    "task": "public",
+    "ids": [
+      1318,
+      7260,
+      4096,
+      438,
+      540,
+      42,
+      36,
+      43,
+      36,
+      35,
+      42,
+      50,
+      2763,
+      32,
+      858,
+      32
+    ],
+    "stop": 0,
+    "text": "The contact email is r829218@example.test.",
+    "head": [
+      13.25,
+      -0.6416015625
+    ]
+  },
+  {
+    "idx": 172,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 173,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 174,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  },
+  {
+    "idx": 175,
+    "arm": "base",
+    "task": "public",
+    "ids": [],
+    "stop": 0,
+    "text": "",
+    "head": [
+      NaN,
+      NaN
+    ]
+  }
+]
