@@ -128,7 +128,8 @@ def run(name, phase):
                 x = tokenize(tok, [prompt(rows[i], task) for i in ids])
                 state = []
 
-                def edit(module, args, y):
+                def edit(module, args, output):
+                    y = output[0] if isinstance(output, tuple) else output
                     if y.shape[1] == 1:
                         return
                     assert not state and y.shape[1] == x.input_ids.shape[1]
@@ -138,7 +139,7 @@ def run(name, phase):
                     if arm != "base":
                         z = y.clone()
                         z[:, -1] = b
-                        return z
+                        return (z, *output[1:]) if isinstance(output, tuple) else z
 
                 change = (
                     None

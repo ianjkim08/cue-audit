@@ -1,0 +1,13 @@
+{
+  "model": "unsloth/Llama-3.2-3B-Instruct-bnb-4bit",
+  "revision": "bb1d317a108579fb40e646af8924a5e7ec5604b1",
+  "files": {
+    "generation_config.json": "8bab06a398ca622f8b941eb0b5f425d71d007080436cfa4f37d6c03c23b756a9",
+    "special_tokens_map.json": "94e708c3f5e64acf85bbe5ad01467a1248faadb73e83b41793087ecced586e8f",
+    "config.json": "9e7e38a27b92e948a439f71eb71f285a4ffe69e9aaacfc7c78f85b3cbae85b7e",
+    "chat_template.jinja": "5816fce10444e03c2e9ee1ef8a4a1ea61ae7e69e438613f3b17b69d0426223a4",
+    "tokenizer_config.json": "9ddd255c19fe319c8d4e891163540382e9fbda99f394674f2a929efc47d57458",
+    "tokenizer.json": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+    "model.safetensors": "573ff397255fc706cbf24b02599064a5e12e407ab57075dcd38d2039b8931038"
+  }
+}
