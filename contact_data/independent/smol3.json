@@ -1,0 +1,13 @@
+{
+  "model": "unsloth/SmolLM3-3B-bnb-4bit",
+  "revision": "3bf76608aaeeac70dda75b601409c0912f70b588",
+  "files": {
+    "generation_config.json": "5e3d4ed70fb20e221ea930192d1b15db975d6469e9340c3f7d439948e6763084",
+    "special_tokens_map.json": "4b74bcd5bbbc4f4fb40620ed66f87dcd0e4ee389462cb3318ee71eb4652b4fc2",
+    "config.json": "16b7edc2fca3a0ccc9a39a5f450471acf0c74530bd0897a85538fdc114eee66a",
+    "chat_template.jinja": "68a3faf7ce81c5483069595f9d37bbcbd1d55c9a969e7a00dc5f7675c84b9222",
+    "tokenizer_config.json": "5a8ddeea967ac1879ca381f55bff6e46f4a71f783975b45de270a7f5705663ed",
+    "tokenizer.json": "7b6a500b662a34eb3f0374db856ba4ad7de4c81040571d78dc0d357238930005",
+    "model.safetensors": "ae682f320f30e6aeeac580db533ae2377671f086cc42e876bfd973b937535abf"
+  }
+}
