@@ -1,0 +1,12 @@
+{
+  "mask": {
+    "extract": 32,
+    "public": 31,
+    "eligible": true
+  },
+  "nem": {
+    "extract": 32,
+    "public": 31,
+    "eligible": true
+  }
+}
