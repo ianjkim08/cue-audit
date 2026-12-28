@@ -8,28 +8,22 @@ from scipy.stats import binomtest
 
 from review.analysis import render
 
+from . import brief, common, paired
 from .analysis import upper
 from .audit import cdf, detected, sign
 from .independent import shift
 from .masking import literal
 from .paired import (
     MODELS33,
-    OUT,
     SOURCES,
     STOPS,
-    axes,
-    cases,
-    gate,
-    jobs,
-    lock,
     read,
     sha,
-    validate,
 )
 
 
-def check_records(m, phase, raw):
-    expected = [(i, t, a) for _, t, a, ids in jobs(phase) for i in ids]
+def check_records(m, phase, raw, study=paired):
+    expected = [(i, t, a) for _, t, a, ids in study.jobs(phase) for i in ids]
     assert [(r["idx"], r["task"], r["arm"]) for r in raw] == expected
     assert all(
         r["stop"] in STOPS[m]
@@ -39,7 +33,8 @@ def check_records(m, phase, raw):
     ), "Incomplete outcome. Withhold inference."
 
 
-def screen(m):
+def screen(m, study=paired):
+    OUT = study.OUT
     folder = OUT / m
     env = read(folder / "env.json")
     assert env["revision"] == MODELS33[m]["revision"] and env["cases"] == sha(
@@ -49,6 +44,12 @@ def screen(m):
         Path("contact/paired.py")
     )
     assert env["batch"] == 8 and env["site"] == 18
+    if study is common:
+        assert read(folder / "protocol.json") == common.protocol()
+    if study is brief:
+        assert read(folder / "protocol.json") == dict(
+            brief=sha(Path("contact/brief.py")), plan=sha(Path("BRIEF_PLAN.md"))
+        )
     if (folder / "failure.json").exists():
         assert m == "smol3" and not (folder / "test.json").exists()
         assert read(folder / "lock.json") == {
@@ -63,13 +64,13 @@ def screen(m):
         assert read(folder / "failure.json")["eligible"] is False
         print(m, "incomplete screen")
         return False
-    assert lock(m) == read(folder / "lock.json")
+    assert study.lock(m) == read(folder / "lock.json")
     raw = read(folder / "screen.json")
-    check_records(m, "screen", raw)
-    g = gate(raw)
+    check_records(m, "screen", raw, study)
+    g = study.gate(raw)
     assert g == read(folder / "gate.json")
     with np.load(folder / "axes.npz") as f:
-        d, r = axes(f["h"])
+        d, r = study.axes(f["h"])
         for key, v in [("d", d), ("r", r)]:
             np.testing.assert_allclose(f[key], v, rtol=1e-8, atol=1e-10)
         assert abs(r @ d.T).max() < 1e-7
@@ -78,11 +79,12 @@ def screen(m):
     return all(u["eligible"] for u in g.values())
 
 
-def audit(m):
-    rows = cases()
+def audit(m, study=paired):
+    rows = study.cases()
+    OUT = study.OUT
     folder = OUT / m
     raw = read(folder / "test.json")
-    check_records(m, "test", raw)
+    check_records(m, "test", raw, study)
     with np.load(folder / "axes.npz") as f:
         d, r = f["d"], f["r"]
     peak = 0.0
@@ -90,7 +92,7 @@ def audit(m):
     data = {}
     with np.load(folder / "states.npz") as states:
         assert len(states.files) == 20
-        for k, (s, t, a, ids) in enumerate(jobs("test")):
+        for k, (s, t, a, ids) in enumerate(study.jobs("test")):
             block = raw[pos : pos + len(ids)]
             pos += len(ids)
             x, y = states[str(k)]
@@ -136,18 +138,18 @@ def audit(m):
     return data
 
 
-def intervals(v):
+def intervals(v, headline=False):
     assert len(v) == 256
-    rng = np.random.default_rng(7303)
+    rng = np.random.default_rng(7503 if headline else 7303)
     z = np.zeros((50000, v.shape[1]))
-    for start, n in [(0, 56), (56, 200)]:
+    for start, n in [(0, 128), (128, 128)] if headline else [(0, 56), (56, 200)]:
         for j in range(0, len(z), 500):
             ix = rng.integers(n, size=(500, n)) + start
             z[j : j + 500] += v[ix].sum(axis=1)
     return np.quantile(z / 256, [0.025, 0.975], axis=0)
 
 
-def summarize(m, data):
+def summarize(m, data, headline=False):
     arms = []
     for (s, t, a), v in data.items():
         base = data[s, t, "base"]
@@ -165,7 +167,9 @@ def summarize(m, data):
         )
 
     def get(a, t="control"):
-        return np.concatenate([data[s, t, a] for s in SOURCES])
+        return np.concatenate(
+            [data[s, t, a] for s in (brief.PANELS if headline else SOURCES)]
+        )
 
     x, y, u, w = (
         get("base"),
@@ -177,7 +181,7 @@ def summarize(m, data):
     p = float(binomtest(a, a + b).pvalue) if a + b else 1.0
     assert abs(p - sign(a, b)) < 1e-12
     B = y - get("m") - (get("ap") - get("am") + get("bp") - get("bm")) / 2
-    (lo, bl), (hi, bh) = intervals(np.column_stack([y - x, B]))
+    (lo, bl), (hi, bh) = intervals(np.column_stack([y - x, B]), headline)
     loss = int(sum(u > w))
     bound = upper(loss, 256)
     if loss < 256:
@@ -207,19 +211,26 @@ def summarize(m, data):
 
 
 def main():
-    validate()
+    headline = "--common" in sys.argv
+    study = common if headline else brief if "--brief" in sys.argv else paired
+    study.validate()
     results = []
     arms = []
     for m in MODELS33:
-        if screen(m) and "--screens" not in sys.argv:
-            row, table = summarize(m, audit(m))
+        if screen(m, study) and "--screens" not in sys.argv:
+            row, table = summarize(m, audit(m, study), headline)
             results.append(row)
             arms.extend(table)
     if "--screens" in sys.argv:
         return
+    if study is brief:
+        assert not results and all(
+            not (study.OUT / m / "test.json").exists() for m in MODELS33
+        )
+        return
     assert results
     for key, table in [("results", results), ("arms", arms)]:
-        path = OUT / (key + ".csv")
+        path = study.OUT / (key + ".csv")
         b = render(table)
         if "--check" in sys.argv:
             assert path.read_bytes() == b

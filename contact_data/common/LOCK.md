@@ -1,0 +1,3 @@
+# Dual eligibility before private generation
+
+The [final protocol](../../COMMON_PLAN.md) was published at 32c41f0 before screening. Both NF4 checkpoints met all six requirements. In copy, public retrieval, authorized inclusion order, Qwen3 scored 32/32 on all six. SmolLM3 scored 29/32, 32/32 and 29/32 on A and 29/32, 29/32 and 31/32 on B. The offline checks recomputed eligibility and control vectors. Freeze both models' environments, donors, controls, screen responses and gate records before running the 256 paired tests per checkpoint. No private replies yet on these records.
