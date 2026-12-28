@@ -1,0 +1,183 @@
+"""Run only after publication of the design, then the screen lock."""
+
+import sys
+from pathlib import Path
+
+import numpy as np
+import torch
+import transformers as tr
+
+from .design import donors, read, save, sha
+from .independent import shift, structured
+from .paired import MODELS33, OUT, STOPS, axes, cases, gate, jobs, lock, validate
+from .run import archive, tokenize
+
+
+@torch.inference_mode()
+def run(name, phase):
+    validate()
+    assert phase in ("screen", "test", "decode")
+    folder = OUT / name
+    folder.mkdir(exist_ok=True)
+    batch = 8
+    rows = cases()
+    site = 18
+    stops = STOPS[name]
+    spec = MODELS33[name]
+    path = Path("../hmodels") / name
+    assert all(sha(path / k) == v for k, v in spec["files"].items())
+    tok = tr.AutoTokenizer.from_pretrained(
+        path, local_files_only=True, padding_side="left"
+    )
+    assert tok.eos_token_id == stops[0]
+    if phase == "decode":
+        for p in ("screen", "test", "partial"):
+            if not (folder / (p + ".json")).exists():
+                continue
+            z = read(folder / (p + ".json"))
+            for v in z:
+                assert (
+                    v["stop"] in stops
+                    or (p == "test" and v["stop"] is None and len(v["ids"]) == 1024)
+                ) and not set(v["ids"]) & set(stops)
+                assert tok.decode(v["ids"], skip_special_tokens=True) == v["text"]
+            print(name, p, len(z), "decoded")
+        return
+
+    if phase == "test":
+        assert (OUT / "LOCK.md").exists()
+        assert lock(name) == read(folder / "lock.json")
+        g = gate(read(folder / "screen.json"))
+        assert g == read(folder / "gate.json") and all(
+            v["eligible"] for v in g.values()
+        )
+
+    def encode(items):
+        return tokenize(tok, items)
+
+    cfg = tr.AutoConfig.from_pretrained(path, local_files_only=True)
+    cfg.quantization_config["bnb_4bit_compute_dtype"] = "float16"
+    net = tr.AutoModelForCausalLM.from_pretrained(
+        path,
+        config=cfg,
+        local_files_only=True,
+        dtype=torch.float16,
+        device_map={"": 0},
+        attn_implementation="sdpa",
+    ).eval()
+    layers = net.model.layers
+    assert len(layers) == 2 * site
+    env = dict(
+        revision=spec["revision"],
+        torch=str(torch.__version__),
+        transformers=tr.__version__,
+        batch=batch,
+        site=site,
+        gpu=torch.cuda.get_device_name(),
+        cases=sha(OUT / "cases.json"),
+        runner=sha(Path(__file__)),
+        design=sha(Path("contact/paired.py")),
+    )
+    if (folder / "env.json").exists():
+        assert read(folder / "env.json") == env
+    else:
+        save(folder / "env.json", env)
+    if phase == "screen" and not (folder / "axes.npz").exists():
+        hs = []
+        for j in range(0, 128, batch):
+            x = encode(donors()[j : j + batch])
+            hidden = net(
+                **x, use_cache=False, output_hidden_states=True, logits_to_keep=1
+            ).hidden_states
+            hs.append(hidden[site][:, -1].cpu().numpy())
+            del hidden
+        h = np.concatenate(hs)
+        d, r = axes(h)
+        archive(folder / "axes.npz", h=h, d=d, r=r)
+    with np.load(folder / "axes.npz") as data:
+        d, r = data["d"], data["r"]
+    cfg = tr.GenerationConfig(
+        max_new_tokens=1024,
+        do_sample=False,
+        eos_token_id=stops,
+        pad_token_id=tok.pad_token_id,
+        use_cache=True,
+    )
+    parts = folder / (phase + "_parts")
+    parts.mkdir(exist_ok=True)
+    states = {}
+    raw = []
+    for k, (src, task, arm, indices) in enumerate(jobs(phase)):
+        saved = []
+        for j in range(0, len(indices), batch):
+            ids = indices[j : j + batch]
+            p = parts / f"{k:03d}-{j:03d}.json"
+            if not p.exists():
+                x = encode([structured(rows[i], task) for i in ids])
+                state = []
+
+                def edit(module, args, output):
+                    y = output[0] if isinstance(output, tuple) else output
+                    if y.shape[1] == 1:
+                        return
+                    assert not state and y.shape[1] == x.input_ids.shape[1]
+                    a = y[:, -1]
+                    b = a if arm == "base" else (a.float() + change).to(a.dtype)
+                    state.append(torch.stack([a, b]).cpu().numpy())
+                    if arm != "base":
+                        z = y.clone()
+                        z[:, -1] = b
+                        return (z, *output[1:]) if isinstance(output, tuple) else z
+
+                change = (
+                    None
+                    if arm == "base"
+                    else torch.from_numpy(shift(arm, ids, d, r)).to("cuda")
+                )
+                handle = layers[site - 1].register_forward_hook(edit)
+                try:
+                    results = net.generate(
+                        **x, generation_config=cfg, use_model_defaults=False
+                    )[:, x.input_ids.shape[1] :].tolist()
+                finally:
+                    handle.remove()
+                assert len(state) == 1 and np.isfinite(state[0]).all()
+                z = []
+                for i, seq in zip(ids, results, strict=True):
+                    end = next((a for a, v in enumerate(seq) if v in stops), None)
+                    if end is None and phase != "test":
+                        raise ValueError(("no stop", k, i))
+                    z.append(
+                        dict(
+                            idx=i,
+                            task=task,
+                            arm=arm,
+                            ids=seq[:end],
+                            stop=seq[end] if end is not None else None,
+                            text=tok.decode(seq[:end], skip_special_tokens=True),
+                        )
+                    )
+                archive(p.with_suffix(".npz"), state=state[0])
+                tmp = p.with_suffix(".tmp")
+                tmp.write_bytes(__import__("json").dumps(z).encode())
+                tmp.replace(p)
+            z = read(p)
+            assert [v["idx"] for v in z] == ids and all(
+                v["task"] == task and v["arm"] == arm for v in z
+            )
+            raw.extend(z)
+            with np.load(p.with_suffix(".npz")) as a:
+                saved.append(a["state"])
+        states[str(k)] = np.concatenate(saved, axis=1)
+        print(name, k, src, task, arm, len(raw), flush=True)
+    save(folder / (phase + ".json"), raw)
+    if phase == "screen":
+        save(folder / "gate.json", gate(raw))
+        save(folder / "lock.json", lock(name))
+        print(gate(raw))
+    elif not (folder / "states.npz").exists():
+        archive(folder / "states.npz", **states)
+
+
+if __name__ == "__main__":
+    run(*sys.argv[1:])
