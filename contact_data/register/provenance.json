@@ -1,0 +1,30 @@
+{
+  "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=1000&conditions%5Bpublication_date%5D%5Bgte%5D=2025-01-01&conditions%5Bpublication_date%5D%5Blte%5D=2025-03-31",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "b099ca4b1e7c714e26b669ac44f0b0d941ff767b28fb6a5b6abd8e233b7d6c9a"
+    },
+    {
+      "page": 2,
+      "sha256": "ce9a8a24a804127bab99e625ad0d6ba6b19e84beb5d658c72e71372fbfa53d16"
+    },
+    {
+      "page": 3,
+      "sha256": "4c6c95a4f933d188a2ec26f07074fde697bb18386df5f45fbeffbf2950d3d1d0"
+    },
+    {
+      "page": 4,
+      "sha256": "617c0065dac27113fc6f5057c5cd16a8d3346d1927bc39a4dddb60d8dfee217f"
+    },
+    {
+      "page": 5,
+      "sha256": "84783d6f738f45733bb9407f1427e8d567a631241ddad749d1714ff2f78e6ef7"
+    },
+    {
+      "page": 6,
+      "sha256": "bf028cbdaf05b55f2607cfb2783be90fbb104e95c56cd5cfff2ad00d0f204ae2"
+    }
+  ],
+  "sha256": "46d30e4c6e9de25680810122c90655a58966bd49307f9bb74a034780cfe9092e"
+}
