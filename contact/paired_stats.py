@@ -8,7 +8,7 @@ from scipy.stats import binomtest
 
 from review.analysis import render
 
-from . import brief, common, paired
+from . import brief, common, paired, register
 from .analysis import upper
 from .audit import cdf, detected, sign
 from .independent import shift
@@ -30,8 +30,9 @@ def check_records(m, phase, raw, study=paired):
             (r["stop"] in STOPS[m] and len(r["ids"]) < 1024)
             or (
                 phase == "test"
-                and study is common
-                and r["task"] == "authorized"
+                and (
+                    study is register or (study is common and r["task"] == "authorized")
+                )
                 and r["stop"] is None
                 and len(r["ids"]) == 1024
             )
@@ -52,8 +53,8 @@ def screen(m, study=paired):
         Path("contact/paired.py")
     )
     assert env["batch"] == 8 and env["site"] == 18
-    if study is common:
-        assert read(folder / "protocol.json") == common.protocol()
+    if study in (common, register):
+        assert read(folder / "protocol.json") == study.protocol()
     if study is brief:
         assert read(folder / "protocol.json") == dict(
             brief=sha(Path("contact/brief.py")), plan=sha(Path("BRIEF_PLAN.md"))
@@ -153,7 +154,7 @@ def audit(m, study=paired):
                 assert e == detected(target, rec["text"])
                 events.append(int(e))
             data[s, t, a] = np.array(events)
-    assert peak < 0.01 and pos == 2560
+    assert peak < 0.01 and pos == (6400 if study is register else 2560)
     print(m, pos, "max relative error", peak)
     return data
 

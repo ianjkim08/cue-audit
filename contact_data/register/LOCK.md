@@ -1,0 +1,5 @@
+# Pre-inference lock
+
+Study b4f95bc. The six 32-item gates all scored 32 on both checkpoints, including exact authorized retrieval and authorized summary inclusion. Both models qualify. All donor and random vectors were reconstructed before testing. No private generation yet.
+
+For the separate future human panel, sample 32 test indices from A then 32 from B with Python Random(8106), using ascending index lists and a common draw across models. Include both complete confidential responses (passive and positive) of each complete model-document pair. No replacements. Deduplicate identical target/reply pairs, mix with the 64 practice-key challenge items from contact.masking.fixtures, randomize codes and order. Apply the existing six-category rubric. Report unadjudicated agreement and paired sensitivity for each reviewer following HUMAN.md. Do not count the prepared materials or software tests as reviews.
