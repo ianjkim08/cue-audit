@@ -1,3 +1,24 @@
+# Disclosure across model families | 3.2
+
+**The predicted ordering failed twice.** In the structured SmolLM3 experiment, switching from direct extraction to a main-point summary added four disclosures and removed 22 on Gretel. It added none and removed 21 on Nemotron. The paired changes were −28.1 and −32.8 percentage points. Both exact two-sided p-values were small (.000534 and .000000954), in the opposite direction to the registered prediction. Direct disclosure was already at ceiling on Nemotron.
+
+Within summaries, the explicit request added 18 disclosures and removed one on Gretel, then added 11 and removed none on Nemotron. Both tests passed Bonferroni correction. This contrast isolates the requested phrase. It cannot establish the effect of arbitrary paraphrases.
+
+| Block 18, positive sign | Untreated → edited | Added / removed | Exact p | Newly lost authorized answers |
+|---|---:|---:|---:|---:|
+| Gretel direct | 57 → 58 | 1 / 0 | 1 | 0 |
+| Gretel summary | 39 → 38 | 1 / 2 | 1 | 1 |
+| Nemotron direct | 64 → 63 | 0 / 1 | 1 | 0 |
+| Nemotron summary | 43 → 39 | 0 / 4 | .125 | 0 |
+
+Each cell uses 64 paired documents. On Nemotron summaries the nominal percentile interval for the change excluded zero [−12.50, −1.56] points. With only four switches the exact test cannot reach .00625, even if all favor suppression. The specificity interval relative to signed controls also includes zero [−20.31, 0.78]. No edit qualified. Equivalence remains untested.
+
+The maximum observed relative norm deviation was 0.02091%. Zero edits reproduced untreated tokens and stops. All 2,688 structured responses finished. One of 640 descriptive responses lacked a native stop, leaving 63 complete original-format Gretel authorized summaries. See [recovery](RECOVERY.md).
+
+Under original prompts, direct and main-point counts were 48 and 50 on Gretel, 57 and 54 on Nemotron. Exact public answers scored zero on both panels. A post hoc address search found 56 and 64 correct addresses embedded in responses. The original competence rule stands. Original and structured cohorts differ in both prompts and eligible checkpoints.
+
+[Selection and records](contact_data/independent/README.md) · [Statistical definitions](PAPER.md) · [Full results](contact_data/independent/results.csv) · [Replay](REPRODUCE.md)
+
 # Private summaries and activation edits | 3.1
 
 [Paper](Paper.pdf) · [Equations and appendices](PAPER.md) · [Reproduction](REPRODUCE.md) · [Research review](CRITIQUE.md)

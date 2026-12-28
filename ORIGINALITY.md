@@ -1,3 +1,7 @@
+# Attribution | 3.2
+
+The [replication data card](contact_data/independent/README.md) credits Gretel, NVIDIA, the model authors and weight conversions. This release reuses Cue Audit's paired design and introduces a separate replay implementation. Charts are generated from the archived records. The repository comparison in audit_overlap.py checks a limited set of textual matches and cannot certify originality.
+
 # Attribution | 3.1
 
 [Gretel and NVIDIA adapted documents, model revisions and licenses](contact_data/README.md) · [PrivacyLens source and changes](LENS_PLAN.md) · [SALT notice](contact_data/lens/LICENSE.txt) · [References and related work](PAPER.md). The [additional summary records](contact_data/summary/cases.json) use the same attributed sources with fresh s-prefixed fictional addresses. The vignettes use a distinct set of PrivacyLens records from those in the earlier study.

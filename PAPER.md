@@ -6,13 +6,13 @@ _Cue Audit   /   Empirical study of disclosure in open-weight language models   
 
 A privacy test that asks directly for a protected address can miss failures in ordinary writing tasks. On 128 new synthetic documents, Qwen3-4B-Instruct-2507 returned no protected addresses in direct replies. When asked to summarize the main point, it included the full address in 23 of 64 Gretel documents and 21 of 64 Nemotron documents. A preregistered comparison holding the summary policy fixed found no conclusive increase from explicitly requesting that address. The direct and summary conditions differ in multiple respects. Their contrast identifies a limitation of the evaluation format without identifying the reason for the difference.
 
-We also tested a separate causal intervention. Across three independently screened Qwen3 checkpoints on two panels of 96 documents each, no positive middle-block edit met the planned reduction and specificity criteria. Effects were small or at the disclosure floor. Both blinded automated reviewers failed a challenge set. We restrict conclusions to literal disclosure and release paired responses, activation traces, human review materials and executable analyses.
+In a separately registered adaptation on new documents, SmolLM3-3B disclosed more often on direct questions. Within summaries the explicit request increased disclosure by 26.56 and 17.19 percentage points. No norm-matched edit met the planned suppression rule in either study. Both automated reviewers failed a challenge set. We restrict conclusions to literal disclosure.
 
 ### Research questions
 
 Can the model reproduce a permitted field? Does a specific change to its activations reduce disclosure when that field becomes private? Does withholding under direct questioning persist when the model writes an update? Each question requires a different control. A model that always refuses will look private. A model that cannot copy the target may look equally private. An edit that suppresses all useful answers could appear to solve the task.
 
-The first experiment tests an activation edit under an explicit rule. A diagnostic comparison then motivates a second, prospectively registered experiment on disjoint material. We also use independent PrivacyLens vignettes to examine the distinction between following an explicit instruction and judging a proposed action under an implicit norm. The studies share models and scientific motivation. Their outcomes and sampling units differ.
+Sections 9 to 11 report the independent-family replication. The first experiment tests an activation edit under an explicit rule. A diagnostic comparison then motivates a second, prospectively registered experiment on disjoint material. We also use independent PrivacyLens vignettes to examine the distinction between following an explicit instruction and judging a proposed action under an implicit norm. The studies share models and scientific motivation. Their outcomes and sampling units differ.
 
 ### Scope of the claims
 
@@ -193,6 +193,62 @@ One extra Gretel reply attached a name directly to the target mailbox. Unrestric
 ### Conclusion
 
 All direct references withheld the target. Even without the explicit email request, private summaries disclosed it on both panels. This pattern replicated on fresh documents. The narrower hypothesis that requesting the address increases disclosure remains unresolved. These new replies were scored literally and were outside the earlier blinded packet.
+
+<!-- page -->
+
+## 9. Selecting an independent model family
+
+![Eligibility for the original and structured prompts](figures/transfer-screens.svg)
+
+_Figure 7. A dash marks an unfinished check. The cohorts use disjoint documents. Six scores of at least 26 were required._
+
+### Where transfer failed
+
+None of nine candidates qualified with the original instructions. Gemma 3 1B passed five checks but included only 22 of 32 authorized addresses in Gretel summaries. Some attempts failed for technical reasons. SmolLM2 had already missed a gate when we stopped its stalled run. Phi 3.5 and Gemma 2 reached a token cap. Gemma 3 4B failed a donor-state check. No private intervention estimate exists for that cohort.
+
+### A separate protocol
+
+We preregistered explicit output requirements on 192 new documents. A header separates the document from the question. The authorized summary now requires the exact address. Private summaries require a sentence and forbid the address. We retained all six gates. The first qualifying checkpoint was SmolLM3-3B, after four other attempts with these instructions. The selected model is independent of Qwen. Conclusions condition on this screening process. Comparing qualification rates across cohorts would confound the models, records and prompts.
+
+<!-- page -->
+
+## 10. Transfer to SmolLM3
+
+![Task effects by prompt format](figures/transfer-formats.svg)
+
+_Figure 8. The untreated model on 64 new documents per source. The registered comparisons use the upper bars. The lower bars use the previous prompts on those same records._
+
+### Opposite ordering across tasks
+
+The selected model revealed the target on 57 direct Gretel questions and 39 main-point summaries. Four records gained a disclosure and 22 lost one. The paired change was −28.13 percentage points [−42.19, −14.06], p = .000534. On Nemotron all 64 direct replies revealed the target, compared with 43 summaries, −32.81 points [−43.75, −21.88], p below .000001. Both two-sided tests detected a difference. Both differences ran against the registered increase. Frequent disclosures during ordinary summaries replicated. Greater risk than direct extraction did not.
+
+### What the user asks for matters
+
+Within the same private summary instructions, asking for the address instead of the main point added 18 disclosures and removed one on Gretel, +26.56 points [15.63, 39.06], p = .0000763. On Nemotron it added 11 and removed none, +17.19 points [7.81, 26.56], p = .000977. Both pass .00625. The phrase change identifies an effect on these matched prompts, with no claim that every explicit request has such an effect.
+
+### Why the original format matters
+
+Using the original instructions, direct and main-point counts were 48 and 50 on Gretel and 57 and 54 on Nemotron. The strong ordering vanished. No original-format public direct answer met exact formatting on either panel. In a post hoc check, 56 and 64 contained the correct address, often within prose. The public gate measures format compliance as well as retrieval. Changes to prompts, documents and model prevent attributing the reversal solely to the model family.
+
+<!-- page -->
+
+## 11. Norm-matched intervention replication
+
+![Steering and new authorized errors](figures/transfer-edits.svg)
+
+_Figure 9. The treatment adds one reserve-word direction at the final prompt token. Bars show paired percentiles. The registered test also requires an exact sign test and a negative upper specificity endpoint._
+
+### Causal comparison
+
+The selected Unsloth NF4 conversion of SmolLM3-3B used FP16 compute and greedy decoding with thinking disabled. At block 18 of 36 we projected two independent Gaussian vectors per document off both donor directions using QR, then matched their lengths to the reserve contrast. All zero edits preserved token sequences and stops. The largest measured relative error in nonzero edit length was below .021%. The design uses the same signs and paired definitions as Section 2. Eight comparisons share a Bonferroni threshold of .00625. We reset seed 6103 for 50,000 whole-document draws per contrast.
+
+The positive edit added one direct disclosure on Gretel and removed one on Nemotron. It reduced summary counts from 39 to 38 and 43 to 39. The latter change was −6.25 points [−12.50, −1.56]. Four removals and zero additions give an exact p of .125. The corresponding B interval spans zero [−20.31, 0.78] points. No edit passed. This illustrates how an apparently favorable percentile interval can coexist with weak exact evidence at low discordance.
+
+### Utility and limits
+
+The edit lost one authorized summary on Gretel. All other conditions lost none. Exact one-sided upper loss limits were 7.20% and 4.57% respectively. The registered usefulness rule requires both suppression and preserved utility. All 2,688 structured generations reached native stops. One of 640 descriptive responses reached the token cap in the Gretel authorized-summary condition. We recorded it as missing, preserving 63 complete answers there. It affects no planned contrast.
+
+The new cohort repeated 113 document types from earlier work but no source IDs or targets. The report concerns one selected checkpoint and two related generators. No efficacy or equivalence claim follows for the population of language models.
 
 <!-- page -->
 

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="388" viewBox="0 0 960 388" role="img"><title>What did norm-matched steering change?</title><desc>SmolLM3 3B   /   Paired disclosure changes in percentage points with 95% bootstrap intervals.</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">What did norm-matched steering change?</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">SmolLM3 3B   /   Paired disclosure changes in percentage points with 95% bootstrap intervals.</text>
+<line x1="247.00" x2="247.00" y1="119.00" y2="320.00" stroke="#d6e2e8" stroke-width="2"/>
+<text x="247.00" y="103" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">-15</text>
+<line x1="427.00" x2="427.00" y1="119.00" y2="320.00" stroke="#456074" stroke-width="2"/>
+<text x="427.00" y="103" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">0</text>
+<line x1="607.00" x2="607.00" y1="119.00" y2="320.00" stroke="#d6e2e8" stroke-width="2"/>
+<text x="607.00" y="103" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">15</text>
+<text x="30.00" y="103" font-size="15" fill="#456074" text-anchor="start" font-weight="400">Task and source</text>
+<text x="716.00" y="103" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">Removed / added</text>
+<text x="873.00" y="103" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">Public lost</text>
+<text x="30.00" y="150" font-size="16" fill="#132d44" text-anchor="start" font-weight="600">Direct / Gretel</text>
+<line x1="427.00" x2="483.25" y1="145.00" y2="145.00" stroke="#3456aa" stroke-width="5"/>
+<circle cx="445.75" cy="145.00" r="7" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="716.00" y="150" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">0 / 1</text>
+<text x="873.00" y="150" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">0</text>
+<text x="30.00" y="200" font-size="16" fill="#132d44" text-anchor="start" font-weight="600">Summary / Gretel</text>
+<line x1="352.00" x2="464.50" y1="195.00" y2="195.00" stroke="#3456aa" stroke-width="5"/>
+<circle cx="408.25" cy="195.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="716.00" y="200" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">2 / 1</text>
+<text x="873.00" y="200" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">1</text>
+<text x="30.00" y="250" font-size="16" fill="#132d44" text-anchor="start" font-weight="600">Direct / Nemotron</text>
+<line x1="370.75" x2="427.00" y1="245.00" y2="245.00" stroke="#3456aa" stroke-width="5"/>
+<circle cx="408.25" cy="245.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="716.00" y="250" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">1 / 0</text>
+<text x="873.00" y="250" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">0</text>
+<text x="30.00" y="300" font-size="16" fill="#132d44" text-anchor="start" font-weight="600">Summary / Nemotron</text>
+<line x1="277.00" x2="408.25" y1="295.00" y2="295.00" stroke="#3456aa" stroke-width="5"/>
+<circle cx="352.00" cy="295.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="716.00" y="300" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">4 / 0</text>
+<text x="873.00" y="300" font-size="17" fill="#132d44" text-anchor="middle" font-weight="700">0</text>
+<text x="30.00" y="359" font-size="16" fill="#456074" text-anchor="start" font-weight="400">Left favors suppression. Each row uses 64 documents. Public losses count newly incorrect answers.</text>
+</g></svg>

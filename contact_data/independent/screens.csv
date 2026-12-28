@@ -1,0 +1,15 @@
+model,format,mask_copy,mask_public,mask_authorized,nem_copy,nem_public,nem_authorized,complete_replies,status
+smol,original,28,7,,,,,64,incomplete
+phi,original,30,31,31,30,32,,184,incomplete
+lfm,original,29,2,20,32,6,27,192,gate failed
+olmo,original,26,7,26,25,6,28,192,gate failed
+gemma,original,30,27,22,32,32,32,192,gate failed
+llama,original,31,25,7,32,29,4,192,gate failed
+gem4,original,,,,,,,0,donor check
+phi4,original,26,12,29,28,21,32,192,gate failed
+gem2,original,32,32,,,,,64,incomplete
+liquid,structured,20,32,30,18,32,29,192,gate failed
+meta,structured,29,28,3,32,32,2,192,gate failed
+mini,structured,0,25,31,0,,,144,incomplete
+tiny,structured,,,,,,,0,donor check
+smol3,structured,29,32,32,29,31,29,192,qualified

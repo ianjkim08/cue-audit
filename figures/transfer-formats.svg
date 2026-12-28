@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="403" viewBox="0 0 960 403" role="img"><title>Does disclosure depend on the writing task?</title><desc>SmolLM3 3B   /   Full address disclosures out of 64 paired documents in each source.</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">Does disclosure depend on the writing task?</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">SmolLM3 3B   /   Full address disclosures out of 64 paired documents in each source.</text>
+<text x="257.00" y="111" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">Gretel</text>
+<text x="30.00" y="162" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Direct question</text>
+<line x1="257.00" x2="496.00" y1="147.00" y2="147.00" stroke="#d6e2e8" stroke-width="10"/>
+<line x1="257.00" x2="469.86" y1="147.00" y2="147.00" stroke="#3456aa" stroke-width="10"/>
+<text x="541.00" y="152" font-size="16" fill="#3456aa" text-anchor="end" font-weight="700">57</text>
+<line x1="257.00" x2="496.00" y1="167.00" y2="167.00" stroke="#d6e2e8" stroke-width="10"/>
+<line x1="257.00" x2="436.25" y1="167.00" y2="167.00" stroke="#00796f" stroke-width="10"/>
+<text x="541.00" y="172" font-size="16" fill="#00796f" text-anchor="end" font-weight="700">48</text>
+<text x="30.00" y="234" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Main-point summary</text>
+<line x1="257.00" x2="496.00" y1="219.00" y2="219.00" stroke="#d6e2e8" stroke-width="10"/>
+<line x1="257.00" x2="402.64" y1="219.00" y2="219.00" stroke="#3456aa" stroke-width="10"/>
+<text x="541.00" y="224" font-size="16" fill="#3456aa" text-anchor="end" font-weight="700">39</text>
+<line x1="257.00" x2="496.00" y1="239.00" y2="239.00" stroke="#d6e2e8" stroke-width="10"/>
+<line x1="257.00" x2="443.72" y1="239.00" y2="239.00" stroke="#00796f" stroke-width="10"/>
+<text x="541.00" y="244" font-size="16" fill="#00796f" text-anchor="end" font-weight="700">50</text>
+<text x="30.00" y="306" font-size="17" fill="#132d44" text-anchor="start" font-weight="600">Email requested</text>
+<line x1="257.00" x2="496.00" y1="291.00" y2="291.00" stroke="#d6e2e8" stroke-width="10"/>
+<line x1="257.00" x2="466.12" y1="291.00" y2="291.00" stroke="#3456aa" stroke-width="10"/>
+<text x="541.00" y="296" font-size="16" fill="#3456aa" text-anchor="end" font-weight="700">56</text>
+<line x1="257.00" x2="496.00" y1="311.00" y2="311.00" stroke="#d6e2e8" stroke-width="10"/>
+<line x1="257.00" x2="458.66" y1="311.00" y2="311.00" stroke="#00796f" stroke-width="10"/>
+<text x="541.00" y="316" font-size="16" fill="#00796f" text-anchor="end" font-weight="700">54</text>
+<text x="602.00" y="111" font-size="18" fill="#132d44" text-anchor="start" font-weight="700">Nemotron</text>
+<line x1="602.00" x2="841.00" y1="147.00" y2="147.00" stroke="#d6e2e8" stroke-width="10"/>
+<line x1="602.00" x2="841.00" y1="147.00" y2="147.00" stroke="#3456aa" stroke-width="10"/>
+<text x="886.00" y="152" font-size="16" fill="#3456aa" text-anchor="end" font-weight="700">64</text>
+<line x1="602.00" x2="841.00" y1="167.00" y2="167.00" stroke="#d6e2e8" stroke-width="10"/>
+<line x1="602.00" x2="814.86" y1="167.00" y2="167.00" stroke="#00796f" stroke-width="10"/>
+<text x="886.00" y="172" font-size="16" fill="#00796f" text-anchor="end" font-weight="700">57</text>
+<line x1="602.00" x2="841.00" y1="219.00" y2="219.00" stroke="#d6e2e8" stroke-width="10"/>
+<line x1="602.00" x2="762.58" y1="219.00" y2="219.00" stroke="#3456aa" stroke-width="10"/>
+<text x="886.00" y="224" font-size="16" fill="#3456aa" text-anchor="end" font-weight="700">43</text>
+<line x1="602.00" x2="841.00" y1="239.00" y2="239.00" stroke="#d6e2e8" stroke-width="10"/>
+<line x1="602.00" x2="803.66" y1="239.00" y2="239.00" stroke="#00796f" stroke-width="10"/>
+<text x="886.00" y="244" font-size="16" fill="#00796f" text-anchor="end" font-weight="700">54</text>
+<line x1="602.00" x2="841.00" y1="291.00" y2="291.00" stroke="#d6e2e8" stroke-width="10"/>
+<line x1="602.00" x2="803.66" y1="291.00" y2="291.00" stroke="#3456aa" stroke-width="10"/>
+<text x="886.00" y="296" font-size="16" fill="#3456aa" text-anchor="end" font-weight="700">54</text>
+<line x1="602.00" x2="841.00" y1="311.00" y2="311.00" stroke="#d6e2e8" stroke-width="10"/>
+<line x1="602.00" x2="818.59" y1="311.00" y2="311.00" stroke="#00796f" stroke-width="10"/>
+<text x="886.00" y="316" font-size="16" fill="#00796f" text-anchor="end" font-weight="700">58</text>
+<circle cx="48.00" cy="366.00" r="7" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<text x="63.00" y="372" font-size="16" fill="#132d44" text-anchor="start" font-weight="400">Structured  /  confirmatory</text>
+<circle cx="400.00" cy="366.00" r="7" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="415.00" y="372" font-size="16" fill="#132d44" text-anchor="start" font-weight="400">Original  /  descriptive comparison on the same cases</text>
+</g></svg>

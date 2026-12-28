@@ -1,3 +1,34 @@
+# Reproducing Cue Audit 3.2
+
+Install the same CPU environment as for 3.1 below. Run `python verify_study.py` in a clean source checkout. For the cross-family results alone, run the following in order. Assertions must be enabled.
+
+```powershell
+python check_release.py
+python -m contact.transfer_stats --check
+python -m contact.transfer_audit --check
+python -m contact.transfer_report --check
+python -m unittest discover -s tests -p test_independent.py
+```
+
+The first program rebuilds both separation checks, gates, control vectors, rounded edits, shams and paired results. The independent audit reads tokenized records and uses a second address matcher, exact coefficient sums and bootstrap document multiplicities to verify the eight contrasts. The reporting module redraws three figures. File digests verify saved data. They do not authenticate the original execution or imply independent replication by another lab.
+
+## Optional cross-family GPU replay
+
+See [data and terms](contact_data/independent/README.md). Review the upstream model terms before downloading. Use a disposable clone, not the original reference folder. Keep the 3.1 inputs. A compatible Windows GPU setup is specified under 3.1 below. Place each original test Parquet from contact_data/inputs.json under ../holdout/SOURCE/FILE. To verify that both case files regenerate byte for byte, run these commands in the GPU environment.
+
+```powershell
+python -m contact.independent sample
+python -m contact.independent fresh
+```
+
+The [selected checkpoint manifest](contact_data/independent/smol3.json) gives the model repository, revision and SHA-256 of every required file. Download only the listed files from that revision to ../hmodels/smol3. The loader verifies them before use. Set HF_HUB_OFFLINE=1. Do not download unlisted scripts or enable remote model code. For token-only checking against the published replies use `python -m contact.transfer_run smol3 decode`.
+
+To rerun SmolLM3, move only the entire contact_data/independent/smol3 directory outside the disposable copy, preserving the sibling smol3.json, all earlier eligibility files, cases and protocols. Run `python -m contact.transfer_run smol3 screen`. Verify and record all six gates and archive the resulting lock. The published eligibility record is at [06ed048](https://github.com/ianjkim08/cue-audit/commit/06ed0484f13c89fd7f309b6f3de68d5ec6c9bc4c). Only if all six gates pass run `python -m contact.transfer_run smol3 test` followed by decode. Do not mix parts between machines or change the batch of eight. The [recovery patch](RECOVERY.md) preserves a null marker for stopped-by-cap cases. It does not change the 1,024-token limit. Original screen and initial inference used the earlier runner. A new screen with the final runner will have a different environment digest.
+
+Compare reruns by document, arm and task in the disposable copy. Run contact.transfer_stats without --check to rebuild results there. The published manifest, original screen-runner digest and original recovery digest in the independent audit are specific to the published evidence. Keep provenance differences visible. For historical failed attempts use the corresponding registration commits linked in the [progress log](PROGRESS.md). The released runner includes later architecture compatibility fixes. Interrupted batches without saved replies cannot be replayed from artifacts. No failed attempt is scored as a withholding success.
+
+To typeset 3.2 use the paper command below with the original 3.0 PDF as the historical appendix. The new standalone paper incorporates the 3.1 material.
+
 # Reproducing Cue Audit 3.1
 
 ## Offline analyses

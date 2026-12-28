@@ -1,3 +1,7 @@
+# Reading the 3.2 replication
+
+Start with [the results](REPORT.md), then compare [screening](contact_data/independent/screens.csv), [untreated formats](contact_data/independent/formats.csv) and [paired decisions](contact_data/independent/results.csv). The [data guide](contact_data/independent/README.md) maps each arm to its direction. Paper sections 9–11 cover selection, transfer and steering.
+
 # Reading the 3.1 experiments
 
 Start with the [paper](PAPER.md). For an intervention example open [the paired table](contact_data/primary.csv). Select the small Nemotron row. Five previous disclosures disappear and one new disclosure appears. The net reduction is four out of 96. Among six discordant pairs the fair-binomial probability of one or fewer additions is 7/64. Doubling gives .21875. That is far above .00625. A favorable point estimate cannot certify a useful intervention.

@@ -1,3 +1,7 @@
+# Cross-family review | 3.2
+
+SmolLM3 demonstrates that full-address leakage in summaries can recur even when the relative ordering of tasks reverses. Comparing model families requires holding instructions fixed and establishing competence under those instructions. The original-format failures leave that question open. The strongest replicated pattern within the new panels concerns the requested phrase. Further work should vary paraphrases independently, quantify partial leakage with blinded raters and choose sample sizes for sparse paired changes.
+
 # Research and engineering review
 
 ## What a reader can verify

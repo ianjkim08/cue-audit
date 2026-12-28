@@ -1,3 +1,15 @@
+# 3.2 | Independent model family
+
+27 December 2026. Verified 6f43b28 against main. Registered selection order, unchanged thresholds, fresh cases, runner and decision rules at d746e13 before screening. The primary analysis uses the direct and main-point conditions. Request-only wording and authorized controls remain distinct. Seed 6101 for sampling, 6102 for controls, 6103 for bootstraps.
+
+Original format closed without qualification. SmolLM2 failed the public check (ec59a90). Phi's smaller-batch restart (70421ac) ended at the token limit. Extensions 7b0ea6a, 8e24595 and 8dada9f preserved prior exclusions and specified additional candidates. The Gemma template and block-output repairs are recorded at fa0b961 and f548450. No private records generated in this cohort.
+
+Registered new documents and templates at 633cfad, then additional weights at 9cf694e, with fixed thresholds. First qualifying checkpoint SmolLM3-3B scored 29, 32, 32 on Gretel and 29, 31, 29 on Nemotron. Published all gates and states at 06ed048 before any private generation. No further screening.
+
+After 206 completed batches, a secondary answer reached the cap. Published recovery 4d1cb0e before restarting the unfinished batch. Preserved a null stop for index 84. Verified the token records and all 52 state arrays. All 2,688 structured responses finished, plus 639/640 original-prompt responses. Recomputed the eight tests and intervals independently. Only the two wording changes passed. The summary ordering reversed and no edit qualified. See REPORT.md and the 3.2 replay in REPRODUCE.md.
+
+Release preparation complete through paper, figures, data audit and replay scripts. Future studies need fresh independent records, original-format competence and blinded semantic review. Keep this cohort closed to further confirmation.
+
 # 3.1 | Contact transfer
 
 27 December 2026. Reviewed 76398c8, verified 2,193 hashes. Published protocol, power, external inputs and scripts at 38206f6 before screening. Locked donor states and all screens at 93a1b74 before interventions. Both panels qualified for three Qwen checkpoints. Granite failed both gates and remains in the archive. A two-family conclusion is impossible. GPU batches resume with contact.run using the same working directory. Keep the mapping outside the packet until both masked score files are published.

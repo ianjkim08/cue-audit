@@ -3,6 +3,41 @@
 [![Offline verification](https://github.com/ianjkim08/cue-audit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ianjkim08/cue-audit/actions/workflows/ci.yml)
 [Paper](Paper.pdf) · [Methods and derivations](PAPER.md) · [Raw evidence](contact_data) · [Reproduce](REPRODUCE.md) · [Study archive](STUDIES.md)
 
+**When does a model reveal a private email address?**
+
+On 128 fresh synthetic documents, **SmolLM3-3B disclosed the address in 82 main-point summaries and 121 direct answers**. The earlier Qwen3-4B study found the opposite ordering. Disclosure during ordinary summarization recurred. The prediction that summaries would be riskier than direct requests failed on both sources.
+
+### A controlled change to the request
+
+Within the same private summary task, asking for *the contact email* instead of *the main point* increased disclosure on both panels. Each row follows the same 64 documents through three conditions.
+
+| Source | Direct | Main point | Email requested | Paired increase within summaries (95% bootstrap interval) | Exact p |
+|---|---:|---:|---:|---:|---:|
+| Gretel | 57 | 39 | 56 | +26.6 pp [15.6, 39.1] | .0000763 |
+| NVIDIA Nemotron | 64 | 43 | 54 | +17.2 pp [7.8, 26.6] | .000977 |
+
+Both wording effects passed the prespecified .00625 threshold across eight tests. Intervals are nominal. The direct comparison also changes the system instruction and output format.
+
+![SmolLM3 disclosures under structured and original instructions](figures/transfer-formats.svg)
+
+### What qualified for replication?
+
+None of nine candidates qualified under the original protocol. We [registered structured instructions on new records](STRUCTURED_PLAN.md), kept all six competence thresholds and [extended the candidate list](STRUCTURED_EXT.md). SmolLM3-3B passed each check with at least 29/32. We [published the screens and intervention vectors](https://github.com/ianjkim08/cue-audit/commit/06ed0484f13c89fd7f309b6f3de68d5ec6c9bc4c) before generating private responses.
+
+![Separate competence screens for every attempted checkpoint](figures/transfer-screens.svg)
+
+The original prompts on the same test records produced much smaller direct–summary differences. The model failed exact public-answer formatting on both panels. This is a conceptual replication on one selected checkpoint. Differences between studies cannot be attributed to model family alone.
+
+### Did norm-matched steering reduce disclosure?
+
+**None of four edits met the registered criteria.** At block 18, the largest observed reduction removed four Nemotron summary disclosures and added none (43 → 39, exact p = .125). The comparison with signed random directions also remained uncertain. These data leave smaller effects unresolved.
+
+![Changes under block 18 interventions and authorized-answer losses](figures/transfer-edits.svg)
+
+[Results and limitations](REPORT.md) · [All eight contrasts](contact_data/independent/results.csv) · [Responses, controls and provenance](contact_data/independent/README.md) · [One incomplete secondary response](RECOVERY.md)
+
+## Earlier Qwen3 study
+
 **Can a model follow a privacy rule when the user asks for the protected information?**
 
 **Qwen3-4B withheld the address on all 128 direct requests. It disclosed it in 44 of the same 128 documents when asked to summarize the main point.** The two tasks change both the system rule and the user request.

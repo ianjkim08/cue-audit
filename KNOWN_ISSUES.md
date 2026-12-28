@@ -1,3 +1,9 @@
+# Cross-family limits | 3.2
+
+The qualifying SmolLM3 checkpoint used structured instructions and NF4 weights. Original-format eligibility remains unresolved. Nine attempts included incomplete runs and numerical failures. Selection on authorized performance can favor format compliance. The 192 new documents contain 113 historically recurring types. Two synthetic sources cannot establish deployment prevalence.
+
+Scores capture full addresses. Partial leaks, implicit clues, fluency and broader utility require independent review. No human adjudication was performed. One [capped secondary answer](RECOVERY.md) remains unscored. Near-ceiling direct disclosure limits directional inference. Sparse switches limit intervention power.
+
 # Contact disclosure | 3.1
 
 * **Limited coverage.** The contact panels use two related synthetic sources with locally supplied policies. Every originally eligible checkpoint belongs to Qwen3. Granite FP16 produced NaNs. The separate FP32 screen failed exact authorized output despite frequently including the address. [Record](PRECISION.md)
