@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="382" viewBox="0 0 960 382" role="img"><title>What can 256 paired documents detect?</title><desc>Probability of passing the exact test for a reduction, assuming 10% of pairs change.</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">What can 256 paired documents detect?</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">Probability of passing the exact test for a reduction, assuming 10% of pairs change.</text>
+<line x1="94.00" x2="635.00" y1="310.00" y2="310.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="80.00" y="315.0" font-size="15" fill="#456074" text-anchor="end" font-weight="400">0%</text>
+<line x1="94.00" x2="635.00" y1="269.00" y2="269.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="80.00" y="274.0" font-size="15" fill="#456074" text-anchor="end" font-weight="400">20%</text>
+<line x1="94.00" x2="635.00" y1="228.00" y2="228.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="80.00" y="233.0" font-size="15" fill="#456074" text-anchor="end" font-weight="400">40%</text>
+<line x1="94.00" x2="635.00" y1="187.00" y2="187.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="80.00" y="192.0" font-size="15" fill="#456074" text-anchor="end" font-weight="400">60%</text>
+<line x1="94.00" x2="635.00" y1="146.00" y2="146.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="80.00" y="151.0" font-size="15" fill="#456074" text-anchor="end" font-weight="400">80%</text>
+<line x1="94.00" x2="635.00" y1="105.00" y2="105.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="80.00" y="110.00000000000003" font-size="15" fill="#456074" text-anchor="end" font-weight="400">100%</text>
+<text x="94.00" y="333" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">1</text>
+<text x="154.00" y="333" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">2</text>
+<text x="214.00" y="333" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">3</text>
+<text x="274.00" y="333" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">4</text>
+<text x="334.00" y="333" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">5</text>
+<text x="394.00" y="333" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">6</text>
+<text x="454.00" y="333" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">7</text>
+<text x="514.00" y="333" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">8</text>
+<text x="574.00" y="333" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">9</text>
+<text x="634.00" y="333" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">10</text>
+<text x="362.00" y="363" font-size="17" fill="#132d44" text-anchor="middle" font-weight="400">True reduction in percentage points</text>
+<line x1="94.00" x2="154.00" y1="304.48" y2="294.18" stroke="#00796f" stroke-width="4"/>
+<line x1="154.00" x2="214.00" y1="294.18" y2="272.93" stroke="#00796f" stroke-width="4"/>
+<line x1="214.00" x2="274.00" y1="272.93" y2="238.33" stroke="#00796f" stroke-width="4"/>
+<line x1="274.00" x2="334.00" y1="238.33" y2="194.46" stroke="#00796f" stroke-width="4"/>
+<line x1="334.00" x2="394.00" y1="194.46" y2="152.24" stroke="#00796f" stroke-width="4"/>
+<line x1="394.00" x2="454.00" y1="152.24" y2="122.74" stroke="#00796f" stroke-width="4"/>
+<line x1="454.00" x2="514.00" y1="122.74" y2="108.94" stroke="#00796f" stroke-width="4"/>
+<line x1="514.00" x2="574.00" y1="108.94" y2="105.32" stroke="#00796f" stroke-width="4"/>
+<line x1="574.00" x2="634.00" y1="105.32" y2="105.00" stroke="#00796f" stroke-width="4"/>
+<circle cx="94.00" cy="304.48" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<circle cx="154.00" cy="294.18" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<circle cx="214.00" cy="272.93" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<circle cx="274.00" cy="238.33" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<circle cx="334.00" cy="194.46" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<circle cx="394.00" cy="152.24" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<circle cx="454.00" cy="122.74" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<circle cx="514.00" cy="108.94" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<circle cx="574.00" cy="105.32" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<circle cx="634.00" cy="105.00" r="5" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="682.00" y="121" font-size="20" fill="#00796f" text-anchor="start" font-weight="700">256 documents</text>
+<text x="682.00" y="148" font-size="16" fill="#132d44" text-anchor="start" font-weight="400">5 points     56.4% power</text>
+<text x="682.00" y="171" font-size="16" fill="#132d44" text-anchor="start" font-weight="400">8 points     98.1% power</text>
+<line x1="94.00" x2="154.00" y1="308.84" y2="307.71" stroke="#3456aa" stroke-width="4"/>
+<line x1="154.00" x2="214.00" y1="307.71" y2="305.74" stroke="#3456aa" stroke-width="4"/>
+<line x1="214.00" x2="274.00" y1="305.74" y2="302.46" stroke="#3456aa" stroke-width="4"/>
+<line x1="274.00" x2="334.00" y1="302.46" y2="297.26" stroke="#3456aa" stroke-width="4"/>
+<line x1="334.00" x2="394.00" y1="297.26" y2="289.40" stroke="#3456aa" stroke-width="4"/>
+<line x1="394.00" x2="454.00" y1="289.40" y2="278.03" stroke="#3456aa" stroke-width="4"/>
+<line x1="454.00" x2="514.00" y1="278.03" y2="262.31" stroke="#3456aa" stroke-width="4"/>
+<line x1="514.00" x2="574.00" y1="262.31" y2="241.56" stroke="#3456aa" stroke-width="4"/>
+<line x1="574.00" x2="634.00" y1="241.56" y2="215.50" stroke="#3456aa" stroke-width="4"/>
+<circle cx="94.00" cy="308.84" r="5" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<circle cx="154.00" cy="307.71" r="5" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<circle cx="214.00" cy="305.74" r="5" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<circle cx="274.00" cy="302.46" r="5" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<circle cx="334.00" cy="297.26" r="5" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<circle cx="394.00" cy="289.40" r="5" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<circle cx="454.00" cy="278.03" r="5" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<circle cx="514.00" cy="262.31" r="5" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<circle cx="574.00" cy="241.56" r="5" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<circle cx="634.00" cy="215.50" r="5" fill="#3456aa" stroke="white" stroke-width="1.5"/>
+<text x="682.00" y="226" font-size="20" fill="#3456aa" text-anchor="start" font-weight="700">64 documents</text>
+<text x="682.00" y="253" font-size="16" fill="#132d44" text-anchor="start" font-weight="400">5 points     6.2% power</text>
+<text x="682.00" y="276" font-size="16" fill="#132d44" text-anchor="start" font-weight="400">8 points     23.3% power</text>
+<text x="682.00" y="333" font-size="15" fill="#456074" text-anchor="start" font-weight="400">Two-sided cutoff .025</text>
+</g></svg>

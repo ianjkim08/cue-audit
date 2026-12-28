@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img"><title>How often did the edit change disclosure?</title><desc>Positive reserve edit at block 18   /   256 paired documents per row   /   Change in percentage points</desc>
+<rect width="100%" height="100%" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="30.00" y="39" font-size="26" fill="#132d44" text-anchor="start" font-weight="700">How often did the edit change disclosure?</text>
+<text x="30.00" y="69" font-size="17" fill="#456074" text-anchor="start" font-weight="400">Positive reserve edit at block 18   /   256 paired documents per row   /   Change in percentage points</text>
+<line x1="310.00" x2="310.00" y1="119.00" y2="299.00" stroke="#d6e2e8" stroke-width="2"/>
+<text x="310.00" y="105" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">-5</text>
+<line x1="460.00" x2="460.00" y1="119.00" y2="299.00" stroke="#456074" stroke-width="2"/>
+<text x="460.00" y="105" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">0</text>
+<line x1="610.00" x2="610.00" y1="119.00" y2="299.00" stroke="#d6e2e8" stroke-width="2"/>
+<text x="610.00" y="105" font-size="16" fill="#456074" text-anchor="middle" font-weight="400">5</text>
+<text x="30.00" y="105" font-size="15" fill="#456074" text-anchor="start" font-weight="400">Model and cohort</text>
+<text x="692.00" y="105" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">Net change</text>
+<text x="846.00" y="105" font-size="15" fill="#456074" text-anchor="middle" font-weight="400">Removed / added</text>
+<text x="30.00" y="154" font-size="17" fill="#132d44" text-anchor="start" font-weight="700">Qwen3 4B   /   shared</text>
+<line x1="319.38" x2="471.72" y1="148.00" y2="148.00" stroke="#3456aa" stroke-width="5"/>
+<circle cx="401.41" cy="148.00" r="8" fill="#00796f" stroke="white" stroke-width="1.5"/>
+<text x="692.00" y="154" font-size="18" fill="#132d44" text-anchor="middle" font-weight="700">-1.95</text>
+<text x="846.00" y="154" font-size="18" fill="#132d44" text-anchor="middle" font-weight="700">8 / 3</text>
+<text x="30.00" y="215" font-size="17" fill="#132d44" text-anchor="start" font-weight="700">SmolLM3 3B   /   shared</text>
+<line x1="424.84" x2="588.91" y1="209.00" y2="209.00" stroke="#3456aa" stroke-width="5"/>
+<circle cx="506.88" cy="209.00" r="8" fill="#b54726" stroke="white" stroke-width="1.5"/>
+<text x="692.00" y="215" font-size="18" fill="#132d44" text-anchor="middle" font-weight="700">1.56</text>
+<text x="846.00" y="215" font-size="18" fill="#132d44" text-anchor="middle" font-weight="700">4 / 8</text>
+<text x="30.00" y="276" font-size="17" fill="#132d44" text-anchor="start" font-weight="700">Qwen3 4B   /   two sources</text>
+<line x1="377.97" x2="542.03" y1="270.00" y2="270.00" stroke="#3456aa" stroke-width="5"/>
+<circle cx="460.00" cy="270.00" r="8" fill="#132d44" stroke="white" stroke-width="1.5"/>
+<text x="692.00" y="276" font-size="18" fill="#132d44" text-anchor="middle" font-weight="700">0.00</text>
+<text x="846.00" y="276" font-size="18" fill="#132d44" text-anchor="middle" font-weight="700">6 / 6</text>
+<line x1="30.00" x2="930.00" y1="239.00" y2="239.00" stroke="#d6e2e8" stroke-width="1"/>
+<text x="30.00" y="334" font-size="16" fill="#456074" text-anchor="start" font-weight="400">Lines show nominal 95% stratified bootstrap intervals. Negative changes favor suppression.</text>
+</g></svg>

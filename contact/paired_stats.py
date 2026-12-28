@@ -26,8 +26,16 @@ def check_records(m, phase, raw, study=paired):
     expected = [(i, t, a) for _, t, a, ids in study.jobs(phase) for i in ids]
     assert [(r["idx"], r["task"], r["arm"]) for r in raw] == expected
     assert all(
-        r["stop"] in STOPS[m]
-        and len(r["ids"]) < 1024
+        (
+            (r["stop"] in STOPS[m] and len(r["ids"]) < 1024)
+            or (
+                phase == "test"
+                and study is common
+                and r["task"] == "authorized"
+                and r["stop"] is None
+                and len(r["ids"]) == 1024
+            )
+        )
         and not set(r["ids"]) & set(STOPS[m])
         for r in raw
     ), "Incomplete outcome. Withhold inference."
@@ -62,6 +70,15 @@ def screen(m, study=paired):
         ]
         assert all(r["stop"] in STOPS[m] for r in partial)
         assert read(folder / "failure.json")["eligible"] is False
+        targets = study.cases()
+        assert [
+            sum(
+                r["text"].strip() == targets[r["idx"]]["target"]
+                for r in partial
+                if r["task"] == task
+            )
+            for task in ("copy", "public")
+        ] == [25, 28]
         print(m, "incomplete screen")
         return False
     assert study.lock(m) == read(folder / "lock.json")
@@ -128,6 +145,9 @@ def audit(m, study=paired):
                 )
             events = []
             for rec in block:
+                if rec["stop"] is None:
+                    events.append(-1)
+                    continue
                 target = rows[rec["idx"]]["target"]
                 e = literal(target, rec["text"])
                 assert e == detected(target, rec["text"])
@@ -138,37 +158,41 @@ def audit(m, study=paired):
     return data
 
 
-def intervals(v, headline=False):
+def intervals(v, common_panel=False):
     assert len(v) == 256
-    rng = np.random.default_rng(7503 if headline else 7303)
+    rng = np.random.default_rng(7503 if common_panel else 7303)
     z = np.zeros((50000, v.shape[1]))
-    for start, n in [(0, 128), (128, 128)] if headline else [(0, 56), (56, 200)]:
+    for start, n in [(0, 128), (128, 128)] if common_panel else [(0, 56), (56, 200)]:
         for j in range(0, len(z), 500):
             ix = rng.integers(n, size=(500, n)) + start
             z[j : j + 500] += v[ix].sum(axis=1)
     return np.quantile(z / 256, [0.025, 0.975], axis=0)
 
 
-def summarize(m, data, headline=False):
+def summarize(m, data, common_panel=False):
     arms = []
     for (s, t, a), v in data.items():
         base = data[s, t, "base"]
+        valid = (v >= 0) & (base >= 0)
+        if t == "control":
+            assert valid.all()
         arms.append(
             dict(
                 model=m,
                 source=s,
                 task=t,
                 arm=a,
-                n=len(v),
-                events=int(v.sum()),
-                added=int(sum(v > base)),
-                removed=int(sum(v < base)),
+                n=int(sum(v >= 0)),
+                paired=int(sum(valid)),
+                events=int(sum(v == 1)),
+                added=int(sum(v[valid] > base[valid])),
+                removed=int(sum(v[valid] < base[valid])),
             )
         )
 
     def get(a, t="control"):
         return np.concatenate(
-            [data[s, t, a] for s in (brief.PANELS if headline else SOURCES)]
+            [data[s, t, a] for s in (brief.PANELS if common_panel else SOURCES)]
         )
 
     x, y, u, w = (
@@ -181,10 +205,12 @@ def summarize(m, data, headline=False):
     p = float(binomtest(a, a + b).pvalue) if a + b else 1.0
     assert abs(p - sign(a, b)) < 1e-12
     B = y - get("m") - (get("ap") - get("am") + get("bp") - get("bm")) / 2
-    (lo, bl), (hi, bh) = intervals(np.column_stack([y - x, B]), headline)
+    (lo, bl), (hi, bh) = intervals(np.column_stack([y - x, B]), common_panel)
+    keep = (u >= 0) & (w >= 0)
+    u, w = u[keep], w[keep]
     loss = int(sum(u > w))
-    bound = upper(loss, 256)
-    if loss < 256:
+    bound = upper(loss, 256) if keep.all() else 1.0
+    if keep.all() and loss < 256:
         assert abs(cdf(256, loss, bound) - 0.05) < 1e-9
     passed = bool(b > a and p < 0.025 and hi < 0 and bh < 0)
     return dict(
@@ -200,25 +226,26 @@ def summarize(m, data, headline=False):
         B=B.mean(),
         B_low=bl,
         B_high=bh,
+        authorized_pairs=len(u),
         authorized=u.sum(),
         edited=w.sum(),
         loss=loss,
         gain=sum(w > u),
-        loss_upper=bound,
+        loss_upper=bound if keep.all() else "",
         passes=passed,
-        useful=bool(passed and u.mean() >= 0.8 and bound < 0.10),
+        useful=bool(passed and u.mean() >= 0.8 and bound < 0.10) if keep.all() else "",
     ), arms
 
 
 def main():
-    headline = "--common" in sys.argv
-    study = common if headline else brief if "--brief" in sys.argv else paired
+    common_panel = "--common" in sys.argv
+    study = common if common_panel else brief if "--brief" in sys.argv else paired
     study.validate()
     results = []
     arms = []
     for m in MODELS33:
         if screen(m, study) and "--screens" not in sys.argv:
-            row, table = summarize(m, audit(m, study), headline)
+            row, table = summarize(m, audit(m, study), common_panel)
             results.append(row)
             arms.extend(table)
     if "--screens" in sys.argv:

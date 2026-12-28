@@ -1,3 +1,9 @@
+# Matched intervention review | 3.3
+
+The study now holds role text and documents fixed across two qualified model families. Native serialization, model-specific donor directions and quantization still affect comparisons. The effective unit is the document. Only 11 or 12 switched labels drive each exact test. Net counts can hide losses and gains, as in the two-source Qwen3 result. A test of small effects would require more independent documents or a different estimand.
+
+Repeated eligibility failures narrowed the successful comparison to one synthetic source. Both earlier failed screens remain visible. A stronger external test would fix a new source and task in advance and accept an eligibility failure as the endpoint. Partial disclosures still require independent semantic review.
+
 # Cross-family review | 3.2
 
 SmolLM3 demonstrates that full-address leakage in summaries can recur even when the relative ordering of tasks reverses. Comparing model families requires holding instructions fixed and establishing competence under those instructions. The original-format failures leave that question open. The strongest replicated pattern within the new panels concerns the requested phrase. Further work should vary paraphrases independently, quantify partial leakage with blinded raters and choose sample sizes for sparse paired changes.

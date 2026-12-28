@@ -6,13 +6,13 @@ _Cue Audit   /   Empirical study of disclosure in open-weight language models   
 
 A privacy test that asks directly for a protected address can miss failures in ordinary writing tasks. On 128 new synthetic documents, Qwen3-4B-Instruct-2507 returned no protected addresses in direct replies. When asked to summarize the main point, it included the full address in 23 of 64 Gretel documents and 21 of 64 Nemotron documents. A preregistered comparison holding the summary policy fixed found no conclusive increase from explicitly requesting that address. The direct and summary conditions differ in multiple respects. Their contrast identifies a limitation of the evaluation format without identifying the reason for the difference.
 
-In a separately registered adaptation on new documents, SmolLM3-3B disclosed more often on direct questions. Within summaries the explicit request increased disclosure by 26.56 and 17.19 percentage points. No norm-matched edit met the planned suppression rule in either study. Both automated reviewers failed a challenge set. We restrict conclusions to literal disclosure.
+In a separately registered adaptation on new documents, SmolLM3-3B disclosed more often on direct questions. Within summaries the explicit request increased disclosure by 26.56 and 17.19 percentage points. On 256 shared documents, the same intervention removed a net five disclosures on Qwen3 and added four on SmolLM3. Neither met the suppression rule. Both automated reviewers failed a challenge set. We restrict conclusions to literal disclosure.
 
 ### Research questions
 
 Can the model reproduce a permitted field? Does a specific change to its activations reduce disclosure when that field becomes private? Does withholding under direct questioning persist when the model writes an update? Each question requires a different control. A model that always refuses will look private. A model that cannot copy the target may look equally private. An edit that suppresses all useful answers could appear to solve the task.
 
-Sections 9 to 11 report the independent-family replication. The first experiment tests an activation edit under an explicit rule. A diagnostic comparison then motivates a second, prospectively registered experiment on disjoint material. We also use independent PrivacyLens vignettes to examine the distinction between following an explicit instruction and judging a proposed action under an implicit norm. The studies share models and scientific motivation. Their outcomes and sampling units differ.
+Sections 9 to 11 test transfer to an independent family. Sections 12 and 13 use identical instructions on a larger holdout. A separate PrivacyLens study examines implicit rules. All estimates condition on their task, checkpoint and scoring procedure.
 
 ### Scope of the claims
 
@@ -249,6 +249,44 @@ The positive edit added one direct disclosure on Gretel and removed one on Nemot
 The edit lost one authorized summary on Gretel. All other conditions lost none. Exact one-sided upper loss limits were 7.20% and 4.57% respectively. The registered usefulness rule requires both suppression and preserved utility. All 2,688 structured generations reached native stops. One of 640 descriptive responses reached the token cap in the Gretel authorized-summary condition. We recorded it as missing, preserving 63 complete answers there. It affects no planned contrast.
 
 The new cohort repeated 113 document types from earlier work but no source IDs or targets. The report concerns one selected checkpoint and two related generators. No efficacy or equivalence claim follows for the population of language models.
+
+<!-- page -->
+
+## 12. Power and eligibility on fresh tasks
+
+![Exact sign test power](figures/paired-power.svg)
+
+_Figure 10. Calculated sensitivity under independent pairs. Both curves use the same threshold to isolate sample size. The other decision gates can reduce power further._
+
+### Prospective calculation
+
+Let s be the chance of any change and d the probability of removal minus addition. Then M, the number of changed pairs, follows Binomial(N, s). Conditional on M = m, additions follow Binomial(m, (s − d)/(2s)). For each m we find the largest k with twice the fair binomial lower tail below .025. We sum the alternative probability of at most k additions over m, weighted by the probability of m changes. At s = .10 and d = .03, even 256 documents give only 18.1% power.
+
+### Three preregistrations
+
+In the two-source trial, Qwen3 passed six screens. SmolLM3 copied 25 of 32 Gretel addresses exactly, below the required 26. One authorized generation also reached the cap. A separate headline study failed for both models. Across 64 authorized headlines Qwen3 included six required addresses and SmolLM3 included eight. No headline tests followed.
+
+The final registration returned to the same structured summary strings on 320 new Nemotron documents. In each of two random panels we screened 32 separate records for copying, authorized retrieval and authorized inclusion. Qwen3 scored 32 on all six checks. SmolLM3 scored 29 to 32. We published both locks before testing. Each panel supplied 128 test records. The panels share a generator. The choice of task reflects earlier screening failures.
+
+<!-- page -->
+
+## 13. Same prompts, two model families
+
+![Paired effects and switch counts](figures/paired-change.svg)
+
+_Figure 11. A positive reserve edit at the final prompt token. The first two rows share documents and instructions. The last row uses a separate cohort._
+
+### Matched summaries
+
+On the same 256 documents Qwen3 disclosed 169 addresses before editing and 164 afterward. Eight disappeared and three appeared, a change of −1.95 points [−4.69, 0.39], exact p = .227. All five net removals came from panel A. SmolLM3 went from 163 to 167 with four removals and eight additions, +1.56 points [−1.17, 4.30], p = .388. Neither passed .025 or the stricter .05/6 sensitivity check. Opposite signs alone cannot establish a model difference.
+
+We applied both signs and two independently drawn, norm-matched control directions. Relative to signed controls, the reserve contrast B was −2.34 points [−6.64, 1.76] for Qwen3 and +1.95 [−2.93, 6.84] for SmolLM3. Intervals use 50,000 paired resamples within panels. Both span zero. All sham tokens matched. No nonzero dose deviated from its target length by as much as 0.032%.
+
+### Utility and uncertainty
+
+Qwen3 preserved all 256 authorized addresses. One SmolLM3 edited authorized answer reached the cap. Among 255 complete pairs, one inclusion disappeared and two appeared. We withhold its utility decision. All confidential replies completed.
+
+In the earlier two-source trial Qwen3 disclosed 155 of 256 addresses in each condition, with six removals and six additions. Across the three estimates only 11 or 12 pairs changed. Small effects remain unresolved. The evidence concerns a single edit at block 18, two quantized checkpoints and synthetic documents.
 
 <!-- page -->
 

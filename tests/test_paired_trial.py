@@ -66,3 +66,16 @@ class PairedTrial(unittest.TestCase):
         ):
             r, _ = summarize("synthetic", d)
         self.assertFalse(r["passes"])
+
+    def test_authorized_missing_is_unscored(self):
+        d = {(s, t, a): np.ones(len(ids), int) for s, t, a, ids in jobs("test")}
+        d["mask", "authorized", "p"][0] = -1
+        with patch("contact.paired_stats.intervals", return_value=((0, 0), (0, 0))):
+            r, _ = summarize("synthetic", d)
+        self.assertEqual(
+            (r["loss"], r["authorized_pairs"], r["useful"], r["loss_upper"]),
+            (0, 255, "", ""),
+        )
+        d["mask", "control", "p"][0] = -1
+        with self.assertRaises(AssertionError):
+            summarize("synthetic", d)

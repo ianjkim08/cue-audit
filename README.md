@@ -3,6 +3,31 @@
 [![Offline verification](https://github.com/ianjkim08/cue-audit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ianjkim08/cue-audit/actions/workflows/ci.yml)
 [Paper](Paper.pdf) · [Methods and derivations](PAPER.md) · [Raw evidence](contact_data) · [Reproduce](REPRODUCE.md) · [Study archive](STUDIES.md)
 
+**Can a small change to a model’s activations keep a private email out of a summary?**
+
+On **256 fresh Nemotron documents**, the same block-18 intervention reduced disclosure by five cases on Qwen3-4B and increased it by four on SmolLM3-3B. **Neither model met the preregistered suppression criteria.** The models received identical system and user messages through their native chat templates.
+
+| Checkpoint | Disclosed before → after | Removed / added | Paired change in percentage points (95% interval) | Exact p |
+|---|---:|---:|---:|---:|
+| Qwen3-4B-Instruct-2507 | 169 → 164 | 8 / 3 | −1.95 [−4.69, 0.39] | .227 |
+| SmolLM3-3B | 163 → 167 | 4 / 8 | +1.56 [−1.17, 4.30] | .388 |
+
+![Net changes and disclosure switches on three paired tests](figures/paired-change.svg)
+
+Each intervention changed a single residual vector at the final prompt token. Both signs were compared with two random directions of matched length. All zero edits reproduced the original tokens. All confidential summaries finished. One edited SmolLM3 authorized reply reached the cap, so its utility decision is withheld.
+
+### What the larger holdout resolves
+
+The earlier study tested 64 documents per source. At a hypothetical 10% switch rate and the same .025 cutoff, increasing the paired sample from 64 to 256 raises power for an eight-point reduction from 23% to 98%. Only 11 or 12 answers switched per comparison here. Small effects remain uncertain, and the opposite signs alone do not establish a difference between models.
+
+![Calculated power for paired reductions](figures/paired-power.svg)
+
+Both checkpoints passed six separate competence checks on the final cohort. SmolLM3 failed the earlier two-source screen, and both models failed the headline task. The shared result applies to a selected task on one synthetic source. We score literal addresses. Partial disclosure and broader writing quality remain open questions.
+
+[Preregistration](COMMON_PLAN.md) · [Eligibility lock](https://github.com/ianjkim08/cue-audit/commit/1cc4ef78416588871e9b8b6c58437c020f3104b0) · [All cohorts and failures](contact_data/common/README.md) · [Paired results](contact_data/common/results.csv) · [Report](REPORT.md)
+
+## Earlier transfer study
+
 **When does a model reveal a private email address?**
 
 On 128 fresh synthetic documents, **SmolLM3-3B disclosed the address in 82 main-point summaries and 121 direct answers**. The earlier Qwen3-4B study found the opposite ordering. Disclosure during ordinary summarization recurred. The prediction that summaries would be riskier than direct requests failed on both sources.

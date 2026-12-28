@@ -1,6 +1,12 @@
 # 3.3 | Higher-powered interventions
 
-28 December 2026. Published be4b97a before any screening. Qwen3 passed, SmolLM3 failed copy and generation. Published screens and controls at 7e8f5b3. Run python -m contact.paired_run q4 test with batch eight to resume. New headline protocol follows on separate records. Publish both eligibility locks before headline tests. The original Gretel pool yielded 95 eligible types so the original design specified 56 and 200 tests before screening. Nemotron has multiple variants per ID. The new sampler additionally matches historical masked text.
+28 December 2026. Published be4b97a before any screening. Qwen3 passed, SmolLM3 failed copy and generation. Published screens and controls at 7e8f5b3.
+
+Qwen3 completed all 2,560 two-source generations. Six removals and six additions. Only 95 distinct eligible Gretel types remained at sample construction, so the first registration fixed 56 Gretel and 200 Nemotron tests. Nemotron includes multiple variants per UID. Matching by UID plus masked text in the later samplers validated the historical exclusions.
+
+Published 2a64f3a before headline screening. Both failed authorized inclusion. Closed with no private tests. Published final single-source design and prior results at 32c41f0. Both qualified. Locked eligibility, states and directions at 1cc4ef7 before private tests. Finished 5,120 matched generations. All confidential outcomes complete. One SmolLM3 authorized edit at index 61 reached 1,024 tokens. Retained its prefix and excluded it from scoring. No utility decision there. Added a regression test for this case. Neither model met the suppression criteria.
+
+Rebuilt all three cohorts from pinned Parquet files with exact byte agreement. Verified decoded tokens on all saved records, norm matching, zero arms, screen gates and switch tables. Reconstructed three paired tests and intervals separately. Regenerated figures and both PDFs. See REPORT.md and REPRODUCE.md. All three cohorts are closed. Future confirmation requires new documents and a new public design. Outstanding work includes human semantic labels, independent external sources and precision for smaller effects.
 
 # 3.2 | Independent model family
 

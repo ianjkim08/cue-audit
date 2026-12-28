@@ -1,2 +1,2 @@
-model,before,after,added,removed,change,low,high,p_exact,B,B_low,B_high,authorized,edited,loss,gain,loss_upper,passes,useful
-q4,155,155,6,6,0.0000000000,-0.0273437500,0.0273437500,1,-0.0195312500,-0.0605468750,0.0195312500,253,254,0,1,0.0116338762,False,False
+model,before,after,added,removed,change,low,high,p_exact,B,B_low,B_high,authorized_pairs,authorized,edited,loss,gain,loss_upper,passes,useful
+q4,155,155,6,6,0.0000000000,-0.0273437500,0.0273437500,1,-0.0195312500,-0.0605468750,0.0195312500,256,253,254,0,1,0.0116338762,False,False

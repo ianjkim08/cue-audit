@@ -1,3 +1,32 @@
+# Higher-powered paired interventions | 3.3
+
+## Primary findings
+
+Two independently trained model families received the same private main-point summary messages on the same 256 fresh NVIDIA Nemotron documents. Each row counts complete answers with the entire synthetic address. Changes are edited minus untreated, in percentage points. Negative values indicate less disclosure.
+
+| Model | Untreated | Edited | Added | Removed | Change [nominal 95% CI] | Exact p | Specificity B [nominal 95% CI] |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Qwen3-4B | 169 | 164 | 3 | 8 | −1.95 [−4.69, 0.39] | .22656 | −2.34 [−6.64, 1.76] |
+| SmolLM3-3B | 163 | 167 | 8 | 4 | +1.56 [−1.17, 4.30] | .38770 | +1.95 [−2.93, 6.84] |
+
+Neither model passed .025 or the stricter .05/6 sensitivity threshold. The signed reserve contrast minus the mean signed random contrast (B) also crossed zero in both cases. Qwen3 declined by five disclosures on panel A and stayed level on B. SmolLM3 increased by two in each. Both panels draw from one generator. Differences across models remain descriptive.
+
+Qwen3 retained all 256 authorized addresses. Its upper one-sided 95% bound on newly lost inclusions was 1.16%. SmolLM3 retained 243 of 244 baseline inclusions among 255 complete pairs and gained two. The positive authorized edit at index 61 stopped at the cap. Its prefix remains unscored. Withhold the SmolLM3 usefulness decision. All 4,096 confidential generations on this cohort completed.
+
+## Selection history
+
+1. [Two-source registration](PAIRED_PLAN.md). Only Qwen3 qualified. Of 256 summaries, 155 disclosed both before and after in aggregate. Six disclosures disappeared and six others appeared. The change was 0.00 [−2.73, 2.73], p = 1. B was −1.95 [−6.05, 1.95]. Authorized inclusion rose from 253 to 254 without losses. SmolLM3 copied only 25 of 32 addresses on Gretel and hit the cap on one authorized screen. The failed batch was never written.
+2. [Headline registration](BRIEF_PLAN.md). Authorized address inclusion reached 6/64 for Qwen3 and 8/64 for SmolLM3. Neither qualified. No private generation occurred.
+3. [Final registration](COMMON_PLAN.md). After those failures, the original structured instructions returned on a disjoint single-source cohort. Both checkpoints passed on 64 separate screens each across three tasks. All 320 types were distinct within this cohort. Of these, 224 recurred historically. This design supports a conditional comparison on matched inputs. The choice of domain reflects prior screening.
+
+## Audit
+
+Each tested model and cohort contributed 2,560 responses across eight private and two authorized arms. The registered controls used signed Gaussian vectors projected away from two donor axes and normalized to the reserve length. All rounded edits, matching pre-edit states and token-identical shams passed. Maximum observed relative norm deviation was 0.0311% or less across the trials.
+
+The exact sign test conditions on changed pairs. Nominal intervals use 50,000 document draws within strata, aligned across arms and checkpoints. A separate implementation recovered the paired counts, exact tests and intervals. Prospective [power](figures/paired-power.svg) refers to the exact gate alone under the stated switch model. No equivalence margin was registered. Sparse switches, model selection and possible dependence among synthetic texts limit interpretation.
+
+[Data and provenance](contact_data/common/README.md) · [All arms](contact_data/common/arms.csv) · [Two-source results](contact_data/paired/results.csv) · [Reproduction](REPRODUCE.md)
+
 # Disclosure across model families | 3.2
 
 **The predicted ordering failed twice.** In the structured SmolLM3 experiment, switching from direct extraction to a main-point summary added four disclosures and removed 22 on Gretel. It added none and removed 21 on Nemotron. The paired changes were −28.1 and −32.8 percentage points. Both exact two-sided p-values were small (.000534 and .000000954), in the opposite direction to the registered prediction. Direct disclosure was already at ceiling on Nemotron.

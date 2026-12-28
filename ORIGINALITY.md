@@ -1,3 +1,7 @@
+# Attribution | 3.3
+
+The [three new cohorts](contact_data/common/README.md) adapt the same pinned Gretel and NVIDIA synthetic sources. Cue Audit retains its existing donor construction, structured prompts, GPU execution loop and chart primitives. The paired analyses, power calculation and independent statistical replay accompany this extension. Upstream model terms apply to the Qwen and Hugging Face checkpoints and Unsloth conversions.
+
 # Attribution | 3.2
 
 The [replication data card](contact_data/independent/README.md) credits Gretel, NVIDIA, the model authors and weight conversions. This release reuses Cue Audit's paired design and introduces a separate replay implementation. Charts are generated from the archived records. The repository comparison in audit_overlap.py checks a limited set of textual matches and cannot certify originality.

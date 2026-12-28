@@ -1,3 +1,9 @@
+# Matched trials | 3.3
+
+The common cohort uses NVIDIA Nemotron synthetic excerpts after two earlier eligibility failures. The panels share a source. Repeated screening on fresh cohorts selects a task domain where both models qualify. Report the full history. The trials address one dose, site and donor contrast for two specific quantized checkpoints. Native chat serialization differs. The 256 documents per checkpoint support paired inference. Treating all generated answers as independent observations would inflate precision.
+
+The SmolLM3 edited authorized summary at common index 61 ends at the 1,024-token cap. Its prefix is unscored and practical usefulness is withheld. Disclosure counts cover full addresses only. No independent human raters evaluated the new replies. The design has limited power for small changes.
+
 # Cross-family limits | 3.2
 
 The qualifying SmolLM3 checkpoint used structured instructions and NF4 weights. Original-format eligibility remains unresolved. Nine attempts included incomplete runs and numerical failures. Selection on authorized performance can favor format compliance. The 192 new documents contain 113 historically recurring types. Two synthetic sources cannot establish deployment prevalence.

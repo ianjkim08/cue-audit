@@ -1,3 +1,44 @@
+# Reproducing Cue Audit 3.3
+
+Run `python verify_study.py` using the CPU setup under 3.1. This verifies all cohorts, including the unsuccessful eligibility attempts. For a focused CPU audit run the following from the release root with assertions enabled and OMP_NUM_THREADS and OPENBLAS_NUM_THREADS set to 1.
+
+```powershell
+python check_release.py
+python -m contact.paired_power
+python -m contact.paired_stats --check
+python -m contact.paired_stats --brief --check
+python -m contact.paired_stats --common --check
+python -m contact.paired_replay --check
+python -m contact.paired_figures --check
+python -m unittest discover -s tests -p test_paired_trial.py
+```
+
+The first study is paired, the closed headline study is brief and the shared final study is common. The statistical audit reads complete responses, recomputes the gates and donor directions, reconstructs every edit, compares two literal matchers and redraws stratified confidence intervals. The separate replay rebuilds switches from a contingency table, uses binomial coefficients instead of a statistical library, and weights whole documents by bootstrap multiplicity. These are two implementations using the same saved evidence.
+
+## Optional GPU reconstruction
+
+Use the GPU environment below and a separate disposable copy with source files and artifacts intact. Download the original test Parquet files to ../holdout as in 3.2. Place the pinned [q4](contact_data/models.json) and [smol3](contact_data/independent/smol3.json) files in ../hmodels/q4 and ../hmodels/smol3. Use native Windows with HF_HUB_OFFLINE=1. Run these commands in order and compare cases.json SHA-256 values with the release after each. The later studies exclude documents from earlier studies including unused test cases.
+
+```powershell
+python -m contact.paired sample
+python -m contact.brief sample
+python -m contact.common sample
+```
+
+The following checks all saved token arrays without loading model weights into VRAM. The model directories are still required for file verification.
+
+```powershell
+foreach ($model in "q4","smol3") {
+    python -m contact.paired_run $model decode
+    python -m contact.brief $model decode
+    python -m contact.common $model decode
+}
+```
+
+For fresh generation in the disposable copy, move the model subdirectories and LOCK.md from each of contact_data/paired, contact_data/brief and contact_data/common to a separate reference location. Keep cases.json. Run the same commands with screen instead of decode. Each command runs in a separate Python process because the later study modules configure the shared driver at startup. The first SmolLM3 screen stopped on Gretel index 5. Its partial.json contains the first eight completed batches in job and offset order. Archive failed attempts separately. Compare screens to the published locks. Preserve the registered cutoffs even if numerical differences change eligibility.
+
+Only after recording a matching eligibility lock, restore the corresponding LOCK.md and run `python -m contact.paired_run q4 test`, `python -m contact.common smol3 test` and `python -m contact.common q4 test`. No headline tests. A restart reuses completed batches from the same configuration. Never mix batches between runs. The official manifest and lock hashes refer to the original release. Compare differences before recomputing tables in the disposable copy by omitting --check. Rebuild the PDFs with the same paper command as below.
+
 # Reproducing Cue Audit 3.2
 
 Install the same CPU environment as for 3.1 below. Run `python verify_study.py` in a clean source checkout. For the cross-family results alone, run the following in order. Assertions must be enabled.

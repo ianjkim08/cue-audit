@@ -1,3 +1,7 @@
+# Reading the 3.3 trials
+
+Start with [the common protocol](COMMON_PLAN.md) and [screen lock](contact_data/common/LOCK.md). The [data guide](contact_data/common/README.md) maps the three cohorts, response records, states and analysis fields. Compare the two switch counts in [the results](contact_data/common/results.csv) before interpreting a net effect. Paper sections 12 and 13 cover sensitivity and the paired analysis.
+
 # Reading the 3.2 replication
 
 Start with [the results](REPORT.md), then compare [screening](contact_data/independent/screens.csv), [untreated formats](contact_data/independent/formats.csv) and [paired decisions](contact_data/independent/results.csv). The [data guide](contact_data/independent/README.md) maps each arm to its direction. Paper sections 9–11 cover selection, transfer and steering.

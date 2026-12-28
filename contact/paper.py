@@ -79,7 +79,7 @@ def make(fontdir: Path):
             H - 39,
             "CUE AUDIT     /     RESEARCH REPORT                                      PRIVACY   &   MODEL BEHAVIOR",
         )
-        c.drawRightString(W - M, H - 39, "3.2")
+        c.drawRightString(W - M, H - 39, "3.3")
         c.setStrokeColor("#b8cdd7")
         c.line(M, H - 49, W - M, H - 49)
         c.line(M, 47, W - M, 47)

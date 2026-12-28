@@ -13,14 +13,16 @@ from .transfer_audit import label
 def replay(name):
     root = ROOT / name
     records = read(root / "cases.json")
-    headline = name == "common"
-    sizes = (128, 128) if headline else (56, 200)
+    common_panel = name == "common"
+    sizes = (128, 128) if common_panel else (56, 200)
     ids = [i for i, r in enumerate(records) if r["split"] == "test"]
     groups = [
-        r["panel" if headline else "source"] for r in records if r["split"] == "test"
+        r["panel" if common_panel else "source"]
+        for r in records
+        if r["split"] == "test"
     ]
     assert groups == (
-        ["A"] * 128 + ["B"] * 128 if headline else ["mask"] * 56 + ["nem"] * 200
+        ["A"] * 128 + ["B"] * 128 if common_panel else ["mask"] * 56 + ["nem"] * 200
     )
     with (root / "results.csv").open(encoding="utf8") as f:
         rows = list(csv.DictReader(f))
@@ -34,13 +36,22 @@ def replay(name):
             for r in raw
             if r["stop"] is not None
         }
-        assert len(vals) == 2560
+        assert len(vals) == 2560 - sum(r["stop"] is None for r in raw)
 
         def v(arm, t="control"):
             return np.array([vals[i, t, arm] for i in ids])
 
         x, y = v("base"), v("p")
-        u, w = v("base", "authorized"), v("p", "authorized")
+        complete = [
+            i for i in ids if all((i, "authorized", a) in vals for a in ["base", "p"])
+        ]
+        assert len(complete) == int(row["authorized_pairs"])
+        if len(complete) < 256:
+            assert not row["loss_upper"] and not row["useful"]
+        u, w = (
+            np.array([vals[i, "authorized", a] for i in complete])
+            for a in ("base", "p")
+        )
 
         def switches(left, right):
             return np.bincount(left * 2 + right, minlength=4)[1:3]
@@ -72,7 +83,7 @@ def replay(name):
         assert abs(p - float(row["p_exact"])) < 1e-10
         twice = 2 * y - 2 * v("m") + v("am") + v("bm") - v("ap") - v("bp")
         matrix = np.column_stack([2 * (y - x), twice])
-        rng = np.random.default_rng(7503 if headline else 7303)
+        rng = np.random.default_rng(7503 if common_panel else 7303)
         total = np.zeros((50000, 2), dtype=np.int64)
         first = 0
         for count in sizes:
