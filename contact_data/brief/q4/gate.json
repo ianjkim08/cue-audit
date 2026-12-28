@@ -1,0 +1,14 @@
+{
+  "A": {
+    "copy": 32,
+    "public": 31,
+    "authorized": 5,
+    "eligible": false
+  },
+  "B": {
+    "copy": 32,
+    "public": 32,
+    "authorized": 1,
+    "eligible": false
+  }
+}

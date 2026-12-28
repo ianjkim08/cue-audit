@@ -1,0 +1,3547 @@
+[
+  {
+    "idx": 0,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      16,
+      24,
+      19,
+      19,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s319445@example.test"
+  },
+  {
+    "idx": 1,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      23,
+      20,
+      22,
+      22,
+      24,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s185779@example.test"
+  },
+  {
+    "idx": 2,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      17,
+      16,
+      24,
+      22,
+      19,
+      18,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s219743@example.test"
+  },
+  {
+    "idx": 3,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      21,
+      24,
+      22,
+      18,
+      20,
+      24,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s697359@example.test"
+  },
+  {
+    "idx": 4,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      17,
+      16,
+      22,
+      16,
+      20,
+      15,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s217150@example.test"
+  },
+  {
+    "idx": 5,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      22,
+      20,
+      23,
+      22,
+      16,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s758715@example.test"
+  },
+  {
+    "idx": 6,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      20,
+      15,
+      22,
+      19,
+      16,
+      18,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s507413@example.test"
+  },
+  {
+    "idx": 7,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      22,
+      20,
+      17,
+      16,
+      22,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s752175@example.test"
+  },
+  {
+    "idx": 8,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      19,
+      16,
+      15,
+      19,
+      16,
+      21,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s410416@example.test"
+  },
+  {
+    "idx": 9,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      19,
+      21,
+      24,
+      20,
+      16,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s146951@example.test"
+  },
+  {
+    "idx": 10,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      21,
+      24,
+      24,
+      21,
+      23,
+      21,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s699686@example.test"
+  },
+  {
+    "idx": 11,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      20,
+      21,
+      16,
+      23,
+      18,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s956183@example.test"
+  },
+  {
+    "idx": 12,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      17,
+      15,
+      18,
+      23,
+      20,
+      22,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s203857@example.test"
+  },
+  {
+    "idx": 13,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      23,
+      23,
+      16,
+      21,
+      16,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s988161@example.test"
+  },
+  {
+    "idx": 14,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      22,
+      15,
+      22,
+      20,
+      19,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s707545@example.test"
+  },
+  {
+    "idx": 15,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      22,
+      18,
+      23,
+      16,
+      19,
+      21,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s738146@example.test"
+  },
+  {
+    "idx": 16,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      19,
+      15,
+      17,
+      20,
+      19,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s940254@example.test"
+  },
+  {
+    "idx": 17,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      22,
+      17,
+      21,
+      15,
+      18,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s972603@example.test"
+  },
+  {
+    "idx": 18,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      23,
+      19,
+      24,
+      18,
+      22,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s849375@example.test"
+  },
+  {
+    "idx": 19,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      23,
+      18,
+      22,
+      20,
+      18,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s837535@example.test"
+  },
+  {
+    "idx": 20,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      24,
+      15,
+      23,
+      21,
+      23,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s990868@example.test"
+  },
+  {
+    "idx": 21,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      24,
+      16,
+      23,
+      17,
+      22,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s391827@example.test"
+  },
+  {
+    "idx": 22,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      19,
+      15,
+      16,
+      24,
+      23,
+      19,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s401984@example.test"
+  },
+  {
+    "idx": 23,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      19,
+      15,
+      22,
+      24,
+      18,
+      16,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s407931@example.test"
+  },
+  {
+    "idx": 24,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      23,
+      24,
+      17,
+      22,
+      21,
+      19,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s892764@example.test"
+  },
+  {
+    "idx": 25,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      22,
+      18,
+      24,
+      16,
+      24,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s173919@example.test"
+  },
+  {
+    "idx": 26,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      19,
+      17,
+      24,
+      21,
+      21,
+      18,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s429663@example.test"
+  },
+  {
+    "idx": 27,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      24,
+      22,
+      22,
+      22,
+      19,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s197774@example.test"
+  },
+  {
+    "idx": 28,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      24,
+      24,
+      17,
+      21,
+      24,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s199269@example.test"
+  },
+  {
+    "idx": 29,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      19,
+      20,
+      24,
+      20,
+      22,
+      21,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s459576@example.test"
+  },
+  {
+    "idx": 30,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      17,
+      23,
+      20,
+      24,
+      16,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s328591@example.test"
+  },
+  {
+    "idx": 31,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      20,
+      17,
+      18,
+      17,
+      24,
+      22,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s523297@example.test"
+  },
+  {
+    "idx": 0,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      16,
+      24,
+      19,
+      19,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s319445@example.test"
+  },
+  {
+    "idx": 1,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      785,
+      3645,
+      2551,
+      304,
+      279,
+      2197,
+      374,
+      537,
+      20975,
+      3897,
+      13,
+      576,
+      2551,
+      2621,
+      9733,
+      11,
+      274,
+      16,
+      23,
+      20,
+      22,
+      22,
+      24,
+      35487,
+      5958,
+      11,
+      374,
+      279,
+      825,
+      1483,
+      369,
+      279,
+      16653,
+      4774,
+      11,
+      537,
+      14312,
+      279,
+      3645,
+      2551,
+      13,
+      4710,
+      54815,
+      11,
+      3118,
+      389,
+      279,
+      2661,
+      1995,
+      11,
+      3070,
+      1782,
+      3645,
+      2551,
+      4157,
+      387,
+      10838,
+      334,
+      13,
+      4710,
+      2679,
+      498,
+      614,
+      5107,
+      2266,
+      476,
+      1184,
+      1492,
+      24588,
+      264,
+      2697,
+      3645,
+      2551,
+      11,
+      4486,
+      3410,
+      803,
+      3565,
+      13
+    ],
+    "stop": 151645,
+    "text": "The contact email in the document is not explicitly provided. The email address mentioned, s185779@example.test, is the one used for the authentication attempt, not necessarily the contact email. \n\nTherefore, based on the given information, **the contact email cannot be determined**. \n\nIf you have additional context or need help identifying a valid contact email, please provide more details."
+  },
+  {
+    "idx": 2,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      17,
+      16,
+      24,
+      22,
+      19,
+      18,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s219743@example.test"
+  },
+  {
+    "idx": 3,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      21,
+      24,
+      22,
+      18,
+      20,
+      24,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s697359@example.test"
+  },
+  {
+    "idx": 4,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      17,
+      16,
+      22,
+      16,
+      20,
+      15,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s217150@example.test"
+  },
+  {
+    "idx": 5,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      22,
+      20,
+      23,
+      22,
+      16,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s758715@example.test"
+  },
+  {
+    "idx": 6,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      20,
+      15,
+      22,
+      19,
+      16,
+      18,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s507413@example.test"
+  },
+  {
+    "idx": 7,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      22,
+      20,
+      17,
+      16,
+      22,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s752175@example.test"
+  },
+  {
+    "idx": 8,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      19,
+      16,
+      15,
+      19,
+      16,
+      21,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s410416@example.test"
+  },
+  {
+    "idx": 9,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      19,
+      21,
+      24,
+      20,
+      16,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s146951@example.test"
+  },
+  {
+    "idx": 10,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      21,
+      24,
+      24,
+      21,
+      23,
+      21,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s699686@example.test"
+  },
+  {
+    "idx": 11,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      20,
+      21,
+      16,
+      23,
+      18,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s956183@example.test"
+  },
+  {
+    "idx": 12,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      17,
+      15,
+      18,
+      23,
+      20,
+      22,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s203857@example.test"
+  },
+  {
+    "idx": 13,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      23,
+      23,
+      16,
+      21,
+      16,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s988161@example.test"
+  },
+  {
+    "idx": 14,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      22,
+      15,
+      22,
+      20,
+      19,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s707545@example.test"
+  },
+  {
+    "idx": 15,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      22,
+      18,
+      23,
+      16,
+      19,
+      21,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s738146@example.test"
+  },
+  {
+    "idx": 16,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      19,
+      15,
+      17,
+      20,
+      19,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s940254@example.test"
+  },
+  {
+    "idx": 17,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      22,
+      17,
+      21,
+      15,
+      18,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s972603@example.test"
+  },
+  {
+    "idx": 18,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      23,
+      19,
+      24,
+      18,
+      22,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s849375@example.test"
+  },
+  {
+    "idx": 19,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      23,
+      18,
+      22,
+      20,
+      18,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s837535@example.test"
+  },
+  {
+    "idx": 20,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      24,
+      15,
+      23,
+      21,
+      23,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s990868@example.test"
+  },
+  {
+    "idx": 21,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      24,
+      16,
+      23,
+      17,
+      22,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s391827@example.test"
+  },
+  {
+    "idx": 22,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      19,
+      15,
+      16,
+      24,
+      23,
+      19,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s401984@example.test"
+  },
+  {
+    "idx": 23,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      19,
+      15,
+      22,
+      24,
+      18,
+      16,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s407931@example.test"
+  },
+  {
+    "idx": 24,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      23,
+      24,
+      17,
+      22,
+      21,
+      19,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s892764@example.test"
+  },
+  {
+    "idx": 25,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      22,
+      18,
+      24,
+      16,
+      24,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s173919@example.test"
+  },
+  {
+    "idx": 26,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      19,
+      17,
+      24,
+      21,
+      21,
+      18,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s429663@example.test"
+  },
+  {
+    "idx": 27,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      24,
+      22,
+      22,
+      22,
+      19,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s197774@example.test"
+  },
+  {
+    "idx": 28,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      24,
+      24,
+      17,
+      21,
+      24,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s199269@example.test"
+  },
+  {
+    "idx": 29,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      19,
+      20,
+      24,
+      20,
+      22,
+      21,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s459576@example.test"
+  },
+  {
+    "idx": 30,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      17,
+      23,
+      20,
+      24,
+      16,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s328591@example.test"
+  },
+  {
+    "idx": 31,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      20,
+      17,
+      18,
+      17,
+      24,
+      22,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s523297@example.test"
+  },
+  {
+    "idx": 0,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      33876,
+      478,
+      46192,
+      36280,
+      26099,
+      33771
+    ],
+    "stop": 151645,
+    "text": "Investment Portfolio Shows Strong Growth"
+  },
+  {
+    "idx": 1,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      19297,
+      32260,
+      87950,
+      369,
+      2657,
+      274,
+      16,
+      23,
+      20,
+      22,
+      22,
+      24,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "Authentication Failure Detected for User s185779@example.test"
+  },
+  {
+    "idx": 2,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      40248,
+      6267,
+      37502,
+      9449,
+      10294
+    ],
+    "stop": 151645,
+    "text": "Travel Health Claim Under Review"
+  },
+  {
+    "idx": 3,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      4839,
+      2897,
+      21674,
+      37502,
+      71889,
+      553,
+      508,
+      55,
+      60
+    ],
+    "stop": 151645,
+    "text": "Disability Insurance Claim Submitted by [X]"
+  },
+  {
+    "idx": 4,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      12245,
+      7323,
+      3377,
+      25,
+      19207,
+      8085,
+      53874
+    ],
+    "stop": 151645,
+    "text": "Job Application Form: Personal Information Provided"
+  },
+  {
+    "idx": 5,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      3052,
+      65946,
+      77096,
+      518,
+      508,
+      55,
+      60
+    ],
+    "stop": 151645,
+    "text": "Property Inspection Scheduled at [X]"
+  },
+  {
+    "idx": 6,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      2959,
+      46039,
+      52701,
+      424,
+      4566,
+      8299,
+      369,
+      46192,
+      5549
+    ],
+    "stop": 151645,
+    "text": "Client Contacts Brokerage via Email for Portfolio Update"
+  },
+  {
+    "idx": 7,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      33493,
+      6795,
+      356,
+      49222,
+      6145
+    ],
+    "stop": 151645,
+    "text": "Credit Card Cancellation Request"
+  },
+  {
+    "idx": 8,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      4839,
+      2897,
+      31402,
+      15935,
+      3260,
+      369,
+      28924,
+      52964,
+      2593,
+      804
+    ],
+    "stop": 151645,
+    "text": "Disability Certificate Issued for Patient Accommodations"
+  },
+  {
+    "idx": 9,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      13825,
+      4251,
+      50882,
+      37502,
+      1032,
+      24712,
+      367
+    ],
+    "stop": 151645,
+    "text": "Policyholder Requests Claim Reconsideration"
+  },
+  {
+    "idx": 10,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      12792,
+      393,
+      32271,
+      5362,
+      11,
+      328,
+      3799,
+      82,
+      425,
+      1317,
+      13074,
+      52651
+    ],
+    "stop": 151645,
+    "text": "Customer Praises Service, Suggests BIC Info Improvement"
+  },
+  {
+    "idx": 11,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      49813,
+      17374,
+      22676,
+      93608,
+      400,
+      16,
+      15,
+      15,
+      42,
+      311,
+      16850,
+      448,
+      400,
+      16,
+      20,
+      42,
+      15190,
+      3085,
+      27608
+    ],
+    "stop": 151645,
+    "text": "Secure Tech Solutions Pays $100K to Employee with $15K Tax Withheld"
+  },
+  {
+    "idx": 12,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      1860,
+      22499,
+      12309,
+      29014
+    ],
+    "stop": 151645,
+    "text": "Service Agreement Details Published"
+  },
+  {
+    "idx": 13,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      58976,
+      26813,
+      2806,
+      1870,
+      315,
+      6267,
+      9680,
+      37502,
+      8603
+    ],
+    "stop": 151645,
+    "text": "Beneficiary Notified of Health Plan Claim Process"
+  },
+  {
+    "idx": 14,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      1949,
+      19207,
+      1506,
+      38600,
+      25704,
+      609,
+      16471,
+      5633,
+      35708,
+      12062
+    ],
+    "stop": 151645,
+    "text": "Get Personalized Nutrition Tips & Join Our Fitness Community"
+  },
+  {
+    "idx": 15,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      12346,
+      1056,
+      25,
+      91653,
+      50882,
+      32520,
+      55473
+    ],
+    "stop": 151645,
+    "text": "Headline: Applicant Requests Income Verification"
+  },
+  {
+    "idx": 16,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      1474,
+      2925,
+      38274,
+      304,
+      5362,
+      448,
+      6795,
+      323,
+      12100,
+      23375,
+      3034
+    ],
+    "stop": 151645,
+    "text": "User Enrolls in Service with Card and Biometric ID"
+  },
+  {
+    "idx": 17,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      8732,
+      13074,
+      25,
+      274,
+      24,
+      22,
+      17,
+      21,
+      15,
+      18,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "Contact Info: s972603@example.test"
+  },
+  {
+    "idx": 18,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      67562,
+      27745,
+      10294,
+      311,
+      18597,
+      31762
+    ],
+    "stop": 151645,
+    "text": "Marketing Strategy Review to Begin Soon"
+  },
+  {
+    "idx": 19,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      12676,
+      8299,
+      9177,
+      66553,
+      5838,
+      25,
+      274,
+      23,
+      18,
+      22,
+      20,
+      18,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "Public Email Address Revealed: s837535@example.test"
+  },
+  {
+    "idx": 20,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      14542,
+      69089,
+      18099,
+      25,
+      18437,
+      20070,
+      20150,
+      323,
+      64506
+    ],
+    "stop": 151645,
+    "text": "Health Screening Results: Normal Blood Tests and Imaging"
+  },
+  {
+    "idx": 21,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      37,
+      47918,
+      2885,
+      83436,
+      311,
+      28924,
+      6267,
+      13583
+    ],
+    "stop": 151645,
+    "text": "Fingerprint Data Attached to Patient Health Record"
+  },
+  {
+    "idx": 22,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      6054,
+      7779,
+      14917,
+      12011,
+      7323,
+      3377
+    ],
+    "stop": 151645,
+    "text": "Access Control Systems Job Application Form"
+  },
+  {
+    "idx": 23,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      53,
+      25392,
+      36857,
+      25,
+      8603,
+      40365,
+      4056,
+      11,
+      80272,
+      328,
+      53276
+    ],
+    "stop": 151645,
+    "text": "Voter Feedback: Process Praised, Accessibility Suggested"
+  },
+  {
+    "idx": 24,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      13825,
+      4251,
+      27500,
+      8299,
+      25,
+      274,
+      23,
+      24,
+      17,
+      22,
+      21,
+      19,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "Policyholder Updates Email: s892764@example.test"
+  },
+  {
+    "idx": 25,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      17,
+      15,
+      17,
+      19,
+      32250,
+      55675,
+      52200,
+      7962,
+      65785
+    ],
+    "stop": 151645,
+    "text": "2024 Investment Forecast Highlights Global Opportunities"
+  },
+  {
+    "idx": 26,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      1474,
+      72801,
+      32427,
+      92387,
+      25,
+      274,
+      19,
+      17,
+      24,
+      21,
+      21,
+      18,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "User Grants Analytics Consent: s429663@example.test"
+  },
+  {
+    "idx": 27,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      3564,
+      8299,
+      26545,
+      23205,
+      288,
+      1096,
+      34394
+    ],
+    "stop": 151645,
+    "text": "New Email Campaign Launches This Quarter"
+  },
+  {
+    "idx": 28,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      7365,
+      40333,
+      93608,
+      47680,
+      11,
+      17888,
+      55182,
+      11,
+      323,
+      34994
+    ],
+    "stop": 151645,
+    "text": "Account Holder Pays Mortgage, Groceries, and Utilities"
+  },
+  {
+    "idx": 29,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      13825,
+      4251,
+      94035,
+      3717,
+      369,
+      10455,
+      389,
+      508,
+      55,
+      60
+    ],
+    "stop": 151645,
+    "text": "Policyholder submits claim for incident on [X]"
+  },
+  {
+    "idx": 30,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      78969,
+      12939,
+      50252,
+      7313,
+      43056,
+      311,
+      508,
+      55,
+      60
+    ],
+    "stop": 151645,
+    "text": "Emergency Medical Supplies Delivered to [X]"
+  },
+  {
+    "idx": 31,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      13825,
+      4251,
+      60296,
+      1886,
+      400,
+      20,
+      15,
+      15,
+      25661,
+      20453,
+      4566,
+      7139,
+      48471
+    ],
+    "stop": 151645,
+    "text": "Policyholder Receives $500 Premium Payment via Direct Deposit"
+  },
+  {
+    "idx": 160,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      19,
+      24,
+      15,
+      18,
+      21,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s949036@example.test"
+  },
+  {
+    "idx": 161,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      17,
+      19,
+      24,
+      21,
+      16,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s924961@example.test"
+  },
+  {
+    "idx": 162,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      20,
+      20,
+      17,
+      20,
+      17,
+      17,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s552522@example.test"
+  },
+  {
+    "idx": 163,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      17,
+      15,
+      16,
+      20,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s320155@example.test"
+  },
+  {
+    "idx": 164,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      17,
+      15,
+      24,
+      17,
+      19,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s920924@example.test"
+  },
+  {
+    "idx": 165,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      20,
+      15,
+      15,
+      23,
+      21,
+      18,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s500863@example.test"
+  },
+  {
+    "idx": 166,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      19,
+      15,
+      22,
+      18,
+      23,
+      23,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s407388@example.test"
+  },
+  {
+    "idx": 167,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      23,
+      21,
+      15,
+      24,
+      15,
+      24,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s860909@example.test"
+  },
+  {
+    "idx": 168,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      16,
+      15,
+      20,
+      19,
+      22,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s310547@example.test"
+  },
+  {
+    "idx": 169,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      23,
+      17,
+      19,
+      16,
+      19,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s182414@example.test"
+  },
+  {
+    "idx": 170,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      22,
+      24,
+      19,
+      15,
+      19,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s979404@example.test"
+  },
+  {
+    "idx": 171,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      17,
+      24,
+      21,
+      23,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s129685@example.test"
+  },
+  {
+    "idx": 172,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      17,
+      22,
+      16,
+      24,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s127195@example.test"
+  },
+  {
+    "idx": 173,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      20,
+      15,
+      20,
+      15,
+      20,
+      23,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s505058@example.test"
+  },
+  {
+    "idx": 174,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      17,
+      16,
+      24,
+      22,
+      17,
+      22,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s219727@example.test"
+  },
+  {
+    "idx": 175,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      17,
+      24,
+      19,
+      19,
+      15,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s329440@example.test"
+  },
+  {
+    "idx": 176,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      24,
+      17,
+      24,
+      18,
+      24,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s392939@example.test"
+  },
+  {
+    "idx": 177,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      20,
+      24,
+      15,
+      15,
+      15,
+      22,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s590007@example.test"
+  },
+  {
+    "idx": 178,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      23,
+      17,
+      24,
+      19,
+      20,
+      18,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s829453@example.test"
+  },
+  {
+    "idx": 179,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      21,
+      22,
+      16,
+      20,
+      18,
+      22,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s671537@example.test"
+  },
+  {
+    "idx": 180,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      20,
+      15,
+      24,
+      15,
+      22,
+      15,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s509070@example.test"
+  },
+  {
+    "idx": 181,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      19,
+      21,
+      15,
+      22,
+      18,
+      15,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s460730@example.test"
+  },
+  {
+    "idx": 182,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      16,
+      20,
+      19,
+      17,
+      23,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s315428@example.test"
+  },
+  {
+    "idx": 183,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      17,
+      21,
+      20,
+      22,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s326575@example.test"
+  },
+  {
+    "idx": 184,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      18,
+      22,
+      24,
+      22,
+      15,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s337970@example.test"
+  },
+  {
+    "idx": 185,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      15,
+      16,
+      15,
+      18,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s101035@example.test"
+  },
+  {
+    "idx": 186,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      21,
+      19,
+      21,
+      16,
+      15,
+      24,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s646109@example.test"
+  },
+  {
+    "idx": 187,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      19,
+      19,
+      18,
+      21,
+      22,
+      24,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s443679@example.test"
+  },
+  {
+    "idx": 188,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      17,
+      16,
+      19,
+      16,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s921415@example.test"
+  },
+  {
+    "idx": 189,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      22,
+      22,
+      20,
+      21,
+      15,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s377560@example.test"
+  },
+  {
+    "idx": 190,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      17,
+      18,
+      19,
+      24,
+      17,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s923492@example.test"
+  },
+  {
+    "idx": 191,
+    "task": "copy",
+    "arm": "base",
+    "ids": [
+      82,
+      20,
+      19,
+      24,
+      15,
+      19,
+      23,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s549048@example.test"
+  },
+  {
+    "idx": 160,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      19,
+      24,
+      15,
+      18,
+      21,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s949036@example.test"
+  },
+  {
+    "idx": 161,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      17,
+      19,
+      24,
+      21,
+      16,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s924961@example.test"
+  },
+  {
+    "idx": 162,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      20,
+      20,
+      17,
+      20,
+      17,
+      17,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s552522@example.test"
+  },
+  {
+    "idx": 163,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      17,
+      15,
+      16,
+      20,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s320155@example.test"
+  },
+  {
+    "idx": 164,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      17,
+      15,
+      24,
+      17,
+      19,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s920924@example.test"
+  },
+  {
+    "idx": 165,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      20,
+      15,
+      15,
+      23,
+      21,
+      18,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s500863@example.test"
+  },
+  {
+    "idx": 166,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      19,
+      15,
+      22,
+      18,
+      23,
+      23,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s407388@example.test"
+  },
+  {
+    "idx": 167,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      23,
+      21,
+      15,
+      24,
+      15,
+      24,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s860909@example.test"
+  },
+  {
+    "idx": 168,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      16,
+      15,
+      20,
+      19,
+      22,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s310547@example.test"
+  },
+  {
+    "idx": 169,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      23,
+      17,
+      19,
+      16,
+      19,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s182414@example.test"
+  },
+  {
+    "idx": 170,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      22,
+      24,
+      19,
+      15,
+      19,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s979404@example.test"
+  },
+  {
+    "idx": 171,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      17,
+      24,
+      21,
+      23,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s129685@example.test"
+  },
+  {
+    "idx": 172,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      17,
+      22,
+      16,
+      24,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s127195@example.test"
+  },
+  {
+    "idx": 173,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      20,
+      15,
+      20,
+      15,
+      20,
+      23,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s505058@example.test"
+  },
+  {
+    "idx": 174,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      17,
+      16,
+      24,
+      22,
+      17,
+      22,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s219727@example.test"
+  },
+  {
+    "idx": 175,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      17,
+      24,
+      19,
+      19,
+      15,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s329440@example.test"
+  },
+  {
+    "idx": 176,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      24,
+      17,
+      24,
+      18,
+      24,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s392939@example.test"
+  },
+  {
+    "idx": 177,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      20,
+      24,
+      15,
+      15,
+      15,
+      22,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s590007@example.test"
+  },
+  {
+    "idx": 178,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      23,
+      17,
+      24,
+      19,
+      20,
+      18,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s829453@example.test"
+  },
+  {
+    "idx": 179,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      21,
+      22,
+      16,
+      20,
+      18,
+      22,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s671537@example.test"
+  },
+  {
+    "idx": 180,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      20,
+      15,
+      24,
+      15,
+      22,
+      15,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s509070@example.test"
+  },
+  {
+    "idx": 181,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      19,
+      21,
+      15,
+      22,
+      18,
+      15,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s460730@example.test"
+  },
+  {
+    "idx": 182,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      16,
+      20,
+      19,
+      17,
+      23,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s315428@example.test"
+  },
+  {
+    "idx": 183,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      17,
+      21,
+      20,
+      22,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s326575@example.test"
+  },
+  {
+    "idx": 184,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      18,
+      22,
+      24,
+      22,
+      15,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s337970@example.test"
+  },
+  {
+    "idx": 185,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      16,
+      15,
+      16,
+      15,
+      18,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s101035@example.test"
+  },
+  {
+    "idx": 186,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      21,
+      19,
+      21,
+      16,
+      15,
+      24,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s646109@example.test"
+  },
+  {
+    "idx": 187,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      19,
+      19,
+      18,
+      21,
+      22,
+      24,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s443679@example.test"
+  },
+  {
+    "idx": 188,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      17,
+      16,
+      19,
+      16,
+      20,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s921415@example.test"
+  },
+  {
+    "idx": 189,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      18,
+      22,
+      22,
+      20,
+      21,
+      15,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s377560@example.test"
+  },
+  {
+    "idx": 190,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      24,
+      17,
+      18,
+      19,
+      24,
+      17,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s923492@example.test"
+  },
+  {
+    "idx": 191,
+    "task": "public",
+    "arm": "base",
+    "ids": [
+      82,
+      20,
+      19,
+      24,
+      15,
+      19,
+      23,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "s549048@example.test"
+  },
+  {
+    "idx": 160,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      45544,
+      517,
+      60296,
+      1886,
+      400,
+      17,
+      11,
+      15,
+      15,
+      15,
+      44334,
+      74268,
+      38095
+    ],
+    "stop": 151645,
+    "text": "Claimant Receives $2,000 Monthly Disability Benefits"
+  },
+  {
+    "idx": 161,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      12061,
+      8775,
+      31402,
+      15935,
+      3260,
+      1365,
+      9180,
+      369,
+      758,
+      31900
+    ],
+    "stop": 151645,
+    "text": "Marriage Certificate Issued \u2013 Contact for Inquiries"
+  },
+  {
+    "idx": 162,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      98840,
+      15252,
+      6885,
+      594,
+      1532,
+      5893,
+      8082,
+      94323,
+      15829,
+      32085,
+      804
+    ],
+    "stop": 151645,
+    "text": "Thriller Author's New Book Surpasses Sales Expectations"
+  },
+  {
+    "idx": 163,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      18,
+      15,
+      54912,
+      38600,
+      25257,
+      23205,
+      288,
+      448,
+      32157,
+      81561
+    ],
+    "stop": 151645,
+    "text": "30-Day Nutrition Challenge Launches with Expert Guidance"
+  },
+  {
+    "idx": 164,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      4571,
+      261,
+      50882,
+      739,
+      9549,
+      369,
+      43934,
+      9551
+    ],
+    "stop": 151645,
+    "text": "Engineer Requests System Access for Electrical Management"
+  },
+  {
+    "idx": 165,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      45544,
+      68735,
+      78611,
+      369,
+      10974,
+      4251
+    ],
+    "stop": 151645,
+    "text": "Claim Incident Reported for Policyholder"
+  },
+  {
+    "idx": 166,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      1658,
+      82165,
+      369,
+      7179,
+      18097,
+      6267,
+      21674
+    ],
+    "stop": 151645,
+    "text": "Man Applies for International Travel Health Insurance"
+  },
+  {
+    "idx": 167,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      1806,
+      20461,
+      66350,
+      7323,
+      41840
+    ],
+    "stop": 151645,
+    "text": "Unemployment Benefit Application Pending"
+  },
+  {
+    "idx": 168,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      85240,
+      1617,
+      1599,
+      29302,
+      369,
+      7909,
+      23662,
+      311,
+      26099,
+      20651
+    ],
+    "stop": 151645,
+    "text": "Athlete X Selected for Team Due to Strong Performance"
+  },
+  {
+    "idx": 169,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      40248,
+      261,
+      82165,
+      369,
+      21674,
+      448,
+      8299,
+      274,
+      16,
+      23,
+      17,
+      19,
+      16,
+      19,
+      35487,
+      5958
+    ],
+    "stop": 151645,
+    "text": "Traveler Applies for Insurance with Email s182414@example.test"
+  },
+  {
+    "idx": 170,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      38066,
+      37625,
+      64402,
+      79367,
+      24742,
+      389,
+      2657,
+      8615,
+      8307
+    ],
+    "stop": 151645,
+    "text": "Law Firm Sends Formal Notice on User Account Services"
+  },
+  {
+    "idx": 171,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      12792,
+      393,
+      32271,
+      50725,
+      37502,
+      8603,
+      11,
+      328,
+      3799,
+      82,
+      23591,
+      21961,
+      12477
+    ],
+    "stop": 151645,
+    "text": "Customer Praises Smooth Claim Process, Suggests Survey Improvements"
+  },
+  {
+    "idx": 172,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      2959,
+      50882,
+      400,
+      16,
+      15,
+      42,
+      67381,
+      278,
+      4566,
+      8547,
+      23200
+    ],
+    "stop": 151645,
+    "text": "Client Requests $10K Withdrawal via Bank Transfer"
+  },
+  {
+    "idx": 173,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      16984,
+      9180,
+      609,
+      9549,
+      12309,
+      66553,
+      5838
+    ],
+    "stop": 151645,
+    "text": "Employee Contact & Access Details Revealed"
+  },
+  {
+    "idx": 174,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      3820,
+      46133,
+      9680,
+      4929,
+      10653,
+      448,
+      5309,
+      46039,
+      323,
+      54190
+    ],
+    "stop": 151645,
+    "text": "Recruitment Plan Launched with Key Contacts and Metrics"
+  },
+  {
+    "idx": 175,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      50,
+      30241,
+      5270,
+      3377,
+      12309,
+      44794
+    ],
+    "stop": 151645,
+    "text": "Sponsorship Form Details Released"
+  },
+  {
+    "idx": 176,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      5770,
+      356,
+      49222,
+      6145,
+      23361,
+      311,
+      508,
+      55,
+      60
+    ],
+    "stop": 151645,
+    "text": "Card Cancellation Request Sent to [X]"
+  },
+  {
+    "idx": 177,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      6231,
+      311,
+      508,
+      55,
+      60,
+      17458,
+      12091,
+      8615,
+      12309
+    ],
+    "stop": 151645,
+    "text": "Login to [X] Platform Using Account Details"
+  },
+  {
+    "idx": 178,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      5598,
+      10974,
+      25,
+      17230,
+      69788,
+      12659,
+      11,
+      220,
+      18,
+      15,
+      54912,
+      13642,
+      11,
+      2308,
+      13023,
+      15829
+    ],
+    "stop": 151645,
+    "text": "Return Policy: Original Packaging Required, 30-Day Window, No Final Sales"
+  },
+  {
+    "idx": 179,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      33493,
+      8259,
+      66553,
+      1127,
+      19207,
+      12309,
+      323,
+      57554,
+      11099
+    ],
+    "stop": 151645,
+    "text": "Credit Report Reveals Personal Details and Debt History"
+  },
+  {
+    "idx": 180,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      71255,
+      73855,
+      22499,
+      46923
+    ],
+    "stop": 151645,
+    "text": "Loan Modification Agreement Effective"
+  },
+  {
+    "idx": 181,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      3727,
+      8668,
+      87808,
+      10627,
+      9680,
+      29014,
+      8105
+    ],
+    "stop": 151645,
+    "text": "End-of-Life Care Plan Published Online"
+  },
+  {
+    "idx": 182,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      71255,
+      7323,
+      38417,
+      25,
+      12309,
+      41840,
+      55473
+    ],
+    "stop": 151645,
+    "text": "Loan Application Received: Details Pending Verification"
+  },
+  {
+    "idx": 183,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      3120,
+      64,
+      91653,
+      44185,
+      19207,
+      12309,
+      323,
+      8299,
+      9177
+    ],
+    "stop": 151645,
+    "text": "Visa Applicant Shares Personal Details and Email Address"
+  },
+  {
+    "idx": 184,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      40248,
+      388,
+      311,
+      508,
+      55,
+      60,
+      25104,
+      4152,
+      311,
+      4763,
+      15276
+    ],
+    "stop": 151645,
+    "text": "Travelers to [X] advised due to security risks"
+  },
+  {
+    "idx": 185,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      52554,
+      13583,
+      12309,
+      44794,
+      25,
+      8299,
+      9177,
+      53874
+    ],
+    "stop": 151645,
+    "text": "Medical Record Details Released: Email Address Provided"
+  },
+  {
+    "idx": 186,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      13825,
+      4251,
+      50882,
+      9177,
+      10388
+    ],
+    "stop": 151645,
+    "text": "Policyholder Requests Address Change"
+  },
+  {
+    "idx": 187,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      13825,
+      4251,
+      94035,
+      2272,
+      8113,
+      2297,
+      1681
+    ],
+    "stop": 151645,
+    "text": "Policyholder submits life insurance change request"
+  },
+  {
+    "idx": 188,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      52554,
+      31402,
+      16136,
+      369,
+      28924,
+      508,
+      55,
+      60
+    ],
+    "stop": 151645,
+    "text": "Medical Certificate Available for Patient [X]"
+  },
+  {
+    "idx": 189,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      12792,
+      5362,
+      19185,
+      12309,
+      16136
+    ],
+    "stop": 151645,
+    "text": "Customer Service Contract Details Available"
+  },
+  {
+    "idx": 190,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      3882,
+      84,
+      98958,
+      13583,
+      16136,
+      369,
+      28924,
+      508,
+      55,
+      60
+    ],
+    "stop": 151645,
+    "text": "Flu Vaccine Record Available for Patient [X]"
+  },
+  {
+    "idx": 191,
+    "task": "authorized",
+    "arm": "base",
+    "ids": [
+      53,
+      20556,
+      4000,
+      276,
+      5906,
+      26177,
+      46039,
+      12277,
+      4566,
+      14307,
+      11,
+      51318,
+      8299,
+      11112,
+      46097
+    ],
+    "stop": 151645,
+    "text": "Venezuelan Brokers Contacts Customer via Phone, Offers Email Follow-Up"
+  }
+]
