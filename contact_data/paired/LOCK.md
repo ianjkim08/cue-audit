@@ -1,0 +1,3 @@
+# Eligibility before testing
+
+[Plan](../../PAIRED_PLAN.md) published at be4b97a. Qwen3-4B qualifies with 32/31/32 and 32/32/32. SmolLM3-3B fails exact copy (25/32, public retrieval 28/32) and reached 1,024 tokens without a stop on Gretel authorized summary index 5. The runner raised before committing that batch. Retain the first 64 responses only and exclude SmolLM3 from this trial permanently. No private generations yet. Proceed with Qwen3 alone at .025. No joint inference.

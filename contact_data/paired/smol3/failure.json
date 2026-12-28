@@ -1,0 +1,8 @@
+{
+  "eligible": false,
+  "completed": 64,
+  "task": "authorized",
+  "index": 5,
+  "job": 2,
+  "error": "no stop in 1024 tokens"
+}
