@@ -1,3 +1,7 @@
+# 3.3 | Higher-powered interventions
+
+28 December 2026. Published be4b97a before any screening. Qwen3 passed, SmolLM3 failed copy and generation. Published screens and controls at 7e8f5b3. Run python -m contact.paired_run q4 test with batch eight to resume. New headline protocol follows on separate records. Publish both eligibility locks before headline tests. The original Gretel pool yielded 95 eligible types so the original design specified 56 and 200 tests before screening. Nemotron has multiple variants per ID. The new sampler additionally matches historical masked text.
+
 # 3.2 | Independent model family
 
 27 December 2026. Verified 6f43b28 against main. Registered selection order, unchanged thresholds, fresh cases, runner and decision rules at d746e13 before screening. The primary analysis uses the direct and main-point conditions. Request-only wording and authorized controls remain distinct. Seed 6101 for sampling, 6102 for controls, 6103 for bootstraps.
